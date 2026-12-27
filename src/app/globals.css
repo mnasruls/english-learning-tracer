@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --page: #f3f5f9;
+  --surface: #ffffff;
+  --line: #d5dbe6;
+  --ink: #17213a;
+  --muted: #56617a;
+  --accent: #2747b0;
+  --on-accent: #ffffff;
+  --accent-soft: #e4eafb;
+  --good: #1c6b45;
+  --good-soft: #dff2e7;
+  --warn: #8a5300;
+  --warn-soft: #fcefd3;
+  --bad: #b3261e;
+  --bad-soft: #fce6e4;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: var(--font-atkinson), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-page text-ink;
+  }
+  h1 {
+    @apply text-2xl font-bold text-balance;
+  }
+  h2 {
+    @apply text-lg font-bold;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-surface p-4 sm:p-5;
+  }
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2 font-bold text-on-accent hover:opacity-90 disabled:opacity-50;
+  }
+  .btn-quiet {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-surface px-4 py-2 font-bold text-ink hover:border-accent disabled:opacity-50;
+  }
+  .input {
+    @apply min-h-11 w-full rounded-lg border border-line bg-surface px-3 py-2 text-ink;
+  }
+  .link {
+    @apply font-bold text-accent underline underline-offset-4;
+  }
+  .tag {
+    @apply inline-block rounded-md bg-accent-soft px-2 py-0.5 text-sm font-bold text-accent;
+  }
+  .error {
+    @apply rounded-lg bg-bad-soft px-3 py-2 text-bad;
+  }
+}

@@ -1,0 +1,19 @@
+import { defineConfig, devices } from "@playwright/test";
+
+const port = 3199;
+const database = "postgres://english:english@localhost:5433/english_e2e";
+
+export default defineConfig({
+  testDir: "e2e",
+  workers: 1,
+  timeout: 30_000,
+  use: { baseURL: `http://localhost:${port}`, channel: "chrome", trace: "retain-on-failure" },
+  projects: [{ name: "phone", use: { ...devices["Pixel 7"], channel: "chrome" } }],
+  webServer: {
+    // Run `npm run build` first.
+    command: `tsx e2e/prepare.ts && next start -p ${port}`,
+    url: `http://localhost:${port}/login`,
+    env: { DATABASE_URL: database },
+    timeout: 60_000,
+  },
+});
