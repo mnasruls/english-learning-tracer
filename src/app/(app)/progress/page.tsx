@@ -154,6 +154,39 @@ export default async function ProgressPage() {
         </section>
       )}
 
+      {data.conversations.length > 0 && (
+        <section className="grid gap-3">
+          <h2>Conversation skills</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {SKILL_BANDS.map((skill) => {
+              const { recent, trend } = stats.conversation[skill];
+              const name = skill === "task" ? "Interaction" : SKILL_BAND_LABELS[skill];
+              return (
+                <div key={skill} className="card grid gap-2">
+                  <p className="flex flex-wrap items-baseline justify-between gap-2">
+                    <span className="font-bold">{name}</span>
+                    <TrendLabel trend={trend} />
+                  </p>
+                  <p className="text-2xl font-bold">
+                    {recent === null ? "No recent conversations" : stepLabel(recent)}
+                  </p>
+                  <SkillChart
+                    name={`Conversation: ${name}`}
+                    scaleChanges={[]}
+                    points={data.conversations.map((c) => ({
+                      time: c.date.getTime(),
+                      step: c[skill],
+                      label: `${c.title}, ${formatDate(c.date, user.timezone)}`,
+                      isCheckpoint: false,
+                    }))}
+                  />
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {speaking.length > 0 && (
         <section className="grid gap-3">
           <h2>Pronunciation</h2>

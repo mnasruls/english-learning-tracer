@@ -12,7 +12,7 @@ import { listExercises } from "../exercises/queries";
 import { loadSpeechProgress } from "../speech/queries";
 import { loadProgress, recentMistakes } from "./queries";
 import { reportSchema, type Report } from "./report-schema";
-import { computeStats, type ProgressData } from "./stats";
+import { computeStats, type ProgressData, type Stats } from "./stats";
 import { addDays, dayKey, weekStart } from "./time";
 
 const SYSTEM = `You write a short weekly report for a person who is learning English.
@@ -91,16 +91,8 @@ export async function createWeeklyReport(user: SessionUser, now = new Date()): P
       week_of: week.start,
       this_week: describe(stats.week),
       four_week_comparison: describe(stats.fourWeeks),
-      skill_trends: Object.fromEntries(
-        Object.entries(stats.fourWeeks.skills).map(([skill, s]) => [
-          skill,
-          {
-            trend: s.trend,
-            last_4_weeks: s.recent === null ? null : stepLabel(s.recent),
-            previous_4_weeks: s.previous === null ? null : stepLabel(s.previous),
-          },
-        ]),
-      ),
+      skill_trends_in_writing: trends(stats.fourWeeks.skills),
+      skill_trends_in_conversation: trends(stats.fourWeeks.conversation),
       mistakes: mistakes.filter((m) => top.has(m.category)).slice(0, 20),
       weak_sounds: speech.sounds,
       misspelled_in_dictation: speech.misspelled,
@@ -126,6 +118,18 @@ export async function createWeeklyReport(user: SessionUser, now = new Date()): P
     return toAiError(error).code;
   }
 }
+
+const trends = (skills: Stats["skills"]) =>
+  Object.fromEntries(
+    Object.entries(skills).map(([skill, s]) => [
+      skill,
+      {
+        trend: s.trend,
+        last_4_weeks: s.recent === null ? null : stepLabel(s.recent),
+        previous_4_weeks: s.previous === null ? null : stepLabel(s.previous),
+      },
+    ]),
+  );
 
 function describe(stats: ReturnType<typeof computeStats>) {
   return {

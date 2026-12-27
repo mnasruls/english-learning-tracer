@@ -23,4 +23,5 @@ run("scripts/user-create.ts", "budi");
 run("scripts/user-create.ts", "adik");
 run("scripts/user-create.ts", "tamu");
 run("scripts/user-create.ts", "baru");
+run("scripts/user-create.ts", "bicara");
 run("e2e/seed.ts");

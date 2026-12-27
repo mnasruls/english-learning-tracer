@@ -6,7 +6,15 @@ import { MistakeList } from "./mistake-list";
 
 type SavedAssessment = NonNullable<Awaited<ReturnType<typeof getAssessment>>>;
 
-export function AssessmentView({ text, assessment }: { text: string; assessment: SavedAssessment }) {
+export function AssessmentView({
+  text,
+  assessment,
+  conversation = false,
+}: {
+  text: string;
+  assessment: SavedAssessment;
+  conversation?: boolean;
+}) {
   const { feedback, mistakes } = assessment;
   const located = locateMistakes(text, mistakes);
   return (
@@ -16,7 +24,7 @@ export function AssessmentView({ text, assessment }: { text: string; assessment:
         {SKILL_BANDS.map((skill) => (
           <BandMeter
             key={skill}
-            label={SKILL_BAND_LABELS[skill]}
+            label={conversation && skill === "task" ? "Interaction" : SKILL_BAND_LABELS[skill]}
             step={assessment[skill]}
             reason={feedback[skill].reason}
           />
@@ -27,7 +35,7 @@ export function AssessmentView({ text, assessment }: { text: string; assessment:
         <p className="card">{feedback.next_focus}</p>
       </section>
       <section className="grid gap-2">
-        <h2>Your text</h2>
+        <h2>{conversation ? "What you said" : "Your text"}</h2>
         <p className="card max-w-prose text-lg leading-relaxed whitespace-pre-line">
           {splitByMistakes(text, located).map((part, i) =>
             part.mistake === undefined ? (
@@ -70,10 +78,12 @@ export function AssessmentView({ text, assessment }: { text: string; assessment:
           </ul>
         </section>
       )}
-      <details className="card">
-        <summary className="font-bold">Corrected version</summary>
-        <p className="mt-3 max-w-prose leading-relaxed whitespace-pre-line">{feedback.corrected_text}</p>
-      </details>
+      {feedback.corrected_text && (
+        <details className="card">
+          <summary className="font-bold">Corrected version</summary>
+          <p className="mt-3 max-w-prose leading-relaxed whitespace-pre-line">{feedback.corrected_text}</p>
+        </details>
+      )}
       <p className="text-sm text-muted">AI can be wrong. If a correction looks strange, check it in a dictionary.</p>
     </>
   );

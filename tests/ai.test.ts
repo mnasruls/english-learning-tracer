@@ -55,7 +55,7 @@ describe("assessment", () => {
     const user = await makeUser();
     const id = await submit(user.id);
     expect((await check(user.id, id)).status).toBe("done");
-    const saved = (await getAssessment(id))!;
+    const saved = (await getAssessment({ attemptId: id }))!;
     expect([saved.grammar, saved.vocabulary, saved.clarity, saved.task]).toEqual([4, 6, 7, 8]);
     expect(saved.mistakes.map((m) => m.original)).toEqual(["She go", "becaus"]);
     expect([saved.inputTokens, saved.outputTokens]).toEqual([1000, 500]);

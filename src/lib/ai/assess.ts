@@ -2,14 +2,13 @@ import { and, eq, isNull, lt, or } from "drizzle-orm";
 import { getDb } from "../../db";
 import { assessments, attempts, exercises, mistakes } from "../../db/schema";
 import { LEVEL_INFO, type Level } from "../levels";
+import { STALE_MINUTES } from "./check-status";
 import { bandToStep } from "./bands";
 import { assessmentSchema, type Assessment } from "./assessment-schema";
 import { askStructured, toAiError } from "./client";
 import { locateMistakes } from "./mistakes";
 import { ASSESSMENT_SYSTEM, explanationStyle, RUBRIC_VERSION } from "./rubric";
 import { withUsage } from "./usage";
-
-export const STALE_MINUTES = 5;
 
 export type AssessInput = { level: Level; task: string; minWords: number; maxWords: number; text: string };
 
@@ -91,9 +90,10 @@ export async function assessAttempt(userId: number, attemptId: number) {
   }
 }
 
-export type AssessmentFeedback = Omit<Assessment, "mistakes">;
+/** Conversations have no corrected text. */
+export type AssessmentFeedback = Omit<Assessment, "mistakes" | "corrected_text"> & { corrected_text?: string };
 
-export function assessmentColumns(data: Assessment) {
+export function assessmentColumns(data: AssessmentFeedback & Pick<Assessment, "mistakes">) {
   const { mistakes: _saved, ...feedback } = data;
   void _saved;
   return {

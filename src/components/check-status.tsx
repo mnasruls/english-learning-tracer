@@ -2,15 +2,16 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-import { retryCheck } from "@/app/(app)/exercises/[slug]/actions";
 import { SubmitButton } from "./submit-button";
 
 export function CheckStatus({
-  attemptId,
+  retry,
+  what,
   status,
   message,
 }: {
-  attemptId: number;
+  retry: () => Promise<void>;
+  what: string;
   status: "running" | "failed";
   message: string;
 }) {
@@ -24,7 +25,7 @@ export function CheckStatus({
   if (status === "running") {
     return (
       <p className="card" role="status">
-        <strong>Checking your writing…</strong> This usually takes less than a minute. You can leave this page and come
+        <strong>Checking your {what}…</strong> This usually takes less than a minute. You can leave this page and come
         back; the result will be in your history.
       </p>
     );
@@ -32,7 +33,7 @@ export function CheckStatus({
   return (
     <div className="card grid justify-items-start gap-3" role="alert">
       <p>{message}</p>
-      <form action={retryCheck.bind(null, attemptId)}>
+      <form action={retry}>
         <SubmitButton pendingText="Starting…">Check again</SubmitButton>
       </form>
     </div>

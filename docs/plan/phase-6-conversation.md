@@ -37,27 +37,27 @@
 
 `messages`: `id`, `conversation_id`, `role`, `content` (JSON), `input_mode` (`text` or `voice`), `created_at`
 
-- [ ] Allow `assessments` to belong to a conversation as well as an attempt, but always exactly one of them
+- [x] Allow `assessments` to belong to a conversation as well as an attempt, but always exactly one of them
 
 ### 2. Text conversation
-- [ ] Build this first; voice comes after it works
-- [ ] Set the AI's role, level and reply length: 1-3 sentences, usually ending with a question
-- [ ] Stream replies, with `low` effort for speed
-- [ ] Keep the history append-only and send earlier AI replies back unchanged, as the Claude API requires
-- [ ] Use prompt caching, because each turn sends the whole conversation again
-- [ ] Limit: 20 user messages per conversation, 2 conversations per day
+- [x] Build this first; voice comes after it works
+- [x] Set the AI's role, level and reply length: 1-3 sentences, usually ending with a question
+- [x] Stream replies, with `low` effort for speed
+- [x] Keep the history append-only and send earlier AI replies back unchanged, as the Claude API requires
+- [x] Use prompt caching, because each turn sends the whole conversation again
+- [x] Limit: 20 user messages per conversation, 2 conversations per day
 
 ### 3. Voice
-- [ ] Record, convert to text, and show the text before sending
-- [ ] Let the user say "that is not what I said" and record again. Otherwise a listening error looks like a grammar mistake
-- [ ] Warn that speech-to-text can silently fix small grammar mistakes, so spoken grammar feedback is less complete
-- [ ] Score pronunciation using the recognised text as the reference
-- [ ] Play the AI reply aloud, with replay and slow buttons
+- [x] Record, convert to text, and show the text before sending
+- [x] Let the user say "that is not what I said" and record again. Otherwise a listening error looks like a grammar mistake
+- [x] Warn that speech-to-text can silently fix small grammar mistakes, so spoken grammar feedback is less complete
+- [x] Score pronunciation using the recognised text as the reference
+- [x] Play the AI reply aloud, with replay and slow buttons
 
 ### 4. Report and dashboard
-- [ ] Judge only the user's messages, never the AI's
-- [ ] Do not mark natural spoken English, such as short answers, as mistakes
-- [ ] Add results to the dashboard, but keep writing and conversation separate. People make different mistakes when they speak
+- [x] Judge only the user's messages, never the AI's
+- [x] Do not mark natural spoken English, such as short answers, as mistakes
+- [x] Add results to the dashboard, but keep writing and conversation separate. People make different mistakes when they speak
 
 ## Tests
 - Message and daily limits are enforced
@@ -67,5 +67,5 @@
 
 ## Done when
 - [ ] Both users have finished one typed and one spoken conversation
-- [ ] The report's corrections are quoted from what the user really said
+- [x] The report's corrections are quoted from what the user really said
 - [ ] The real cost per conversation is known

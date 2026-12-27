@@ -1,14 +1,15 @@
 import { and, asc, eq, isNotNull, max, sql } from "drizzle-orm";
 import { cache } from "react";
 import { getDb } from "../../db";
-import { assessments, attempts, exercises, mistakes } from "../../db/schema";
+import { assessments, attempts, conversations, exercises, messages, mistakes } from "../../db/schema";
 import type { MistakeCategory } from "../ai/assessment-schema";
 import type { Level } from "../levels";
+import { countWords } from "../words";
 import type { ProgressData } from "./stats";
 
 export const loadProgress = cache(async (userId: number): Promise<ProgressData> => {
   const db = getDb();
-  const [writings, all] = await Promise.all([
+  const [writings, all, talks] = await Promise.all([
     db
       .select({
         attemptId: attempts.id,
@@ -45,7 +46,26 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
       .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
       .where(eq(attempts.userId, userId))
       .orderBy(asc(attempts.submittedAt), asc(attempts.id)),
+    db
+      .select({
+        id: conversations.id,
+        date: conversations.startedAt,
+        title: conversations.title,
+        said: sql<string | null>`(select string_agg(${messages.text}, ' ') from ${messages}
+          where ${messages.conversationId} = ${conversations.id} and ${messages.role} = 'user')`,
+        grammar: assessments.grammar,
+        vocabulary: assessments.vocabulary,
+        clarity: assessments.clarity,
+        task: assessments.task,
+        model: assessments.model,
+        rubricVersion: assessments.rubricVersion,
+      })
+      .from(conversations)
+      .leftJoin(assessments, eq(assessments.conversationId, conversations.id))
+      .where(eq(conversations.userId, userId))
+      .orderBy(asc(conversations.id)),
   ]);
+  const started = talks.filter((t) => t.said !== null);
   return {
     writings: writings.map(({ answer, wordCount, ...w }) => ({
       ...w,
@@ -55,7 +75,15 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
     scored: all.flatMap(({ date, skill, score, title, isCheckpoint }) =>
       score === null ? [] : [{ date, skill, score, title, isCheckpoint }],
     ),
-    activity: all.map(({ date, wordCount }) => ({ date, words: wordCount ?? 0 })),
+    conversations: started.flatMap(({ said: _said, grammar, vocabulary, clarity, task, model, rubricVersion, ...t }) => {
+      void _said;
+      if (!grammar || !vocabulary || !clarity || !task || !model || !rubricVersion) return [];
+      return [{ ...t, grammar, vocabulary, clarity, task, model, rubricVersion }];
+    }),
+    activity: [
+      ...all.map(({ date, wordCount }) => ({ date, words: wordCount ?? 0 })),
+      ...started.map(({ date, said }) => ({ date, words: countWords(said ?? "") })),
+    ],
   };
 });
 

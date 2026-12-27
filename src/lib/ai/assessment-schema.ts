@@ -59,6 +59,9 @@ export const assessmentSchema = z.object({
   corrected_text: z.string().describe("The full text with mistakes corrected, in the writer's own style"),
 });
 export type Assessment = z.infer<typeof assessmentSchema>;
+/** A conversation has no single text to correct. */
+export const conversationSchema = assessmentSchema.omit({ corrected_text: true });
+
 export const SKILL_BANDS = ["grammar", "vocabulary", "clarity", "task"] as const;
 export type SkillBand = (typeof SKILL_BANDS)[number];
 

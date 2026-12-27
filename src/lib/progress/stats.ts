@@ -22,8 +22,12 @@ export type Writing = Record<SkillBand, number> & {
   rubricVersion: number;
   categories: MistakeCategory[];
 };
+export type Talk = Record<SkillBand, number> &
+  Pick<Writing, "date" | "title" | "model" | "rubricVersion"> & { id: number };
 export type ProgressData = {
   writings: Writing[];
+  /** Kept apart from writing: people make different mistakes when they talk. */
+  conversations: Talk[];
   scored: { date: Date; skill: Skill; score: number; title: string; isCheckpoint: boolean }[];
   activity: { date: Date; words: number }[];
 };
@@ -44,7 +48,7 @@ export function trendOf(recent: number[], previous: number[]): Trend {
 }
 
 /** Scores from different models or rubrics cannot be compared, so only the newest kind is used. */
-export function comparable(writings: Writing[]) {
+export function comparable<T extends Pick<Writing, "model" | "rubricVersion">>(writings: T[]) {
   const latest = writings.at(-1);
   return writings.filter((w) => w.model === latest?.model && w.rubricVersion === latest?.rubricVersion);
 }
@@ -70,6 +74,7 @@ export function computeStats(data: ProgressData, until: string, timeZone: string
     return { recent, previous };
   };
 
+  const talks = split(comparable(data.conversations));
   const all = split(data.writings);
   const scores = split(comparable(data.writings));
   const skills = Object.fromEntries(
@@ -116,6 +121,15 @@ export function computeStats(data: ProgressData, until: string, timeZone: string
       previous: round(per100(total(previousCounts), all.previous)),
     },
     topMistakes,
+    conversation: Object.fromEntries(
+      SKILL_BANDS.map((skill) => {
+        const [recent, previous] = [talks.recent.map((t) => t[skill]), talks.previous.map((t) => t[skill])];
+        return [
+          skill,
+          { recent: round(average(recent)), previous: round(average(previous)), trend: trendOf(recent, previous) },
+        ];
+      }),
+    ) as Record<SkillBand, Comparison & { trend: Trend }>,
     accuracy: quizSkills.map((skill) => ({
       skill,
       recent: round(average(quizzes.recent.filter((s) => s.skill === skill).map((s) => s.score))),

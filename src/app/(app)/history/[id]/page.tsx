@@ -7,9 +7,10 @@ import { ClearDraft } from "@/components/clear-draft";
 import { DictationResult } from "@/components/dictation-result";
 import { QuizResult } from "@/components/quiz-result";
 import { SpeakingResult } from "@/components/speaking-result";
-import { STALE_MINUTES } from "@/lib/ai/assess";
 import { AI_ERROR_TEXT } from "@/lib/ai/errors";
 import { getAssessment } from "@/lib/ai/queries";
+import { retryCheck } from "@/app/(app)/exercises/[slug]/actions";
+import { checkStatus } from "@/lib/ai/check-status";
 import { requireUser } from "@/lib/auth/current-user";
 import { formatDate } from "@/lib/dates";
 import { getAttempt } from "@/lib/exercises/queries";
@@ -27,7 +28,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   if (!row) notFound();
   const { attempt, exercise } = row;
   const { answer } = attempt;
-  const assessment = answer.kind === "writing" ? await getAssessment(attempt.id) : undefined;
+  const assessment = answer.kind === "writing" ? await getAssessment({ attemptId: attempt.id }) : undefined;
   const spoken = answer.kind === "speaking" ? await getPronunciation(user.id, attempt.id) : undefined;
   const status = checkStatus(attempt);
 
@@ -62,7 +63,8 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
           ) : (
             <>
               <CheckStatus
-                attemptId={attempt.id}
+                what="writing"
+                retry={retryCheck.bind(null, attempt.id)}
                 status={status}
                 message={attempt.error ? AI_ERROR_TEXT[attempt.error] : "The check did not finish."}
               />
@@ -86,10 +88,4 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
       </div>
     </>
   );
-}
-
-function checkStatus(attempt: { status: string; checkStartedAt: Date | null }) {
-  const started = attempt.checkStartedAt?.getTime() ?? 0;
-  const running = attempt.status === "pending" && Date.now() - started < STALE_MINUTES * 60_000;
-  return running ? "running" : "failed";
 }

@@ -1,6 +1,8 @@
 import { sql } from "drizzle-orm";
 import {
+  type AnyPgColumn,
   boolean,
+  check,
   date,
   index,
   integer,
@@ -15,6 +17,7 @@ import type { AssessmentFeedback } from "../lib/ai/assess";
 import { MISTAKE_CATEGORIES } from "../lib/ai/assessment-schema";
 import { AI_ERRORS } from "../lib/ai/errors";
 import { AI_KINDS } from "../lib/ai/kinds";
+import { CORRECTION_MODES } from "../lib/conversation/scenarios";
 import type { QuizResultItem } from "../lib/exercises/quiz";
 import { EXERCISE_TYPES, SKILLS, type ExerciseContent } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
@@ -158,6 +161,9 @@ export const assessments = pgTable(
     attemptId: integer("attempt_id")
       .unique()
       .references(() => attempts.id, { onDelete: "cascade" }),
+    conversationId: integer("conversation_id")
+      .unique()
+      .references((): AnyPgColumn => conversations.id, { onDelete: "cascade" }),
     /** Steps 1-18, from A1 low to C2 high. */
     grammar: integer().notNull(),
     vocabulary: integer().notNull(),
@@ -170,7 +176,10 @@ export const assessments = pgTable(
     outputTokens: integer("output_tokens").notNull(),
     createdAt: createdAt(),
   },
-  (t) => [index("assessments_user_idx").on(t.userId, t.createdAt)],
+  (t) => [
+    index("assessments_user_idx").on(t.userId, t.createdAt),
+    check("assessments_one_source", sql`num_nonnulls(${t.attemptId}, ${t.conversationId}) = 1`),
+  ],
 );
 
 export const mistakes = pgTable(
@@ -223,6 +232,9 @@ export const pronunciationResults = pgTable(
     attemptId: integer("attempt_id")
       .unique()
       .references(() => attempts.id, { onDelete: "cascade" }),
+    conversationId: integer("conversation_id")
+      .unique()
+      .references((): AnyPgColumn => conversations.id, { onDelete: "cascade" }),
     /** Averages, 0-100. */
     accuracy: integer().notNull(),
     fluency: integer().notNull(),
@@ -231,5 +243,51 @@ export const pronunciationResults = pgTable(
     tips: jsonb().$type<Tips>(),
     createdAt: createdAt(),
   },
-  (t) => [index("pronunciation_results_user_idx").on(t.userId, t.createdAt)],
+  (t) => [
+    index("pronunciation_results_user_idx").on(t.userId, t.createdAt),
+    check("pronunciation_results_one_source", sql`num_nonnulls(${t.attemptId}, ${t.conversationId}) = 1`),
+  ],
+);
+
+export const CONVERSATION_STATUSES = ["active", "pending", "done", "failed"] as const;
+
+export const conversations = pgTable(
+  "conversations",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    level: text({ enum: LEVELS }).notNull(),
+    title: text().notNull(),
+    correctionMode: text("correction_mode", { enum: CORRECTION_MODES }).notNull(),
+    /** Saved at the start: the AI's earlier thinking is only valid with exactly the same instructions. */
+    system: text().notNull(),
+    /** `active` while talking; the others describe the final report. */
+    status: text({ enum: CONVERSATION_STATUSES }).notNull().default("active"),
+    error: text({ enum: AI_ERRORS }),
+    checkStartedAt: timestamp("check_started_at", { withTimezone: true }),
+    replyStartedAt: timestamp("reply_started_at", { withTimezone: true }),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+  },
+  (t) => [index("conversations_user_idx").on(t.userId, t.startedAt)],
+);
+
+export const messages = pgTable(
+  "messages",
+  {
+    id: id(),
+    conversationId: integer("conversation_id")
+      .notNull()
+      .references(() => conversations.id, { onDelete: "cascade" }),
+    role: text({ enum: ["user", "assistant"] }).notNull(),
+    text: text().notNull(),
+    /** The AI's full answer, sent back unchanged in the next request. */
+    content: jsonb().$type<unknown[]>(),
+    inputMode: text("input_mode", { enum: ["text", "voice"] }).notNull().default("text"),
+    pronunciation: jsonb().$type<SpokenItem>(),
+    createdAt: createdAt(),
+  },
+  (t) => [index("messages_conversation_idx").on(t.conversationId, t.id)],
 );

@@ -15,6 +15,11 @@ const report: Report = {
 
 await startAiStub(async (body) => {
   await new Promise((done) => setTimeout(done, 500));
+  if (body.stream) {
+    const last = JSON.stringify(body.messages.at(-1));
+    if (last.includes("make it fail")) return { stop_reason: "refusal", text: "" };
+    return { text: 'Fix: "I want eat" → "I want to eat"\n\nGood choice! Would you like rice with that?' };
+  }
   const properties = body.output_config?.format?.schema.properties ?? {};
   if ("not_improved" in properties) return { json: report };
   if ("tips" in properties) return { json: { tips: [{ sound: "/θ/ in think", advice: "Tongue between your teeth." }] } };

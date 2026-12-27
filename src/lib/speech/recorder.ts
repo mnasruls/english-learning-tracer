@@ -31,19 +31,18 @@ async function checkMicrophone() {
 }
 
 /** Records until the speaker pauses. `onReady` runs when the microphone is really listening. */
-async function recognize(referenceText: string | undefined, onReady: () => void) {
+async function recognize(referenceText: string, onReady: () => void) {
   await checkMicrophone();
   const { sdk, recognizer } = await openRecognizer();
-  if (referenceText !== undefined) {
-    const assessment = new sdk.PronunciationAssessmentConfig(
-      referenceText,
-      sdk.PronunciationAssessmentGradingSystem.HundredMark,
-      sdk.PronunciationAssessmentGranularity.Phoneme,
-      true,
-    );
-    assessment.phonemeAlphabet = "IPA";
-    assessment.applyTo(recognizer);
-  }
+  const assessment = new sdk.PronunciationAssessmentConfig(
+    referenceText,
+    sdk.PronunciationAssessmentGradingSystem.HundredMark,
+    sdk.PronunciationAssessmentGranularity.Phoneme,
+    // Skipped words can only be found when we know what should be said.
+    referenceText !== "",
+  );
+  assessment.phonemeAlphabet = "IPA";
+  assessment.applyTo(recognizer);
   let timer: ReturnType<typeof setTimeout> | undefined;
   try {
     recognizer.sessionStarted = onReady;
@@ -82,4 +81,11 @@ async function recognize(referenceText: string | undefined, onReady: () => void)
 export async function recordPronunciation(text: string, onReady: () => void): Promise<SpokenItem> {
   const { json } = await recognize(text, onReady);
   return parseAzureResult(json, text);
+}
+
+/** Free speech: what was said, plus its pronunciation scores. */
+export async function recordSpeech(onReady: () => void): Promise<SpokenItem> {
+  const { text, json } = await recognize("", onReady);
+  if (!text.trim()) throw new RecordingError("No speech was heard. Try again.");
+  return { ...parseAzureResult(json, text), completeness: 100 };
 }
