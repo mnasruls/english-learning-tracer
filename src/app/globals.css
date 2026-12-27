@@ -19,6 +19,46 @@
   --chart-before: #8791a6;
 }
 
+/* The same values twice: for a dark device, and for a dark choice in the settings. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #10151f;
+    --surface: #1a2130;
+    --line: #333d52;
+    --ink: #e8ecf5;
+    --muted: #a4aec3;
+    --accent: #9db4ff;
+    --on-accent: #101a3a;
+    --accent-soft: #263255;
+    --good: #7fd6a6;
+    --good-soft: #1b3a2b;
+    --warn: #f0c268;
+    --warn-soft: #3d3016;
+    --bad: #ff9d94;
+    --bad-soft: #45211f;
+    --chart-before: #6d7890;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #10151f;
+  --surface: #1a2130;
+  --line: #333d52;
+  --ink: #e8ecf5;
+  --muted: #a4aec3;
+  --accent: #9db4ff;
+  --on-accent: #101a3a;
+  --accent-soft: #263255;
+  --good: #7fd6a6;
+  --good-soft: #1b3a2b;
+  --warn: #f0c268;
+  --warn-soft: #3d3016;
+  --bad: #ff9d94;
+  --bad-soft: #45211f;
+  --chart-before: #6d7890;
+}
+
 @theme inline {
   --color-page: var(--page);
   --color-surface: var(--surface);

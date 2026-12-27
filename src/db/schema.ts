@@ -1,4 +1,5 @@
 import { sql } from "drizzle-orm";
+import type { CardInput } from "ts-fsrs";
 import {
   type AnyPgColumn,
   boolean,
@@ -19,7 +20,7 @@ import { AI_ERRORS } from "../lib/ai/errors";
 import { AI_KINDS } from "../lib/ai/kinds";
 import { CORRECTION_MODES } from "../lib/conversation/scenarios";
 import type { QuizResultItem } from "../lib/exercises/quiz";
-import { EXERCISE_TYPES, SKILLS, type ExerciseContent } from "../lib/exercises/types";
+import { EXERCISE_TYPES, SKILLS, type ExerciseContent, type Question } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
 import type { DictationItem } from "../lib/speech/dictation";
 import type { SpokenItem } from "../lib/speech/pronunciation";
@@ -40,6 +41,10 @@ export const users = pgTable(
     timezone: text().notNull().default("UTC"),
     /** Empty until the user takes or skips the placement test. */
     placedAt: timestamp("placed_at", { withTimezone: true }),
+    /** Activities per day that keep the streak alive. */
+    dailyGoal: integer("daily_goal").notNull().default(1),
+    /** Lets the other users see level, streak and activity. Never texts or mistakes. */
+    shareProgress: boolean("share_progress").notNull().default(false),
     createdAt: createdAt(),
     deletedAt: timestamp("deleted_at", { withTimezone: true }),
   },
@@ -290,4 +295,60 @@ export const messages = pgTable(
     createdAt: createdAt(),
   },
   (t) => [index("messages_conversation_idx").on(t.conversationId, t.id)],
+);
+
+export const words = pgTable(
+  "words",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    word: text().notNull(),
+    meaning: text().notNull().default(""),
+    example: text().notNull().default(""),
+    /** When the word should be reviewed next. */
+    due: timestamp({ withTimezone: true }).notNull().defaultNow(),
+    /** The memory state that ts-fsrs keeps for this word. */
+    card: jsonb().$type<CardInput>().notNull(),
+    createdAt: createdAt(),
+  },
+  (t) => [
+    uniqueIndex("words_user_word_uq").on(t.userId, sql`lower(${t.word})`),
+    index("words_due_idx").on(t.userId, t.due),
+  ],
+);
+
+export const wordReviews = pgTable(
+  "word_reviews",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    wordId: integer("word_id").references(() => words.id, { onDelete: "set null" }),
+    rating: integer().notNull(),
+    createdAt: createdAt(),
+  },
+  (t) => [index("word_reviews_user_idx").on(t.userId, t.createdAt)],
+);
+
+/** Quizzes written by the AI from the user's own mistakes. */
+export const mistakeQuizzes = pgTable(
+  "mistake_quizzes",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    category: text({ enum: MISTAKE_CATEGORIES }).notNull(),
+    rule: text().notNull(),
+    questions: jsonb().$type<Question[]>().notNull(),
+    result: jsonb().$type<QuizResultItem[]>(),
+    /** Questions that the user reported as wrong. They do not count. */
+    reported: jsonb().$type<number[]>().notNull().default([]),
+    createdAt: createdAt(),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }),
+  },
+  (t) => [index("mistake_quizzes_user_idx").on(t.userId, t.createdAt)],
 );

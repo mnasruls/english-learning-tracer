@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { DictationForm } from "@/components/dictation-form";
 import { QuizForm } from "@/components/quiz-form";
 import { SpeakingForm } from "@/components/speaking-form";
+import { WordForm } from "@/components/word-form";
 import { WritingForm } from "@/components/writing-form";
 import { requireUser } from "@/lib/auth/current-user";
 import { getExercise } from "@/lib/exercises/queries";
@@ -36,6 +37,14 @@ export default async function ExercisePage({ params }: Props) {
         <article className="card grid max-w-prose gap-3 text-lg leading-relaxed whitespace-pre-line">
           {exercise.content.text}
         </article>
+      )}
+      {exercise.type === "reading" && (
+        <details>
+          <summary className="link">Save a word from this text</summary>
+          <div className="mt-3">
+            <WordForm slug={exercise.slug} />
+          </div>
+        </details>
       )}
       {exercise.type === "similar_sounds" && <p className="card max-w-prose">{exercise.content.tip}</p>}
       {(exercise.type === "read_aloud" || exercise.type === "similar_sounds") && (

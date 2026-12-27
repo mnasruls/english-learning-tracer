@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CreateQuiz } from "@/components/create-quiz";
 import { MistakeBars } from "@/components/mistake-bars";
 import { ReportLoader } from "@/components/report-loader";
 import { ReportView } from "@/components/report-view";
 import { SkillChart } from "@/components/skill-chart";
 import { TrendLabel } from "@/components/trend-label";
-import { SKILL_BAND_LABELS, SKILL_BANDS } from "@/lib/ai/assessment-schema";
+import { CATEGORY_LABELS, SKILL_BAND_LABELS, SKILL_BANDS } from "@/lib/ai/assessment-schema";
 import { stepLabel } from "@/lib/ai/bands";
 import { requireUser } from "@/lib/auth/current-user";
 import { formatDate } from "@/lib/dates";
 import { exerciseTitles } from "@/lib/exercises/queries";
 import { SKILL_LABELS } from "@/lib/exercises/types";
+import { topCategory } from "@/lib/mistake-quiz/quiz";
 import { loadProgress } from "@/lib/progress/queries";
 import { getLatestReport, lastWeek, wasActive } from "@/lib/progress/report";
 import { computeStats, MIN_WRITINGS, type Writing } from "@/lib/progress/stats";
@@ -46,6 +48,7 @@ export default async function ProgressPage() {
   const week = lastWeek(now, user.timezone);
   const reportMissing = latest?.weekStart !== week.start && wasActive(data, week, user.timezone);
   const titles = latest ? await exerciseTitles(latest.report.exercises.map((e) => e.slug)) : new Map();
+  const practice = await topCategory(user.id);
   const speech = await loadSpeechProgress(user.id);
   const soundLinks = await soundExercises(speech.sounds.map((s) => s.ipa));
   const speaking = data.scored.filter((s) => s.skill === "speaking");
@@ -57,7 +60,12 @@ export default async function ProgressPage() {
 
   return (
     <>
-      <h1>Progress</h1>
+      <div className="flex flex-wrap items-baseline justify-between gap-3">
+        <h1>Progress</h1>
+        <Link href="/history" className="link">
+          History
+        </Link>
+      </div>
       {reportMissing && <ReportLoader />}
       {latest && <ReportView report={latest.report} weekStart={latest.weekStart} titles={titles} />}
 
@@ -243,6 +251,16 @@ export default async function ProgressPage() {
         <section className="grid gap-3">
           <h2>Most common mistakes, per 100 words</h2>
           <MistakeBars items={stats.topMistakes} />
+        </section>
+      )}
+
+      {practice && (
+        <section className="card grid gap-3">
+          <h2>Practise your own mistakes</h2>
+          <p>
+            Your most common problem in the last 8 weeks: <strong>{CATEGORY_LABELS[practice.category]}</strong>.
+          </p>
+          <CreateQuiz />
         </section>
       )}
 

@@ -13,7 +13,9 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </Link>
         <Nav />
         <form action={logoutAction} className="ml-auto flex items-center gap-3 text-sm">
-          <span className="text-muted">{user.username}</span>
+          <Link href="/settings" className="flex min-h-10 items-center font-bold text-accent" aria-label={`Settings for ${user.username}`}>
+            {user.username}
+          </Link>
           <button className="min-h-10 font-bold text-accent">Log out</button>
         </form>
       </header>

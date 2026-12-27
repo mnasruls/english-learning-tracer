@@ -10,7 +10,7 @@ import { gradeQuiz } from "@/lib/exercises/quiz";
 import { gradeDictation } from "@/lib/speech/dictation";
 import { spokenItemSchema, type SpokenItem } from "@/lib/speech/pronunciation";
 import { saveSpeaking } from "@/lib/speech/save";
-import { countWords, MAX_WORDS } from "@/lib/words";
+import { countWords, MAX_WORDS } from "@/lib/count-words";
 
 export type SubmitState = { error?: string };
 

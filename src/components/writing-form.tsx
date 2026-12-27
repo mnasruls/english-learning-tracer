@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useEffect, useRef, useState } from "react";
-import { countWords } from "@/lib/words";
+import { countWords } from "@/lib/count-words";
 
 type State = { error?: string };
 

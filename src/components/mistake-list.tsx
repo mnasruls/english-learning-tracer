@@ -1,3 +1,4 @@
+import { SaveWordButton } from "./word-form";
 import { CATEGORY_LABELS, type MistakeCategory } from "@/lib/ai/assessment-schema";
 
 type Mistake = { id: number; original: string; correction: string; category: MistakeCategory; explanation: string };
@@ -14,7 +15,12 @@ export function MistakeList({ mistakes }: { mistakes: Mistake[] }) {
             <ins className="font-bold text-good no-underline">{m.correction || "(remove)"}</ins>
           </p>
           <p>{m.explanation}</p>
-          <p className="text-sm text-muted">{CATEGORY_LABELS[m.category]}</p>
+          <div className="flex flex-wrap items-center justify-between gap-x-4">
+            <p className="text-sm text-muted">{CATEGORY_LABELS[m.category]}</p>
+            {["spelling", "word_choice"].includes(m.category) && m.correction && m.correction.length <= 80 && (
+              <SaveWordButton word={m.correction} meaning="" example={`Not “${m.original}”. ${m.explanation}`} />
+            )}
+          </div>
         </li>
       ))}
     </ol>

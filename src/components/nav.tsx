@@ -7,8 +7,8 @@ const LINKS = [
   { href: "/", label: "Home" },
   { href: "/levels", label: "Practice" },
   { href: "/conversation", label: "Talk" },
+  { href: "/words", label: "Words" },
   { href: "/progress", label: "Progress" },
-  { href: "/history", label: "History" },
 ];
 
 export function Nav() {

@@ -40,3 +40,34 @@ Writing is checked by the Claude API. Create an API key in the [Claude Console](
 ## Pronunciation
 
 Recordings are scored by [Azure Speech](https://azure.microsoft.com/products/ai-services/ai-speech). Create a Speech resource and set `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`. Audio goes from the browser straight to Azure; this app stores only the scores. Browsers allow the microphone only on `https://` or `localhost`.
+
+## Put it online
+
+The app fits in the free plans of [Neon](https://neon.com) (database) and [Vercel](https://vercel.com) (hosting).
+
+1. Create a Neon project. Copy its **pooled** connection string.
+2. Prepare the database from your computer. Variables set in the shell win over `.env`:
+
+   ```sh
+   export DATABASE_URL='postgres://…'
+   npm run db:migrate
+   npm run content:sync
+   npm run user:create      # once per person
+   unset DATABASE_URL
+   ```
+
+3. Import the GitHub repository in Vercel and add the environment variables from `.env.example`: `DATABASE_URL`, `ANTHROPIC_API_KEY`, `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`. Never give them a name that starts with `NEXT_PUBLIC_`.
+4. On your phone, open the site and choose "Add to Home Screen".
+
+After an update that adds a file to `drizzle/` or changes `content/`, repeat the two database commands in step 2.
+
+## What the AI really costs
+
+Every AI request is saved with its token counts:
+
+```sql
+SELECT kind, model, count(*), sum(input_tokens) AS input, sum(output_tokens) AS output
+FROM ai_usage GROUP BY kind, model;
+```
+
+The limits per person per day are in `src/lib/ai/kinds.ts`.

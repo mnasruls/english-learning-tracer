@@ -12,7 +12,7 @@ import { placementBands } from "@/lib/exercises/placement-data";
 import { getAttempt, getExercise, listAttempts, listExercises, saveAttempt } from "@/lib/exercises/queries";
 import { gradeQuiz, toPublicQuestion } from "@/lib/exercises/quiz";
 import { LEVELS } from "@/lib/levels";
-import { countWords } from "@/lib/words";
+import { countWords } from "@/lib/count-words";
 import { makeUser, resetDb } from "./helpers";
 
 beforeEach(resetDb);

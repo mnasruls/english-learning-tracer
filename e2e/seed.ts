@@ -1,13 +1,19 @@
 import { randomUUID } from "node:crypto";
 import { closeDb } from "../src/db";
-import { findActiveUser } from "../src/lib/auth/users";
+import { createUser } from "../src/lib/auth/users";
 import { getExercise } from "../src/lib/exercises/queries";
 import type { SpokenItem } from "../src/lib/speech/pronunciation";
 import { saveSpeaking } from "../src/lib/speech/save";
 import { seedWriting } from "../tests/support/seed-progress";
 
+// Each browser test has its own user, because the tests run side by side.
+const names = ["adik", "budi", "tamu", "baru", "bicara", "kata", "atur"];
+const people = await Promise.all(
+  names.map((username) => createUser({ username, password: "e2e password 123", timezone: "Asia/Jakarta" })),
+);
+
 // Three months of slowly improving work for "adik".
-const user = (await findActiveUser("adik"))!;
+const user = people[0]!;
 for (let i = 0; i < 24; i++) {
   const daysAgo = 90 - i * 3.7;
   await seedWriting(user.id, daysAgo, 3 + Math.floor(i / 5) + (i % 3 === 0 ? 1 : 0), {

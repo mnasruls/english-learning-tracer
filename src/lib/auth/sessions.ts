@@ -24,6 +24,8 @@ export async function getSessionUser(token: string) {
       currentLevel: users.currentLevel,
       timezone: users.timezone,
       placedAt: users.placedAt,
+      dailyGoal: users.dailyGoal,
+      shareProgress: users.shareProgress,
     })
     .from(sessions)
     .innerJoin(users, eq(users.id, sessions.userId))

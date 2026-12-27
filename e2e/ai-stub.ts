@@ -22,6 +22,15 @@ await startAiStub(async (body) => {
   }
   const properties = body.output_config?.format?.schema.properties ?? {};
   if ("not_improved" in properties) return { json: report };
+  if ("rule" in properties) {
+    const questions = ["I ___ a cat.", "We ___ time.", "They ___ a car."].map((q) => ({
+      q,
+      answer: "have",
+      wrong: ["has", "having"],
+      why: "Use have here.",
+    }));
+    return { json: { rule: "Use have with I, you, we and they.", questions } };
+  }
   if ("tips" in properties) return { json: { tips: [{ sound: "/θ/ in think", advice: "Tongue between your teeth." }] } };
   return { json: sampleAssessment };
 }, 3198);

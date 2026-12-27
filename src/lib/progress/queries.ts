@@ -4,7 +4,7 @@ import { getDb } from "../../db";
 import { assessments, attempts, conversations, exercises, messages, mistakes } from "../../db/schema";
 import type { MistakeCategory } from "../ai/assessment-schema";
 import type { Level } from "../levels";
-import { countWords } from "../words";
+import { countWords } from "../count-words";
 import type { ProgressData } from "./stats";
 
 export const loadProgress = cache(async (userId: number): Promise<ProgressData> => {
