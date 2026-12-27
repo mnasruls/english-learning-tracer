@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "intermediate-read-weather-report",
+    "title": "Weather report",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "It will be cloudy in the north this morning.",
+        "Heavy rain is expected later in the afternoon.",
+        "Temperatures will reach thirty degrees by Thursday.",
+        "Remember to take an umbrella with you.",
+        "The weekend should be warm and dry."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-giving-directions",
+    "title": "Giving directions",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Go straight ahead until you reach the traffic lights.",
+        "Turn left at the corner, opposite the library.",
+        "The museum is just past the old bridge.",
+        "It takes about fifteen minutes on foot.",
+        "If you see the hospital, you have gone too far."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-telling-a-story",
+    "title": "Telling a story",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "I was walking home when I heard a strange noise.",
+        "At first I thought it was only the wind.",
+        "Then I noticed a tiny kitten under a car.",
+        "It was wet, hungry and very frightened.",
+        "We have lived together ever since."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-health-advice",
+    "title": "Health advice",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "You should drink at least six glasses of water a day.",
+        "Try to get enough sleep, especially during the week.",
+        "Regular exercise is good for your heart.",
+        "It is better to eat slowly and enjoy your meal.",
+        "If the pain does not stop, see a doctor."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-city-life",
+    "title": "City life",
+    "type": "read_aloud",
+    "isCheckpoint": true,
+    "content": {
+      "items": [
+        "I moved to the city three years ago to look for work.",
+        "At first everything seemed too fast and too noisy.",
+        "I missed the quiet evenings in my village.",
+        "Now I have good friends and a comfortable flat.",
+        "I would never have learned so much if I had stayed."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-sounds-think-and-sink",
+    "title": "Sounds: think and sink",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "θ",
+        "s"
+      ],
+      "tip": "For \"th\", put the tip of your tongue lightly between your teeth and blow air. For \"s\", keep the tongue behind your teeth.",
+      "items": [
+        "think",
+        "sink",
+        "mouth",
+        "mouse",
+        "I think the sink is full.",
+        "Something is wrong with my mouth."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-sounds-zoo-and-sue",
+    "title": "Sounds: zoo and Sue",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "z",
+        "s"
+      ],
+      "tip": "Both sounds have the same position. For \"z\", add your voice so that you feel a buzz.",
+      "items": [
+        "zoo",
+        "Sue",
+        "eyes",
+        "ice",
+        "Sue saw zebras at the zoo.",
+        "His eyes were cold as ice."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-sounds-she-and-see",
+    "title": "Sounds: she and see",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ʃ",
+        "s"
+      ],
+      "tip": "For \"sh\", round your lips and pull your tongue back a little.",
+      "items": [
+        "she",
+        "see",
+        "shoe",
+        "sue",
+        "She sees six ships.",
+        "Should I sell these shoes?"
+      ]
+    }
+  }
+]

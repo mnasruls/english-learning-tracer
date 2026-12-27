@@ -24,7 +24,7 @@ export type Writing = Record<SkillBand, number> & {
 };
 export type ProgressData = {
   writings: Writing[];
-  scored: { date: Date; skill: Skill; score: number }[];
+  scored: { date: Date; skill: Skill; score: number; title: string; isCheckpoint: boolean }[];
   activity: { date: Date; words: number }[];
 };
 
@@ -142,6 +142,8 @@ export function suggestNextLevel(current: Level, writings: Writing[]): Level | u
 }
 
 export function checkpointDue(writings: Writing[], today: string, timeZone: string) {
-  const last = writings.filter((w) => w.isCheckpoint).at(-1);
-  return !last || addDays(dayKey(last.date, timeZone), CHECKPOINT_DAYS) <= today;
+  return isDue(writings.filter((w) => w.isCheckpoint).at(-1)?.date, today, timeZone);
 }
+
+export const isDue = (last: Date | null | undefined, today: string, timeZone: string) =>
+  !last || addDays(dayKey(last, timeZone), CHECKPOINT_DAYS) <= today;

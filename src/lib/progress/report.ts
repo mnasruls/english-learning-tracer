@@ -9,6 +9,7 @@ import { explanationStyle, HONESTY_RULES } from "../ai/rubric";
 import { withUsage } from "../ai/usage";
 import type { SessionUser } from "../auth/sessions";
 import { listExercises } from "../exercises/queries";
+import { loadSpeechProgress } from "../speech/queries";
 import { loadProgress, recentMistakes } from "./queries";
 import { reportSchema, type Report } from "./report-schema";
 import { computeStats, type ProgressData } from "./stats";
@@ -80,9 +81,10 @@ export async function createWeeklyReport(user: SessionUser, now = new Date()): P
   if (!claimed) return "exists";
 
   try {
-    const [exercises, mistakes] = await Promise.all([
+    const [exercises, mistakes, speech] = await Promise.all([
       listExercises(user.id, user.currentLevel),
       recentMistakes(user.id, new Date(now.getTime() - 35 * 86_400_000)),
+      loadSpeechProgress(user.id),
     ]);
     const top = new Set(stats.fourWeeks.topMistakes.slice(0, 3).map((m) => m.category));
     const input = {
@@ -100,6 +102,8 @@ export async function createWeeklyReport(user: SessionUser, now = new Date()): P
         ]),
       ),
       mistakes: mistakes.filter((m) => top.has(m.category)).slice(0, 20),
+      weak_sounds: speech.sounds,
+      misspelled_in_dictation: speech.misspelled,
       exercises: exercises.map((e) => ({ slug: e.slug, title: e.title, skill: e.skill, done_before: e.done })),
     };
     const { data: report, usage } = await withUsage(user.id, "report", () =>

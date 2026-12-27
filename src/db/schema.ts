@@ -18,6 +18,9 @@ import { AI_KINDS } from "../lib/ai/kinds";
 import type { QuizResultItem } from "../lib/exercises/quiz";
 import { EXERCISE_TYPES, SKILLS, type ExerciseContent } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
+import type { DictationItem } from "../lib/speech/dictation";
+import type { SpokenItem } from "../lib/speech/pronunciation";
+import type { Tips } from "../lib/speech/tips-schema";
 import type { Report } from "../lib/progress/report-schema";
 import type { Stats } from "../lib/progress/stats";
 
@@ -91,7 +94,12 @@ export const exercises = pgTable(
 );
 
 /** `result` keeps the questions as they were, so later content changes do not alter history. */
-export type AttemptAnswer = { kind: "quiz"; result: QuizResultItem[] } | { kind: "writing"; text: string };
+export type AttemptAnswer =
+  | { kind: "quiz"; result: QuizResultItem[] }
+  | { kind: "writing"; text: string }
+  | { kind: "dictation"; result: DictationItem[] }
+  /** The scores are in `pronunciation_results`. */
+  | { kind: "speaking" };
 
 export const ATTEMPT_STATUSES = ["pending", "done", "failed"] as const;
 
@@ -202,4 +210,26 @@ export const progressReports = pgTable(
     createdAt: createdAt(),
   },
   (t) => [uniqueIndex("progress_reports_week_uq").on(t.userId, t.weekStart)],
+);
+
+/** Only scores are kept, never the recording. */
+export const pronunciationResults = pgTable(
+  "pronunciation_results",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    attemptId: integer("attempt_id")
+      .unique()
+      .references(() => attempts.id, { onDelete: "cascade" }),
+    /** Averages, 0-100. */
+    accuracy: integer().notNull(),
+    fluency: integer().notNull(),
+    completeness: integer().notNull(),
+    details: jsonb().$type<SpokenItem[]>().notNull(),
+    tips: jsonb().$type<Tips>(),
+    createdAt: createdAt(),
+  },
+  (t) => [index("pronunciation_results_user_idx").on(t.userId, t.createdAt)],
 );

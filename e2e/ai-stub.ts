@@ -17,6 +17,7 @@ await startAiStub(async (body) => {
   await new Promise((done) => setTimeout(done, 500));
   const properties = body.output_config?.format?.schema.properties ?? {};
   if ("not_improved" in properties) return { json: report };
+  if ("tips" in properties) return { json: { tips: [{ sound: "/θ/ in think", advice: "Tongue between your teeth." }] } };
   return { json: sampleAssessment };
 }, 3198);
 console.log("AI stub is ready");

@@ -36,3 +36,7 @@ Exercises are JSON files in `content/<level>/`. Edit them, then run `npm run con
 Writing is checked by the Claude API. Create an API key in the [Claude Console](https://platform.claude.com), set a monthly spend limit there, and put the key in `.env` as `ANTHROPIC_API_KEY`. The default model, `claude-opus-5-6`, requires Anthropic to keep requests for 30 days.
 
 `npm run ai:check` measures how accurate and steady the judge is. It costs roughly $2. Run it before you trust the scores, and again after you change the model or `src/lib/ai/rubric.ts`. The samples in `scripts/ai-samples.json` were written for this project to match each level; they are not official exam texts.
+
+## Pronunciation
+
+Recordings are scored by [Azure Speech](https://azure.microsoft.com/products/ai-services/ai-speech). Create a Speech resource and set `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`. Audio goes from the browser straight to Azure; this app stores only the scores. Browsers allow the microphone only on `https://` or `localhost`.

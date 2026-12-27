@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DictationForm } from "@/components/dictation-form";
 import { QuizForm } from "@/components/quiz-form";
+import { SpeakingForm } from "@/components/speaking-form";
 import { WritingForm } from "@/components/writing-form";
 import { requireUser } from "@/lib/auth/current-user";
 import { getExercise } from "@/lib/exercises/queries";
 import { toPublicQuestion } from "@/lib/exercises/quiz";
 import { LEVEL_INFO } from "@/lib/levels";
-import { submitQuiz, submitWriting } from "./actions";
+import { submitDictation, submitQuiz, submitSpeaking, submitWriting } from "./actions";
 
 // The AI check runs after a writing is submitted from this page.
 export const maxDuration = 300;
@@ -35,7 +37,22 @@ export default async function ExercisePage({ params }: Props) {
           {exercise.content.text}
         </article>
       )}
-      {exercise.type === "writing" ? (
+      {exercise.type === "similar_sounds" && <p className="card max-w-prose">{exercise.content.tip}</p>}
+      {(exercise.type === "read_aloud" || exercise.type === "similar_sounds") && (
+        <SpeakingForm
+          slug={exercise.slug}
+          items={exercise.content.items}
+          save={submitSpeaking.bind(null, exercise.slug)}
+        />
+      )}
+      {exercise.type === "dictation" && (
+        <DictationForm
+          slug={exercise.slug}
+          count={exercise.content.items.length}
+          action={submitDictation.bind(null, exercise.slug)}
+        />
+      )}
+      {exercise.type === "writing" && (
         <>
           <p className="card max-w-prose text-lg">{exercise.content.prompt}</p>
           <WritingForm
@@ -46,7 +63,8 @@ export default async function ExercisePage({ params }: Props) {
             isCheckpoint={exercise.isCheckpoint}
           />
         </>
-      ) : (
+      )}
+      {(exercise.type === "grammar_quiz" || exercise.type === "reading") && (
         <QuizForm
           action={submitQuiz.bind(null, exercise.slug)}
           questions={exercise.content.questions.map(toPublicQuestion)}

@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "professional-read-opening-a-meeting",
+    "title": "Opening a meeting",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Good morning, everyone, and thank you for joining us.",
+        "We have three items on the agenda today.",
+        "Let us start with a brief update from the sales team.",
+        "Please feel free to interrupt if anything is unclear.",
+        "We should be finished by half past eleven."
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-presenting-results",
+    "title": "Presenting results",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "As you can see, revenue rose by twelve percent.",
+        "The growth was mainly due to our new subscription service.",
+        "However, costs also increased during the third quarter.",
+        "We therefore recommend a more cautious budget.",
+        "I will be happy to answer your questions now."
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-on-the-phone",
+    "title": "On the phone",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Could you put me through to the accounts department, please?",
+        "I am afraid she is in a meeting at the moment.",
+        "Would you like to leave a message?",
+        "Let me check that I have written it down correctly.",
+        "I will call you back before the end of the day."
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-job-interview",
+    "title": "Job interview",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "I have worked in customer service for six years.",
+        "My main responsibility was training new colleagues.",
+        "I introduced a system that reduced waiting times by a third.",
+        "I work well under pressure, and I enjoy solving problems.",
+        "What would success look like in the first six months?"
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-project-update",
+    "title": "Project update",
+    "type": "read_aloud",
+    "isCheckpoint": true,
+    "content": {
+      "items": [
+        "The project is on schedule, but there are two risks.",
+        "First, our supplier has delayed the delivery until February.",
+        "Second, we have not received approval from the legal team.",
+        "I suggest that we arrange a call before Thursday.",
+        "If we act quickly, the launch date will not change."
+      ]
+    }
+  },
+  {
+    "slug": "professional-sounds-chairs-and-shares",
+    "title": "Sounds: chairs and shares",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "tʃ",
+        "ʃ"
+      ],
+      "tip": "For \"ch\", stop the air first with your tongue, then release it. \"Sh\" flows without a stop.",
+      "items": [
+        "chairs",
+        "shares",
+        "watch",
+        "wash",
+        "Each chairperson checked the shares.",
+        "She chose to change the schedule."
+      ]
+    }
+  },
+  {
+    "slug": "professional-sounds-job-and-yes",
+    "title": "Sounds: job and yes",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "dʒ",
+        "j"
+      ],
+      "tip": "For the \"j\" in \"job\", the tongue touches the roof of your mouth first. For the \"y\" in \"yes\", it never touches.",
+      "items": [
+        "job",
+        "yes",
+        "jet",
+        "yet",
+        "The junior manager has not joined yet.",
+        "Use your judgement on the budget."
+      ]
+    }
+  },
+  {
+    "slug": "professional-sounds-low-and-law",
+    "title": "Sounds: low and law",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "oʊ",
+        "ɔ"
+      ],
+      "tip": "For \"low\", start open and round your lips as you finish. For \"law\", the lips stay in one position.",
+      "items": [
+        "low",
+        "law",
+        "coat",
+        "caught",
+        "The law on loans was long.",
+        "We bought a small boat at low cost."
+      ]
+    }
+  }
+]

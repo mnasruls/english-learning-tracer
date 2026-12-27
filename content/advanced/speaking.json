@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "advanced-read-tongue-control",
+    "title": "Tongue control",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "The sixth sister swiftly sold the thick silk scarves.",
+        "Whether the weather is warm or worse, we will walk.",
+        "Three thousand thoughtful athletes thanked their therapists.",
+        "Rural libraries rarely require regular repairs."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-word-stress",
+    "title": "Word stress",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "The photographer studied photography before selling a photograph.",
+        "An economist analysed the economic effects on the economy.",
+        "They refused to throw away the refuse.",
+        "The political debate divided even experienced politicians."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-a-short-lecture",
+    "title": "A short lecture",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Memory is less like a recording than a story retold.",
+        "Each time we recall an event, we quietly rebuild it.",
+        "Confidence, unfortunately, tells us little about accuracy.",
+        "What we need is not every detail, but a reliable guide."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-linking-words-together",
+    "title": "Linking words together",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "I should have asked him about it a little earlier.",
+        "What are you going to do with all of it?",
+        "She picked it up and put it on an empty shelf.",
+        "Not at all, it was a pleasure to be of assistance."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-an-opinion",
+    "title": "An opinion",
+    "type": "read_aloud",
+    "isCheckpoint": true,
+    "content": {
+      "items": [
+        "Convenience is often presented as though it had no price.",
+        "Yet the effort we removed was seldom only effort.",
+        "A queue was also a place where neighbours exchanged news.",
+        "I am not suggesting that we should restore it.",
+        "We should simply notice what has quietly disappeared."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-sounds-then-and-den",
+    "title": "Sounds: then and den",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ð",
+        "d"
+      ],
+      "tip": "For the \"th\" in \"then\", keep the tongue tip between your teeth and use your voice. Do not stop the air as you do for \"d\".",
+      "items": [
+        "then",
+        "den",
+        "breathe",
+        "breed",
+        "They did this the other day.",
+        "My brother would rather go there."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-sounds-full-and-fool",
+    "title": "Sounds: full and fool",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ʊ",
+        "u"
+      ],
+      "tip": "For \"full\", relax your lips and keep it short. For \"fool\", round your lips tightly and hold the sound.",
+      "items": [
+        "full",
+        "fool",
+        "pull",
+        "pool",
+        "The pool is full of fools.",
+        "Look, he took the blue book too."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-sounds-cut-and-cot",
+    "title": "Sounds: cut and cot",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ʌ",
+        "ɑ"
+      ],
+      "tip": "For \"cut\", the mouth is almost closed and relaxed. For \"cot\", open it wide.",
+      "items": [
+        "cut",
+        "cot",
+        "luck",
+        "lock",
+        "My uncle locked his lunch in the box.",
+        "Someone got stuck at the bus stop."
+      ]
+    }
+  }
+]

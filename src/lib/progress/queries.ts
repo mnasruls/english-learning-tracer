@@ -37,11 +37,14 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
         date: attempts.submittedAt,
         skill: exercises.skill,
         score: attempts.score,
+        title: exercises.title,
+        isCheckpoint: exercises.isCheckpoint,
         wordCount: attempts.wordCount,
       })
       .from(attempts)
       .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
-      .where(eq(attempts.userId, userId)),
+      .where(eq(attempts.userId, userId))
+      .orderBy(asc(attempts.submittedAt), asc(attempts.id)),
   ]);
   return {
     writings: writings.map(({ answer, wordCount, ...w }) => ({
@@ -49,22 +52,24 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
       wordCount: wordCount ?? 0,
       text: answer.kind === "writing" ? answer.text : "",
     })),
-    scored: all.flatMap(({ date, skill, score }) => (score === null ? [] : [{ date, skill, score }])),
+    scored: all.flatMap(({ date, skill, score, title, isCheckpoint }) =>
+      score === null ? [] : [{ date, skill, score, title, isCheckpoint }],
+    ),
     activity: all.map(({ date, wordCount }) => ({ date, words: wordCount ?? 0 })),
   };
 });
 
 /** The checkpoint this user did longest ago, or never. */
-export async function nextCheckpoint(userId: number, level: Level) {
+export async function nextCheckpoint(userId: number, level: Level, type: "writing" | "read_aloud" = "writing") {
   const last = max(attempts.submittedAt);
   const [row] = await getDb()
-    .select({ slug: exercises.slug, title: exercises.title })
+    .select({ slug: exercises.slug, title: exercises.title, last })
     .from(exercises)
     .leftJoin(attempts, and(eq(attempts.exerciseId, exercises.id), eq(attempts.userId, userId)))
     .where(
       and(
         eq(exercises.level, level),
-        eq(exercises.type, "writing"),
+        eq(exercises.type, type),
         eq(exercises.isCheckpoint, true),
         eq(exercises.isActive, true),
       ),

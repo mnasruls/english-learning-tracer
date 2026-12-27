@@ -5,15 +5,10 @@ import { toAiError, type Usage } from "./client";
 import { AiError } from "./errors";
 import { DAILY_LIMITS, type AiKind } from "./kinds";
 
-/** Checks the limit, runs the request, and records its tokens. */
-export async function withUsage<T extends { usage: Usage }>(
-  userId: number,
-  kind: AiKind,
-  request: () => Promise<T>,
-): Promise<T> {
-  const db = getDb();
-  // Reserve a place first, so parallel requests cannot pass the limit together.
-  const reservation = await db.transaction(async (tx) => {
+/** Counts one request, or throws when the daily limit is reached. */
+export function reserveUsage(userId: number, kind: AiKind) {
+  return getDb().transaction(async (tx) => {
+    // The lock stops parallel requests from passing the limit together.
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext('ai_usage'), ${userId})`);
     const used = await tx.$count(
       aiUsage,
@@ -25,17 +20,27 @@ export async function withUsage<T extends { usage: Usage }>(
     );
     if (used >= DAILY_LIMITS[kind]) throw new AiError("limit", false);
     const [row] = await tx.insert(aiUsage).values({ userId, kind }).returning({ id: aiUsage.id });
-    return row!;
+    return row!.id;
   });
+}
 
+export const cancelUsage = (id: number) => getDb().delete(aiUsage).where(eq(aiUsage.id, id));
+
+/** Checks the limit, runs the request, and records its tokens. */
+export async function withUsage<T extends { usage: Usage }>(
+  userId: number,
+  kind: AiKind,
+  request: () => Promise<T>,
+): Promise<T> {
+  const reservation = await reserveUsage(userId, kind);
   try {
     const result = await request();
-    await db.update(aiUsage).set(result.usage).where(eq(aiUsage.id, reservation.id));
+    await getDb().update(aiUsage).set(result.usage).where(eq(aiUsage.id, reservation));
     return result;
   } catch (error) {
     const aiError = toAiError(error);
     console.error(`AI ${kind} failed: ${aiError.code}`, aiError.cause ?? "");
-    if (!aiError.billed) await db.delete(aiUsage).where(eq(aiUsage.id, reservation.id));
+    if (!aiError.billed) await cancelUsage(reservation);
     throw aiError;
   }
 }

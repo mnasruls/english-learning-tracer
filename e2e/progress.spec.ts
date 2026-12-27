@@ -12,7 +12,7 @@ test("the progress page shows charts and writes the weekly report", async ({ pag
 });
 
 test("a new user sees what to do first", async ({ page }) => {
-  await logIn(page, "tamu");
+  await logIn(page, "baru");
   await page.goto("/progress");
   await expect(page.getByRole("link", { name: "Choose an exercise" })).toBeVisible();
 });

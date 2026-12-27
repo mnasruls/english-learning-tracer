@@ -1,12 +1,14 @@
 import { z } from "zod";
 
-export const SKILLS = ["grammar", "reading", "writing"] as const;
+export const SKILLS = ["grammar", "reading", "writing", "speaking", "listening"] as const;
 export type Skill = (typeof SKILLS)[number];
 
 export const SKILL_LABELS: Record<Skill, string> = {
   grammar: "Grammar",
   reading: "Reading",
   writing: "Writing",
+  speaking: "Speaking",
+  listening: "Listening",
 };
 
 export const questionSchema = z
@@ -24,6 +26,9 @@ const base = {
   title: z.string().min(1),
   isCheckpoint: z.boolean().default(false),
 };
+
+/** Each item is one recording, which must stay well under 30 seconds. */
+const spokenItems = z.array(z.string().min(1).max(160)).min(3).max(8);
 
 /** One schema per exercise type. `content/` files are checked against these. */
 export const exerciseFileSchema = z.discriminatedUnion("type", [
@@ -46,18 +51,48 @@ export const exerciseFileSchema = z.discriminatedUnion("type", [
       maxWords: z.int().positive(),
     }),
   }),
+  z.strictObject({
+    ...base,
+    type: z.literal("read_aloud"),
+    content: z.strictObject({ items: spokenItems }),
+  }),
+  z.strictObject({
+    ...base,
+    type: z.literal("similar_sounds"),
+    content: z.strictObject({
+      /** IPA symbols as Azure Speech writes them for US English. */
+      sounds: z.array(z.string().min(1)).length(2),
+      tip: z.string().min(1),
+      items: spokenItems,
+    }),
+  }),
+  z.strictObject({
+    ...base,
+    type: z.literal("dictation"),
+    content: z.strictObject({ items: spokenItems }),
+  }),
 ]);
 export type ExerciseFile = z.infer<typeof exerciseFileSchema>;
 export type ExerciseType = ExerciseFile["type"];
 export type ExerciseContent = ExerciseFile["content"];
 export type ContentOf<T extends ExerciseType> = Extract<ExerciseFile, { type: T }>["content"];
 
-export const EXERCISE_TYPES = ["grammar_quiz", "reading", "writing"] as const satisfies ExerciseType[];
+export const EXERCISE_TYPES = [
+  "grammar_quiz",
+  "reading",
+  "writing",
+  "read_aloud",
+  "similar_sounds",
+  "dictation",
+] as const satisfies ExerciseType[];
 
 export const SKILL_OF: Record<ExerciseType, Skill> = {
   grammar_quiz: "grammar",
   reading: "reading",
   writing: "writing",
+  read_aloud: "speaking",
+  similar_sounds: "speaking",
+  dictation: "listening",
 };
 
 export const placementSchema = z.array(

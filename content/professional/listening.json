@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "professional-dictation-emails",
+    "title": "Emails",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Please find the invoice attached.",
+        "I apologise for the inconvenience.",
+        "We look forward to receiving your feedback.",
+        "Thank you for your prompt reply."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-meetings",
+    "title": "Meetings",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Let us postpone the discussion until Tuesday.",
+        "Who is responsible for this account?",
+        "The schedule is no longer realistic.",
+        "Could everyone please review the minutes?"
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-money-and-results",
+    "title": "Money and results",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Our revenue exceeded expectations.",
+        "The budget was approved without changes.",
+        "We expect a slight decrease in expenses.",
+        "Please submit your receipts by Friday."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-people-at-work",
+    "title": "People at work",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "She manages a multilingual team.",
+        "My colleague is on maternity leave.",
+        "All employees must attend the training.",
+        "He has excellent communication skills."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-business-words",
+    "title": "Business words",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "We need a temporary solution.",
+        "The entrepreneur signed a new lease.",
+        "Customer loyalty is essential.",
+        "The negotiations were surprisingly brief."
+      ]
+    }
+  }
+]

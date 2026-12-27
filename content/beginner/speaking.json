@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "beginner-read-numbers-and-days",
+    "title": "Numbers and days",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "thirteen",
+        "thirty",
+        "Wednesday",
+        "Thursday",
+        "The third of February."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-food-words",
+    "title": "Food words",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "vegetables",
+        "chocolate",
+        "bread and butter",
+        "a glass of water",
+        "I would like some orange juice."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-saying-hello",
+    "title": "Saying hello",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Nice to meet you.",
+        "How are you today?",
+        "My name is easy to remember.",
+        "Where do you come from?",
+        "See you tomorrow morning."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-at-the-shop",
+    "title": "At the shop",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "How much is this shirt?",
+        "Can I try it on?",
+        "It is too small for me.",
+        "Do you have a bigger size?",
+        "Thank you very much for your help."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-my-home",
+    "title": "My home",
+    "type": "read_aloud",
+    "isCheckpoint": true,
+    "content": {
+      "items": [
+        "I live in a small house near the river.",
+        "There are three rooms and a kitchen.",
+        "My brother and I share a bedroom.",
+        "We usually eat dinner together at seven.",
+        "On Sundays my mother works in the garden."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-sounds-ship-and-sheep",
+    "title": "Sounds: ship and sheep",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ɪ",
+        "i"
+      ],
+      "tip": "For \"ship\", keep your mouth relaxed and the sound short. For \"sheep\", smile a little and make it longer.",
+      "items": [
+        "ship",
+        "sheep",
+        "live",
+        "leave",
+        "The sheep is on the ship.",
+        "Please sit in this seat."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-sounds-bed-and-bad",
+    "title": "Sounds: bed and bad",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ɛ",
+        "æ"
+      ],
+      "tip": "For \"bad\", open your mouth wider and drop your jaw more than for \"bed\".",
+      "items": [
+        "bed",
+        "bad",
+        "pen",
+        "pan",
+        "The man met ten men.",
+        "I had a bad bed."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-sounds-fan-and-van",
+    "title": "Sounds: fan and van",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "f",
+        "v"
+      ],
+      "tip": "Both sounds touch the top teeth to the lower lip. For \"v\", add your voice: you should feel your lip buzz.",
+      "items": [
+        "fan",
+        "van",
+        "leaf",
+        "leave",
+        "Five vans arrived.",
+        "I have a very fast van."
+      ]
+    }
+  }
+]

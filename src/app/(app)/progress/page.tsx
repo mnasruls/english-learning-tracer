@@ -14,6 +14,7 @@ import { SKILL_LABELS } from "@/lib/exercises/types";
 import { loadProgress } from "@/lib/progress/queries";
 import { getLatestReport, lastWeek, wasActive } from "@/lib/progress/report";
 import { computeStats, MIN_WRITINGS, type Writing } from "@/lib/progress/stats";
+import { loadSpeechProgress, soundExercises } from "@/lib/speech/queries";
 import { dayKey } from "@/lib/progress/time";
 
 export const metadata: Metadata = { title: "Progress" };
@@ -45,6 +46,9 @@ export default async function ProgressPage() {
   const week = lastWeek(now, user.timezone);
   const reportMissing = latest?.weekStart !== week.start && wasActive(data, week, user.timezone);
   const titles = latest ? await exerciseTitles(latest.report.exercises.map((e) => e.slug)) : new Map();
+  const speech = await loadSpeechProgress(user.id);
+  const soundLinks = await soundExercises(speech.sounds.map((s) => s.ipa));
+  const speaking = data.scored.filter((s) => s.skill === "speaking");
   const { writings } = data;
   const scaleChanges = writings
     .filter((w, i) => i > 0 && !sameScale(w, writings[i - 1]!))
@@ -147,6 +151,58 @@ export default async function ProgressPage() {
               </table>
             </div>
           </details>
+        </section>
+      )}
+
+      {speaking.length > 0 && (
+        <section className="grid gap-3">
+          <h2>Pronunciation</h2>
+          <div className="card">
+            <SkillChart
+              name="Pronunciation"
+              scale="percent"
+              scaleChanges={[]}
+              points={speaking.map((s) => ({
+                time: s.date.getTime(),
+                step: s.score,
+                label: `${s.title}, ${formatDate(s.date, user.timezone)}`,
+                isCheckpoint: s.isCheckpoint,
+              }))}
+            />
+          </div>
+          {speech.sounds.length > 0 && (
+            <div className="card grid gap-3">
+              <h3 className="font-bold">Your weakest sounds in the last 4 weeks</h3>
+              <ul className="grid gap-2">
+                {speech.sounds.map((s) => {
+                  const link = soundLinks.get(s.ipa);
+                  return (
+                    <li key={s.ipa}>
+                      <strong>/{s.ipa}/</strong> {s.accuracy}%{s.words.length > 0 && `, for example in ${s.words.join(", ")}`}
+                      {link && (
+                        <Link href={`/exercises/${link.slug}`} className="link ml-2">
+                          Practise
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
+
+      {speech.misspelled.length > 0 && (
+        <section className="grid gap-3">
+          <h2>Words you misspelled in dictation</h2>
+          <ul className="card grid gap-1 sm:grid-cols-2">
+            {speech.misspelled.map((m) => (
+              <li key={m.word}>
+                <del className="text-bad">{m.typed}</del> <strong className="text-good">{m.word}</strong>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

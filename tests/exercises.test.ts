@@ -61,6 +61,7 @@ describe("content sync", () => {
       const list = await listExercises(user.id, level);
       const per = (type: string) => list.filter((e) => e.type === type).length;
       expect([per("grammar_quiz"), per("reading"), per("writing")]).toEqual([5, 3, 5]);
+      expect([per("read_aloud"), per("similar_sounds"), per("dictation")]).toEqual([5, 3, 5]);
       expect(list.filter((e) => e.isCheckpoint && e.type === "writing")).toHaveLength(2);
     }
   });

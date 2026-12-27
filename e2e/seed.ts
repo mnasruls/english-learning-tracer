@@ -1,5 +1,9 @@
+import { randomUUID } from "node:crypto";
 import { closeDb } from "../src/db";
 import { findActiveUser } from "../src/lib/auth/users";
+import { getExercise } from "../src/lib/exercises/queries";
+import type { SpokenItem } from "../src/lib/speech/pronunciation";
+import { saveSpeaking } from "../src/lib/speech/save";
 import { seedWriting } from "../tests/support/seed-progress";
 
 // Three months of slowly improving work for "adik".
@@ -11,4 +15,28 @@ for (let i = 0; i < 24; i++) {
     categories: ["tense", "article", ...(i < 14 ? (["spelling", "tense", "plural"] as const) : [])],
   });
 }
+const item: SpokenItem = {
+  text: "",
+  accuracy: 62,
+  fluency: 88,
+  completeness: 75,
+  words: [
+    { word: "I", accuracy: 97, error: "none", sounds: [{ ipa: "aɪ", accuracy: 97 }] },
+    {
+      word: "think",
+      accuracy: 45,
+      error: "mispronounced",
+      sounds: [
+        { ipa: "θ", accuracy: 12 },
+        { ipa: "ɪ", accuracy: 74 },
+        { ipa: "ŋ", accuracy: 92 },
+        { ipa: "k", accuracy: 95 },
+      ],
+    },
+    { word: "the", accuracy: 72, error: "none", sounds: [{ ipa: "ð", accuracy: 58 }, { ipa: "ə", accuracy: 90 }] },
+    { word: "sink", accuracy: 0, error: "skipped", sounds: [] },
+  ],
+};
+const exercise = (await getExercise("intermediate-sounds-think-and-sink"))!;
+await saveSpeaking(user.id, exercise, randomUUID(), [item, item, item]);
 await closeDb();

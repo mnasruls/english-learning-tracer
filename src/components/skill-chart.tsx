@@ -26,14 +26,17 @@ export function SkillChart({
   name,
   points,
   scaleChanges,
+  scale = "cefr",
 }: {
   name: string;
   points: SkillPoint[];
   scaleChanges: number[];
+  scale?: "cefr" | "percent";
 }) {
   const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  const cefr = scale === "cefr";
   return (
-    <div className="h-44" role="img" aria-label={`${name} scores over time. The table below has the same data.`}>
+    <div className="h-44" role="img" aria-label={`${name} scores over time. The latest is ${points.at(-1)?.step}.`}>
       <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 320, height: 176 }}>
         <LineChart data={points} margin={{ top: 8, right: 12, bottom: 0, left: -20 }}>
           <XAxis
@@ -47,15 +50,15 @@ export function SkillChart({
             minTickGap={24}
           />
           <YAxis
-            domain={[0.5, 18.5]}
-            ticks={[2, 5, 8, 11, 14, 17]}
-            tickFormatter={(step: number) => CEFR[Math.floor((step - 1) / 3)] ?? ""}
+            domain={cefr ? [0.5, 18.5] : [0, 100]}
+            ticks={cefr ? [2, 5, 8, 11, 14, 17] : [0, 25, 50, 75, 100]}
+            tickFormatter={(step: number) => (cefr ? (CEFR[Math.floor((step - 1) / 3)] ?? "") : String(step))}
             tick={{ fill: "var(--muted)", fontSize: 12 }}
             axisLine={false}
             tickLine={false}
             interval={0}
           />
-          {[3.5, 6.5, 9.5, 12.5, 15.5].map((y) => (
+          {(cefr ? [3.5, 6.5, 9.5, 12.5, 15.5] : [25, 50, 75, 100]).map((y) => (
             <ReferenceLine key={y} y={y} stroke="var(--line)" />
           ))}
           {scaleChanges.map((x) => (
@@ -68,7 +71,7 @@ export function SkillChart({
               if (!active || !point) return null;
               return (
                 <div className="rounded-lg border border-line bg-surface px-3 py-2 text-sm shadow">
-                  <strong className="block">{stepLabel(point.step)}</strong>
+                  <strong className="block">{cefr ? stepLabel(point.step) : `${point.step}%`}</strong>
                   {point.label}
                   {point.isCheckpoint && " (checkpoint)"}
                 </div>

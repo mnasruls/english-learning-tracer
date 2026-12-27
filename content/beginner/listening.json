@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "beginner-dictation-daily-life",
+    "title": "Daily life",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I get up at seven every day.",
+        "She is waiting for the bus.",
+        "My friend has two children.",
+        "We are going to the beach tomorrow."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-easy-words-difficult-spelling",
+    "title": "Easy words, difficult spelling",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "It is my birthday on Wednesday.",
+        "My favourite colour is yellow.",
+        "The weather is beautiful today.",
+        "I bought eight apples."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-questions",
+    "title": "Questions",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Where is the nearest station?",
+        "What time does the film start?",
+        "Have you got a pencil?",
+        "Who is that woman?"
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-food-and-drink",
+    "title": "Food and drink",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I would like a cup of coffee.",
+        "There is some cheese in the fridge.",
+        "He never eats breakfast.",
+        "This soup is too hot."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-their-there-and-they-re",
+    "title": "Their, there and they're",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "They are over there.",
+        "Their house is big.",
+        "There is a cat in the garden.",
+        "Your sister knows their name."
+      ]
+    }
+  }
+]

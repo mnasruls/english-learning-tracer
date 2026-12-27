@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "advanced-dictation-difficult-spelling",
+    "title": "Difficult spelling",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The questionnaire was thoroughly prepared.",
+        "Her conscience would not let her deceive him.",
+        "It is a privilege to receive this award.",
+        "The rhythm of the poem is irregular."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-reduced-sounds",
+    "title": "Reduced sounds",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "You could have told me what was going on.",
+        "I would have been there if I had known.",
+        "He must have forgotten about it.",
+        "What did you want to ask her?"
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-formal-style",
+    "title": "Formal style",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The committee has yet to reach a conclusion.",
+        "Under no circumstances should this be repeated.",
+        "Nevertheless, the evidence remains ambiguous.",
+        "The proposal was rejected on financial grounds."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-sounds-the-same",
+    "title": "Sounds the same",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The principal explained the principle.",
+        "The weather affects whether we travel.",
+        "He complimented the chef on the dessert.",
+        "The council gave us useful counsel."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-longer-sentences",
+    "title": "Longer sentences",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Had I realised how late it was, I would have called you.",
+        "Not only was the hotel cheap, but it was also remarkably quiet.",
+        "What surprised me most was how little had changed.",
+        "She spoke so quietly that hardly anyone noticed."
+      ]
+    }
+  }
+]

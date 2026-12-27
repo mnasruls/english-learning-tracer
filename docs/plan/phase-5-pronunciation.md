@@ -26,36 +26,36 @@ The target is US English, because Azure gives the most detail for `en-US`. The a
 - [ ] Create an Azure Speech resource
 - [ ] Record 5 sentences each, some with deliberate mistakes, and check that the scores make sense to you both
 - [ ] Check the bill. The free plan lists 5 hours of speech-to-text per month, but the pages we read do not say whether pronunciation assessment uses those hours
-- [ ] Decide on the prosody score (rhythm and intonation). It costs extra, so leave it off at first
+- [x] Decide on the prosody score (rhythm and intonation). It costs extra, so leave it off at first
 
 ### 2. Recording
-- [ ] Use `microsoft-cognitiveservices-speech-sdk` in the browser
-- [ ] The server gives logged-in users a short-lived token. The Azure key never reaches the browser
-- [ ] Handle: microphone refused, no speech heard, connection lost
-- [ ] Limit each recording to 30 seconds, and set a daily limit per user
+- [x] Use `microsoft-cognitiveservices-speech-sdk` in the browser
+- [x] The server gives logged-in users a short-lived token. The Azure key never reaches the browser
+- [x] Handle: microphone refused, no speech heard, connection lost
+- [x] Limit each recording to 30 seconds, and set a daily limit per user
 - [ ] Test on both phones. Microphones need HTTPS, which Vercel provides
-- [ ] Do not save audio. Keep only the scores, and tell the user that Azure processes the recording
+- [x] Do not save audio. Keep only the scores, and tell the user that Azure processes the recording
 
 ### 3. Exercises
-- [ ] **Read aloud:** single words for Beginner, up to work presentations for Professional
-- [ ] **Similar sounds:** ship/sheep, think/sink, very/berry
-- [ ] **Dictation:** hear a sentence and type it. Code checks the spelling, so it is free and exact
-- [ ] Add 5 read-aloud, 3 similar-sound and 5 dictation exercises per level
-- [ ] Generate the example audio with Azure text-to-speech
+- [x] **Read aloud:** single words for Beginner, up to work presentations for Professional
+- [x] **Similar sounds:** ship/sheep, think/sink, very/berry
+- [x] **Dictation:** hear a sentence and type it. Code checks the spelling, so it is free and exact
+- [x] Add 5 read-aloud, 3 similar-sound and 5 dictation exercises per level
+- [x] Generate the example audio with Azure text-to-speech
 
 ### 4. Feedback
 
 `pronunciation_results`: `id`, `attempt_id`, `accuracy`, `fluency`, `completeness`, `details` (JSON, per word and sound), `tips` (JSON), `created_at`
 
-- [ ] Send Claude the weak words and sounds only; it must not invent scores or problems
-- [ ] If nothing is weak, say so and skip the AI call
+- [x] On request, send Claude the weak words and sounds only; it must not invent scores or problems
+- [x] If nothing is weak, say so and skip the AI call
 
 ### 5. Dashboard
-- [ ] Pronunciation chart over time
-- [ ] The user's 5 weakest sounds, each linked to an exercise
-- [ ] Dictation spelling mistakes, added to the `spelling` category
-- [ ] One read-aloud passage in the monthly checkpoint, the same each month
-- [ ] Pronunciation results in the weekly report
+- [x] Pronunciation chart over time
+- [x] The user's 5 weakest sounds, each linked to an exercise
+- [x] Dictation spelling mistakes, in their own list (they would distort "mistakes per 100 words")
+- [x] One read-aloud passage in the monthly checkpoint, the same each month
+- [x] Pronunciation results in the weekly report
 
 ## Tests
 - Only logged-in users can get a speech token
@@ -66,5 +66,5 @@ The target is US English, because Azure gives the most detail for `en-US`. The a
 ## Done when
 - [ ] Deliberate mistakes are marked on the right words most of the time
 - [ ] Recording works on both phones
-- [ ] The dashboard shows each user's weakest sounds
+- [x] The dashboard shows each user's weakest sounds
 - [ ] The real monthly cost is known

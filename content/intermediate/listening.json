@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "intermediate-dictation-double-letters",
+    "title": "Double letters",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "We need better accommodation.",
+        "The meeting was successful.",
+        "I recommend this address.",
+        "He was embarrassed by the mistake."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-silent-letters",
+    "title": "Silent letters",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "She knows the answer already.",
+        "The knife is on the island.",
+        "I doubt he will listen.",
+        "They climbed the castle stairs."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-past-events",
+    "title": "Past events",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "We should have left earlier.",
+        "I had never seen snow before.",
+        "He was reading when the phone rang.",
+        "They decided to stay at home."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-travel",
+    "title": "Travel",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Our flight was delayed because of the storm.",
+        "Could you tell me where the luggage is?",
+        "I have lost my passport.",
+        "The journey took nearly nine hours."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-ideas-and-opinions",
+    "title": "Ideas and opinions",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "In my opinion, this is unnecessary.",
+        "I believe it depends on the situation.",
+        "Although it was expensive, it was worth it.",
+        "I completely agree with you."
+      ]
+    }
+  }
+]

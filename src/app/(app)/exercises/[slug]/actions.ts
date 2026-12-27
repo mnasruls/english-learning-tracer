@@ -7,6 +7,9 @@ import { assessAttempt, claimAttempt } from "@/lib/ai/assess";
 import { requireUser } from "@/lib/auth/current-user";
 import { getExercise, saveAttempt } from "@/lib/exercises/queries";
 import { gradeQuiz } from "@/lib/exercises/quiz";
+import { gradeDictation } from "@/lib/speech/dictation";
+import { spokenItemSchema, type SpokenItem } from "@/lib/speech/pronunciation";
+import { saveSpeaking } from "@/lib/speech/save";
 import { countWords, MAX_WORDS } from "@/lib/words";
 
 export type SubmitState = { error?: string };
@@ -65,4 +68,47 @@ export async function retryCheck(attemptId: number) {
   const user = await requireUser();
   await startCheck(user.id, attemptId);
   redirect(`/history/${attemptId}`);
+}
+
+export async function submitDictation(
+  slug: string,
+  _previous: SubmitState,
+  form: FormData,
+): Promise<SubmitState> {
+  const user = await requireUser();
+  const exercise = await getExercise(slug);
+  const submissionId = z.uuid().safeParse(form.get("submissionId"));
+  if (!submissionId.success || exercise?.type !== "dictation") {
+    return { error: "This form is out of date. Reload the page." };
+  }
+  const { items } = exercise.content;
+  const answers = items.map((_, i) => String(form.get(`a${i}`) ?? "").trim());
+  if (answers.every((a) => !a)) return { error: "Type at least one sentence." };
+  const { result, score } = gradeDictation(items, answers);
+  const { attempt } = await saveAttempt({
+    userId: user.id,
+    exerciseId: exercise.id,
+    submissionId: submissionId.data,
+    answer: { kind: "dictation", result },
+    score,
+  });
+  redirect(`/history/${attempt.id}`);
+}
+
+export async function submitSpeaking(
+  slug: string,
+  submissionId: string,
+  results: (SpokenItem | null)[],
+): Promise<SubmitState> {
+  const user = await requireUser();
+  const exercise = await getExercise(slug);
+  const input = z
+    .object({ submissionId: z.uuid(), results: z.array(spokenItemSchema.nullable()).max(8) })
+    .safeParse({ submissionId, results });
+  const speaking = exercise?.type === "read_aloud" || exercise?.type === "similar_sounds";
+  if (!input.success || !speaking || input.data.results.every((r) => !r)) {
+    return { error: "The recordings could not be saved. Record again." };
+  }
+  const id = await saveSpeaking(user.id, exercise, input.data.submissionId, input.data.results);
+  redirect(`/history/${id}`);
 }

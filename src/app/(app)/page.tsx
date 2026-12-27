@@ -3,7 +3,7 @@ import { LevelList } from "@/components/level-list";
 import { requireUser } from "@/lib/auth/current-user";
 import { LEVEL_INFO } from "@/lib/levels";
 import { loadProgress, nextCheckpoint } from "@/lib/progress/queries";
-import { checkpointDue, suggestNextLevel } from "@/lib/progress/stats";
+import { checkpointDue, isDue, suggestNextLevel } from "@/lib/progress/stats";
 import { dayKey } from "@/lib/progress/time";
 
 export default async function HomePage() {
@@ -11,6 +11,8 @@ export default async function HomePage() {
   const { writings } = await loadProgress(user.id);
   const due = user.placedAt !== null && checkpointDue(writings, dayKey(new Date(), user.timezone), user.timezone);
   const checkpoint = due ? await nextCheckpoint(user.id, user.currentLevel) : undefined;
+  const reading = user.placedAt ? await nextCheckpoint(user.id, user.currentLevel, "read_aloud") : undefined;
+  const readAloud = reading && isDue(reading.last, dayKey(new Date(), user.timezone), user.timezone) ? reading : undefined;
   const nextLevel = suggestNextLevel(user.currentLevel, writings);
   return (
     <>
@@ -33,13 +35,22 @@ export default async function HomePage() {
           </Link>
         </section>
       )}
-      {checkpoint && (
+      {(checkpoint || readAloud) && (
         <section className="card grid justify-items-start gap-3">
           <h2>Monthly checkpoint</h2>
-          <p>Write one text without any help. Comparing checkpoints is the fairest way to see your progress.</p>
-          <Link href={`/exercises/${checkpoint.slug}`} className="btn">
-            Start: {checkpoint.title}
-          </Link>
+          <p>Work without any help. Comparing checkpoints is the fairest way to see your progress.</p>
+          <div className="flex flex-wrap gap-3">
+            {checkpoint && (
+              <Link href={`/exercises/${checkpoint.slug}`} className="btn">
+                Write: {checkpoint.title}
+              </Link>
+            )}
+            {readAloud && (
+              <Link href={`/exercises/${readAloud.slug}`} className="btn-quiet">
+                Read aloud: {readAloud.title}
+              </Link>
+            )}
+          </div>
         </section>
       )}
       <section className="grid gap-3">
