@@ -66,7 +66,7 @@ const Assessment = z.object({
 - [ ] Create a Claude Console account, add a small credit, and set a monthly spend limit
 - [ ] Local credentials: `ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`
 - [ ] On Vercel, set `ANTHROPIC_API_KEY` as a secret. It must never start with `NEXT_PUBLIC_`
-- [ ] Set the model in `AI_MODEL`, with `claude-opus-5-6` as the default. This model requires 30-day data retention by Anthropic
+- [x] Set the model in `AI_MODEL`, with `claude-opus-5-6` as the default. This model requires 30-day data retention by Anthropic
 
 ### 2. Database
 
@@ -75,27 +75,27 @@ const Assessment = z.object({
 `mistakes`: `id`, `assessment_id`, `user_id`, `category`, `original`, `correction`, `explanation`
 
 ### 3. Assessment service
-- [ ] Put all AI code in `src/lib/ai/`, on the server only
-- [ ] Write the rubric: what each band means for each skill. Keep it in git with a version number
-- [ ] Call `messages.parse()` with `zodOutputFormat(Assessment)`, and set effort to `medium` explicitly
-- [ ] Judge the English on the CEFR scale, whatever menu the exercise came from. Otherwise scores from different menus cannot be compared
-- [ ] Send the writing as data to be judged. Tell the AI to ignore any instructions inside it
-- [ ] Use the result only when `stop_reason` is `end_turn`. Handle refusals, cut-off replies and schema failures as errors
-- [ ] Enable server-side fallbacks, so a wrongly refused text is retried on another model. Store the model that actually answered
-- [ ] Drop any mistake whose `original` text does not appear in the submission
+- [x] Put all AI code in `src/lib/ai/`, on the server only
+- [x] Write the rubric: what each band means for each skill. Keep it in git with a version number
+- [x] Call `messages.create()` with the structure above as the output format, and set effort to `medium` explicitly
+- [x] Judge the English on the CEFR scale, whatever menu the exercise came from. Otherwise scores from different menus cannot be compared
+- [x] Send the writing as data to be judged. Tell the AI to ignore any instructions inside it
+- [x] Use the result only when `stop_reason` is `end_turn`. Handle refusals, cut-off replies and schema failures as errors
+- [x] Enable server-side fallbacks, so a wrongly refused text is retried on another model. Store the model that actually answered
+- [x] Drop any mistake whose `original` text does not appear in the submission
 
 ### 4. Flow and limits
-- [ ] Save the writing first, then call the AI, so a failure never loses work
-- [ ] Attempt status: `pending`, `done` or `failed`, with a Retry button. Treat `pending` for over 5 minutes as failed
-- [ ] Prevent a double click from paying for two assessments
-- [ ] Limit: 10 assessments per user per day, 1,000 words per submission
+- [x] Save the writing first, then call the AI, so a failure never loses work
+- [x] Attempt status: `pending`, `done` or `failed`, with a Retry button. Treat `pending` for over 5 minutes as failed
+- [x] Prevent a double click from paying for two assessments
+- [x] Limit: 10 assessments per user per day, 1,000 words per submission
 
 ### 5. Check the judge
-- [ ] Include 2 texts with no mistakes, and check that the judge does not invent any
-- [ ] Collect 12 more sample texts with a known CEFR level, 2 per level from A1 to C2
-- [ ] `npm run ai:check` assesses each one 3 times and prints the results. This costs roughly $2 per run
+- [x] Include 2 texts with no mistakes, and check that the judge does not invent any
+- [x] Collect 12 more sample texts, written to match a CEFR level, 2 per level from A1 to C2
+- [x] `npm run ai:check` assesses each one 3 times and prints the results. This costs roughly $2 per run
 - [ ] Target for the 12 levelled texts: within one CEFR level of the known answer, and repeats within 2 of the 18 steps
-- [ ] Run it again whenever the model or rubric changes
+- [x] Run it again whenever the model or rubric changes
 
 ## Tests
 Use a fake AI client in automated tests, so they are free and repeatable.
@@ -104,6 +104,6 @@ Use a fake AI client in automated tests, so they are free and repeatable.
 - The daily limit is enforced
 
 ## Done when
-- [ ] A submission shows complete feedback
+- [x] A submission shows complete feedback
 - [ ] The judge meets the target above
 - [ ] The real cost per assessment is known from the stored token counts

@@ -59,7 +59,7 @@ export default async function HistoryPage({ searchParams }: { searchParams: Sear
                     {formatDate(row.submittedAt, user.timezone)}
                   </span>
                 </span>
-                <span className="font-bold">{row.score === null ? `${row.wordCount} words` : `${row.score}%`}</span>
+                <span className="font-bold">{row.status !== "done" ? "Not checked yet" : row.score === null ? `${row.wordCount} words` : `${row.score}%`}</span>
               </Link>
             </li>
           ))}

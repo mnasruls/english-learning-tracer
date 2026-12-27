@@ -9,6 +9,9 @@ import { toPublicQuestion } from "@/lib/exercises/quiz";
 import { LEVEL_INFO } from "@/lib/levels";
 import { submitQuiz, submitWriting } from "./actions";
 
+// The AI check runs after a writing is submitted from this page.
+export const maxDuration = 300;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

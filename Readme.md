@@ -30,3 +30,9 @@ npm run build && npm run test:e2e       # uses Google Chrome
 ## Exercises
 
 Exercises are JSON files in `content/<level>/`. Edit them, then run `npm run content:sync`. The command checks every file before it saves anything. Removing an entry hides the exercise but keeps old results.
+
+## AI feedback
+
+Writing is checked by the Claude API. Create an API key in the [Claude Console](https://platform.claude.com), set a monthly spend limit there, and put the key in `.env` as `ANTHROPIC_API_KEY`. The default model, `claude-opus-5-6`, requires Anthropic to keep requests for 30 days.
+
+`npm run ai:check` measures how accurate and steady the judge is. It costs roughly $2. Run it before you trust the scores, and again after you change the model or `src/lib/ai/rubric.ts`. The samples in `scripts/ai-samples.json` were written for this project to match each level; they are not official exam texts.

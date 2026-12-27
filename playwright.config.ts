@@ -9,11 +9,18 @@ export default defineConfig({
   timeout: 30_000,
   use: { baseURL: `http://localhost:${port}`, channel: "chrome", trace: "retain-on-failure" },
   projects: [{ name: "phone", use: { ...devices["Pixel 7"], channel: "chrome" } }],
-  webServer: {
-    // Run `npm run build` first.
-    command: `tsx e2e/prepare.ts && next start -p ${port}`,
-    url: `http://localhost:${port}/login`,
-    env: { DATABASE_URL: database },
-    timeout: 60_000,
-  },
+  webServer: [
+    { command: "tsx e2e/ai-stub.ts", port: 3198 },
+    {
+      // Run `npm run build` first.
+      command: `tsx e2e/prepare.ts && next start -p ${port}`,
+      url: `http://localhost:${port}/login`,
+      env: {
+        DATABASE_URL: database,
+        ANTHROPIC_BASE_URL: "http://127.0.0.1:3198",
+        ANTHROPIC_API_KEY: "test",
+      },
+      timeout: 60_000,
+    },
+  ],
 });

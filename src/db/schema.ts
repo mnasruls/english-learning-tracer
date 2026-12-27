@@ -10,6 +10,10 @@ import {
   uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
+import type { AssessmentFeedback } from "../lib/ai/assess";
+import { MISTAKE_CATEGORIES } from "../lib/ai/assessment-schema";
+import { AI_ERRORS } from "../lib/ai/errors";
+import { AI_KINDS } from "../lib/ai/kinds";
 import type { QuizResultItem } from "../lib/exercises/quiz";
 import { EXERCISE_TYPES, SKILLS, type ExerciseContent } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
@@ -105,10 +109,76 @@ export const attempts = pgTable(
     score: integer(),
     wordCount: integer("word_count"),
     status: text({ enum: ATTEMPT_STATUSES }).notNull().default("done"),
+    /** Why the last AI check failed. */
+    error: text({ enum: AI_ERRORS }),
+    checkStartedAt: timestamp("check_started_at", { withTimezone: true }),
     submittedAt: timestamp("submitted_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [
     uniqueIndex("attempts_submission_uq").on(t.userId, t.submissionId),
     index("attempts_user_idx").on(t.userId, t.submittedAt),
+  ],
+);
+
+/** One row per AI request: counts towards the daily limit and shows the real cost. */
+export const aiUsage = pgTable(
+  "ai_usage",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    kind: text({ enum: AI_KINDS }).notNull(),
+    model: text(),
+    inputTokens: integer("input_tokens"),
+    outputTokens: integer("output_tokens"),
+    createdAt: createdAt(),
+  },
+  (t) => [index("ai_usage_user_idx").on(t.userId, t.kind, t.createdAt)],
+);
+
+export const assessments = pgTable(
+  "assessments",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    attemptId: integer("attempt_id")
+      .unique()
+      .references(() => attempts.id, { onDelete: "cascade" }),
+    /** Steps 1-18, from A1 low to C2 high. */
+    grammar: integer().notNull(),
+    vocabulary: integer().notNull(),
+    clarity: integer().notNull(),
+    task: integer().notNull(),
+    feedback: jsonb().$type<AssessmentFeedback>().notNull(),
+    model: text().notNull(),
+    rubricVersion: integer("rubric_version").notNull(),
+    inputTokens: integer("input_tokens").notNull(),
+    outputTokens: integer("output_tokens").notNull(),
+    createdAt: createdAt(),
+  },
+  (t) => [index("assessments_user_idx").on(t.userId, t.createdAt)],
+);
+
+export const mistakes = pgTable(
+  "mistakes",
+  {
+    id: id(),
+    assessmentId: integer("assessment_id")
+      .notNull()
+      .references(() => assessments.id, { onDelete: "cascade" }),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    category: text({ enum: MISTAKE_CATEGORIES }).notNull(),
+    original: text().notNull(),
+    correction: text().notNull(),
+    explanation: text().notNull(),
+  },
+  (t) => [
+    index("mistakes_assessment_idx").on(t.assessmentId),
+    index("mistakes_user_idx").on(t.userId, t.category),
   ],
 );

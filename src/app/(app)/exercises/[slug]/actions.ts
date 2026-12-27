@@ -1,7 +1,9 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { z } from "zod";
+import { assessAttempt, claimAttempt } from "@/lib/ai/assess";
 import { requireUser } from "@/lib/auth/current-user";
 import { getExercise, saveAttempt } from "@/lib/exercises/queries";
 import { gradeQuiz } from "@/lib/exercises/quiz";
@@ -48,6 +50,19 @@ export async function submitWriting(slug: string, _previous: SubmitState, form: 
     submissionId: submissionId.data,
     answer: { kind: "writing", text },
     wordCount,
+    status: "pending",
   });
+  await startCheck(user.id, attempt.id);
   redirect(`/history/${attempt.id}`);
+}
+
+/** Runs the AI after the response is sent, so closing the page does not stop it. */
+async function startCheck(userId: number, attemptId: number) {
+  if (await claimAttempt(userId, attemptId)) after(() => assessAttempt(userId, attemptId));
+}
+
+export async function retryCheck(attemptId: number) {
+  const user = await requireUser();
+  await startCheck(user.id, attemptId);
+  redirect(`/history/${attemptId}`);
 }
