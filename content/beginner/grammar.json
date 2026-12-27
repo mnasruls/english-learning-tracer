@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "beginner-the-verb-to-be",
+    "title": "The verb \"to be\"",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "She ___ a nurse.",
+          "answer": "is",
+          "wrong": [
+            "are",
+            "am"
+          ],
+          "why": "Use \"is\" with he, she and it."
+        },
+        {
+          "q": "We ___ from Indonesia.",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am"
+          ],
+          "why": "Use \"are\" with you, we and they."
+        },
+        {
+          "q": "___ you tired?",
+          "answer": "Are",
+          "wrong": [
+            "Is",
+            "Do"
+          ],
+          "why": "\"Tired\" is an adjective, so the question uses \"to be\": Are you tired?"
+        },
+        {
+          "q": "I ___ hungry. I ate an hour ago.",
+          "answer": "am not",
+          "wrong": [
+            "are not",
+            "do not"
+          ],
+          "why": "With \"I\", the negative is \"am not\"."
+        },
+        {
+          "q": "There ___ two chairs in the room.",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "be"
+          ],
+          "why": "\"Two chairs\" is plural, so use \"there are\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-present-simple",
+    "title": "Present simple",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My brother ___ coffee every morning.",
+          "answer": "drinks",
+          "wrong": [
+            "drink",
+            "drinking"
+          ],
+          "why": "Add -s to the verb with he, she and it."
+        },
+        {
+          "q": "They ___ meat. They are vegetarians.",
+          "answer": "don't eat",
+          "wrong": [
+            "doesn't eat",
+            "aren't eat"
+          ],
+          "why": "Use \"don't\" with they, then the basic verb."
+        },
+        {
+          "q": "___ she work on Saturdays?",
+          "answer": "Does",
+          "wrong": [
+            "Do",
+            "Is"
+          ],
+          "why": "Questions with he, she and it start with \"Does\"."
+        },
+        {
+          "q": "He ___ to school by bus.",
+          "answer": "goes",
+          "wrong": [
+            "go",
+            "gos"
+          ],
+          "why": "\"Go\" becomes \"goes\" with he, she and it."
+        },
+        {
+          "q": "She doesn't ___ TV.",
+          "answer": "watch",
+          "wrong": [
+            "watches",
+            "watching"
+          ],
+          "why": "After \"doesn't\", use the basic verb without -s."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-a-an-and-the",
+    "title": "A, an and the",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I have ___ umbrella.",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "the two"
+          ],
+          "why": "Use \"an\" before a vowel sound: an umbrella."
+        },
+        {
+          "q": "She works at ___ university.",
+          "answer": "a",
+          "wrong": [
+            "an",
+            "these"
+          ],
+          "why": "\"University\" starts with a \"y\" sound, so use \"a\"."
+        },
+        {
+          "q": "I bought a shirt. ___ shirt is blue.",
+          "answer": "The",
+          "wrong": [
+            "A",
+            "An"
+          ],
+          "why": "Use \"the\" when we already know which one."
+        },
+        {
+          "q": "My father is ___ engineer.",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "no article"
+          ],
+          "why": "Use \"a\" or \"an\" with jobs. \"Engineer\" starts with a vowel sound."
+        },
+        {
+          "q": "___ sun is very hot today.",
+          "answer": "The",
+          "wrong": [
+            "A",
+            "An"
+          ],
+          "why": "There is only one sun, so we say \"the sun\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-past-simple",
+    "title": "Past simple",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Yesterday I ___ my grandmother.",
+          "answer": "visited",
+          "wrong": [
+            "visit",
+            "visits"
+          ],
+          "why": "\"Yesterday\" is finished time, so use the past simple."
+        },
+        {
+          "q": "We ___ to the beach last week.",
+          "answer": "went",
+          "wrong": [
+            "goed",
+            "go"
+          ],
+          "why": "\"Go\" is irregular: go, went."
+        },
+        {
+          "q": "She ___ the answer.",
+          "answer": "didn't know",
+          "wrong": [
+            "didn't knew",
+            "doesn't knew"
+          ],
+          "why": "After \"didn't\", use the basic verb."
+        },
+        {
+          "q": "___ you see him last night?",
+          "answer": "Did",
+          "wrong": [
+            "Do",
+            "Were"
+          ],
+          "why": "Past simple questions start with \"Did\"."
+        },
+        {
+          "q": "There ___ many people at the party.",
+          "answer": "were",
+          "wrong": [
+            "was",
+            "did"
+          ],
+          "why": "\"Many people\" is plural, so use \"were\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-in-on-and-at",
+    "title": "In, on and at",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My birthday is ___ May.",
+          "answer": "in",
+          "wrong": [
+            "on",
+            "at"
+          ],
+          "why": "Use \"in\" with months."
+        },
+        {
+          "q": "The class starts ___ 8 o'clock.",
+          "answer": "at",
+          "wrong": [
+            "in",
+            "on"
+          ],
+          "why": "Use \"at\" with clock times."
+        },
+        {
+          "q": "I play football ___ Sundays.",
+          "answer": "on",
+          "wrong": [
+            "in",
+            "at"
+          ],
+          "why": "Use \"on\" with days."
+        },
+        {
+          "q": "The keys are ___ the table.",
+          "answer": "on",
+          "wrong": [
+            "in",
+            "to"
+          ],
+          "why": "Something that touches the top of a surface is \"on\" it."
+        },
+        {
+          "q": "He lives ___ Jakarta.",
+          "answer": "in",
+          "wrong": [
+            "at",
+            "on"
+          ],
+          "why": "Use \"in\" with cities and countries."
+        }
+      ]
+    }
+  }
+]

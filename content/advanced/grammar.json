@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "advanced-inversion",
+    "title": "Inversion",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Never ___ such a beautiful view.",
+          "answer": "have I seen",
+          "wrong": [
+            "I have seen",
+            "I saw"
+          ],
+          "why": "After a negative word at the start, the auxiliary comes before the subject."
+        },
+        {
+          "q": "Not only ___ late, but he also forgot the documents.",
+          "answer": "was he",
+          "wrong": [
+            "he was",
+            "did he be"
+          ],
+          "why": "\"Not only\" at the start causes inversion."
+        },
+        {
+          "q": "Hardly had we sat down ___ the lights went out.",
+          "answer": "when",
+          "wrong": [
+            "than",
+            "then"
+          ],
+          "why": "The pattern is \"hardly ... when\". \"Than\" goes with \"no sooner\"."
+        },
+        {
+          "q": "Under no circumstances ___ this door.",
+          "answer": "should you open",
+          "wrong": [
+            "you should open",
+            "you open"
+          ],
+          "why": "\"Under no circumstances\" is negative, so invert."
+        },
+        {
+          "q": "___ I known about the delay, I would have left later.",
+          "answer": "Had",
+          "wrong": [
+            "If",
+            "Have"
+          ],
+          "why": "\"Had I known\" is a formal form of \"If I had known\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-mixed-and-past-conditionals",
+    "title": "Mixed and past conditionals",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "If she had taken the job, she ___ in Paris now.",
+          "answer": "would be living",
+          "wrong": [
+            "would have lived",
+            "will live"
+          ],
+          "why": "Past condition with a present result: would + be living."
+        },
+        {
+          "q": "If you had told me, I ___ you.",
+          "answer": "would have helped",
+          "wrong": [
+            "would help you then",
+            "had helped"
+          ],
+          "why": "Past condition with a past result: would have + participle."
+        },
+        {
+          "q": "If I weren't so shy, I ___ to her at the party last night.",
+          "answer": "would have spoken",
+          "wrong": [
+            "would speak",
+            "had spoken"
+          ],
+          "why": "A general present condition with a past result."
+        },
+        {
+          "q": "But for your help, we ___.",
+          "answer": "would have failed",
+          "wrong": [
+            "will have failed",
+            "had failed"
+          ],
+          "why": "\"But for\" means \"if it had not been for\"."
+        },
+        {
+          "q": "I wish I ___ harder at school.",
+          "answer": "had studied",
+          "wrong": [
+            "studied more now",
+            "have studied"
+          ],
+          "why": "A wish about the past takes the past perfect."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-words-that-connect-ideas",
+    "title": "Words that connect ideas",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ the heavy rain, the match continued.",
+          "answer": "Despite",
+          "wrong": [
+            "Although",
+            "However"
+          ],
+          "why": "\"Despite\" is followed by a noun. \"Although\" needs a full clause."
+        },
+        {
+          "q": "The plan is expensive. ___, it may save money in the long run.",
+          "answer": "Nevertheless",
+          "wrong": [
+            "Although",
+            "Despite"
+          ],
+          "why": "\"Nevertheless\" connects two separate sentences with a contrast."
+        },
+        {
+          "q": "She took notes ___ she would not forget the details.",
+          "answer": "so that",
+          "wrong": [
+            "in order to",
+            "so as"
+          ],
+          "why": "\"So that\" is followed by a subject and verb to show purpose."
+        },
+        {
+          "q": "He speaks fluent French, ___ his sister speaks none at all.",
+          "answer": "whereas",
+          "wrong": [
+            "despite",
+            "in spite of"
+          ],
+          "why": "\"Whereas\" contrasts two clauses."
+        },
+        {
+          "q": "The road was closed, ___ we had to take another route.",
+          "answer": "so",
+          "wrong": [
+            "because",
+            "since"
+          ],
+          "why": "The second part is the result, so use \"so\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-relative-and-participle-clauses",
+    "title": "Relative and participle clauses",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The man ___ car was stolen called the police.",
+          "answer": "whose",
+          "wrong": [
+            "who his",
+            "which"
+          ],
+          "why": "\"Whose\" shows possession."
+        },
+        {
+          "q": "___ finished the report, she went home.",
+          "answer": "Having",
+          "wrong": [
+            "Have",
+            "Had"
+          ],
+          "why": "\"Having finished\" means \"after she had finished\"."
+        },
+        {
+          "q": "The hotel, ___ was built in 1920, is still open.",
+          "answer": "which",
+          "wrong": [
+            "that",
+            "what"
+          ],
+          "why": "Extra information between commas uses \"which\", not \"that\"."
+        },
+        {
+          "q": "The people ___ at the back could not hear.",
+          "answer": "sitting",
+          "wrong": [
+            "sat them",
+            "who sitting"
+          ],
+          "why": "\"Sitting\" is short for \"who were sitting\"."
+        },
+        {
+          "q": "That is the reason ___ I called.",
+          "answer": "why",
+          "wrong": [
+            "which",
+            "what"
+          ],
+          "why": "After \"the reason\", use \"why\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-modals-for-the-past",
+    "title": "Modals for the past",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The ground is wet. It ___ during the night.",
+          "answer": "must have rained",
+          "wrong": [
+            "must rain",
+            "should have rained"
+          ],
+          "why": "A confident guess about the past: must have + participle."
+        },
+        {
+          "q": "You ___ me. I was worried!",
+          "answer": "should have called",
+          "wrong": [
+            "should call",
+            "must have called"
+          ],
+          "why": "Criticism of a past action: should have + participle."
+        },
+        {
+          "q": "She ___ the message. Her phone was off all day.",
+          "answer": "can't have read",
+          "wrong": [
+            "must have read",
+            "shouldn't read"
+          ],
+          "why": "When something seems impossible, use \"can't have\"."
+        },
+        {
+          "q": "You ___ any food. There was plenty already.",
+          "answer": "needn't have brought",
+          "wrong": [
+            "mustn't have brought",
+            "should have brought"
+          ],
+          "why": "\"Needn't have\" means you did it, but it was not necessary."
+        },
+        {
+          "q": "He ___ missed the bus. I'm not sure.",
+          "answer": "might have",
+          "wrong": [
+            "must",
+            "should"
+          ],
+          "why": "A possible explanation: might have + participle."
+        }
+      ]
+    }
+  }
+]

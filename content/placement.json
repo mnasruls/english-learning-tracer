@@ -1,0 +1,202 @@
+[
+  {
+    "band": "A",
+    "questions": [
+      {
+        "q": "She ___ my sister.",
+        "answer": "is",
+        "wrong": [
+          "are",
+          "am"
+        ],
+        "why": "Use \"is\" with she."
+      },
+      {
+        "q": "I ___ like cold weather.",
+        "answer": "don't",
+        "wrong": [
+          "doesn't",
+          "am not"
+        ],
+        "why": "Use \"don't\" with I."
+      },
+      {
+        "q": "We ___ to the cinema yesterday.",
+        "answer": "went",
+        "wrong": [
+          "go",
+          "goed"
+        ],
+        "why": "\"Yesterday\" needs the past simple: went."
+      },
+      {
+        "q": "There is ___ apple on the table.",
+        "answer": "an",
+        "wrong": [
+          "a",
+          "any"
+        ],
+        "why": "Use \"an\" before a vowel sound."
+      },
+      {
+        "q": "She is ___ than her brother.",
+        "answer": "older",
+        "wrong": [
+          "more old",
+          "oldest"
+        ],
+        "why": "Short adjectives take -er in comparisons."
+      }
+    ]
+  },
+  {
+    "band": "B1",
+    "questions": [
+      {
+        "q": "I ___ here since 2020.",
+        "answer": "have worked",
+        "wrong": [
+          "work",
+          "worked"
+        ],
+        "why": "\"Since\" up to now takes the present perfect."
+      },
+      {
+        "q": "If it rains, we ___ inside.",
+        "answer": "will eat",
+        "wrong": [
+          "would eat",
+          "ate"
+        ],
+        "why": "Real future condition: will + verb."
+      },
+      {
+        "q": "This house ___ in 1890.",
+        "answer": "was built",
+        "wrong": [
+          "built",
+          "has built"
+        ],
+        "why": "Past passive: was + participle."
+      },
+      {
+        "q": "I enjoy ___ to music.",
+        "answer": "listening",
+        "wrong": [
+          "to listen",
+          "listen"
+        ],
+        "why": "\"Enjoy\" is followed by -ing."
+      },
+      {
+        "q": "You ___ smoke here. It is not allowed.",
+        "answer": "mustn't",
+        "wrong": [
+          "don't have to",
+          "needn't"
+        ],
+        "why": "\"Mustn't\" means it is not allowed."
+      }
+    ]
+  },
+  {
+    "band": "B2",
+    "questions": [
+      {
+        "q": "If I had known, I ___ you.",
+        "answer": "would have told",
+        "wrong": [
+          "would tell",
+          "had told"
+        ],
+        "why": "Past condition with a past result."
+      },
+      {
+        "q": "He asked me where I ___.",
+        "answer": "lived",
+        "wrong": [
+          "do live",
+          "did I live"
+        ],
+        "why": "Reported questions use normal word order and move back one tense."
+      },
+      {
+        "q": "By next May, she ___ her degree.",
+        "answer": "will have finished",
+        "wrong": [
+          "will finish by",
+          "has finished"
+        ],
+        "why": "Completed before a future time: will have + participle."
+      },
+      {
+        "q": "___ being tired, he kept working.",
+        "answer": "Despite",
+        "wrong": [
+          "Although",
+          "Even"
+        ],
+        "why": "\"Despite\" is followed by a noun or -ing."
+      },
+      {
+        "q": "I'm not used to ___ up so early.",
+        "answer": "getting",
+        "wrong": [
+          "get",
+          "got"
+        ],
+        "why": "\"Be used to\" is followed by -ing."
+      }
+    ]
+  },
+  {
+    "band": "C1",
+    "questions": [
+      {
+        "q": "Seldom ___ such a clear explanation.",
+        "answer": "have I heard",
+        "wrong": [
+          "I have heard",
+          "I heard"
+        ],
+        "why": "A negative word at the start causes inversion."
+      },
+      {
+        "q": "It's high time we ___ a decision.",
+        "answer": "made",
+        "wrong": [
+          "make",
+          "will make"
+        ],
+        "why": "\"It's high time\" is followed by the past simple."
+      },
+      {
+        "q": "The proposal was turned down on the ___ that it was too costly.",
+        "answer": "grounds",
+        "wrong": [
+          "reasons",
+          "basis of"
+        ],
+        "why": "The fixed expression is \"on the grounds that\"."
+      },
+      {
+        "q": "She would rather you ___ her before booking.",
+        "answer": "had asked",
+        "wrong": [
+          "have asked",
+          "will ask"
+        ],
+        "why": "\"Would rather\" + another subject + past perfect refers to the past."
+      },
+      {
+        "q": "Were the company ___, hundreds would lose their jobs.",
+        "answer": "to close",
+        "wrong": [
+          "closing down it",
+          "close"
+        ],
+        "why": "\"Were ... to\" is a formal way to describe an imaginary future."
+      }
+    ]
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "professional-polite-requests-at-work",
+    "title": "Polite requests at work",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ you send me the figures by Friday?",
+          "answer": "Could",
+          "wrong": [
+            "Must",
+            "Shall"
+          ],
+          "why": "\"Could you\" is a polite way to ask a colleague."
+        },
+        {
+          "q": "I would appreciate it if you ___ reply today.",
+          "answer": "could",
+          "wrong": [
+            "can to",
+            "must"
+          ],
+          "why": "\"I would appreciate it if you could\" is a fixed polite pattern."
+        },
+        {
+          "q": "Would you mind ___ the meeting to 3 p.m.?",
+          "answer": "moving",
+          "wrong": [
+            "to move",
+            "move"
+          ],
+          "why": "\"Would you mind\" is followed by -ing."
+        },
+        {
+          "q": "I was wondering ___ you had time to review this.",
+          "answer": "if",
+          "wrong": [
+            "that",
+            "what"
+          ],
+          "why": "\"I was wondering if\" makes a request softer."
+        },
+        {
+          "q": "Please let me know if you ___ any questions.",
+          "answer": "have",
+          "wrong": [
+            "will have had",
+            "having"
+          ],
+          "why": "After \"if\" in this expression, use the present."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-email-language",
+    "title": "Email language",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I am writing ___ our order of 3 March.",
+          "answer": "with regard to",
+          "wrong": [
+            "with regards",
+            "regarding to"
+          ],
+          "why": "The correct forms are \"with regard to\" or \"regarding\"."
+        },
+        {
+          "q": "Please find the report ___.",
+          "answer": "attached",
+          "wrong": [
+            "attaching",
+            "attach"
+          ],
+          "why": "\"Please find attached\" is a standard expression."
+        },
+        {
+          "q": "I look forward to ___ from you.",
+          "answer": "hearing",
+          "wrong": [
+            "hear",
+            "heard"
+          ],
+          "why": "\"Look forward to\" is followed by -ing."
+        },
+        {
+          "q": "I apologise ___ the delay in replying.",
+          "answer": "for",
+          "wrong": [
+            "about of",
+            "to"
+          ],
+          "why": "You apologise for something and to someone."
+        },
+        {
+          "q": "Which ending suits an email to a new client?",
+          "answer": "Kind regards",
+          "wrong": [
+            "Love",
+            "See ya"
+          ],
+          "why": "\"Kind regards\" is polite and professional."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-meetings",
+    "title": "Meetings",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Let's ___ the first item on the agenda.",
+          "answer": "move on to",
+          "wrong": [
+            "move at",
+            "moving to"
+          ],
+          "why": "\"Move on to\" means to go to the next topic."
+        },
+        {
+          "q": "Sorry to ___, but could you repeat that number?",
+          "answer": "interrupt",
+          "wrong": [
+            "disrupted",
+            "corrupt"
+          ],
+          "why": "\"Sorry to interrupt\" is the polite way to stop a speaker."
+        },
+        {
+          "q": "We are ___ time, so let's finish here.",
+          "answer": "running out of",
+          "wrong": [
+            "running off",
+            "running over of"
+          ],
+          "why": "\"Run out of time\" means to have almost no time left."
+        },
+        {
+          "q": "Could you ___ us an update on the project?",
+          "answer": "give",
+          "wrong": [
+            "make",
+            "do"
+          ],
+          "why": "We \"give\" someone an update."
+        },
+        {
+          "q": "Shall we ___ this until next week?",
+          "answer": "postpone",
+          "wrong": [
+            "cancel to",
+            "postponed"
+          ],
+          "why": "\"Postpone\" means to move to a later time."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-reports-and-results",
+    "title": "Reports and results",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Sales increased ___ 12% last quarter.",
+          "answer": "by",
+          "wrong": [
+            "with",
+            "of"
+          ],
+          "why": "Use \"by\" for the size of a change."
+        },
+        {
+          "q": "There was a sharp rise ___ costs.",
+          "answer": "in",
+          "wrong": [
+            "of the",
+            "at"
+          ],
+          "why": "We say a rise or fall \"in\" something."
+        },
+        {
+          "q": "Profits ___ steady throughout the year.",
+          "answer": "remained",
+          "wrong": [
+            "remained at",
+            "were remain"
+          ],
+          "why": "\"Remain steady\" means not to change."
+        },
+        {
+          "q": "The delay was due ___ a supplier problem.",
+          "answer": "to",
+          "wrong": [
+            "of",
+            "from"
+          ],
+          "why": "The expression is \"due to\"."
+        },
+        {
+          "q": "The figures ___ that customers prefer the new design.",
+          "answer": "suggest",
+          "wrong": [
+            "suggests",
+            "are suggest"
+          ],
+          "why": "\"Figures\" is plural, and \"suggest\" is a careful way to present a conclusion."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-job-interviews",
+    "title": "Job interviews",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ in marketing for six years, and I still love it.",
+          "answer": "have worked",
+          "wrong": [
+            "worked",
+            "am working"
+          ],
+          "why": "The work continues now, so use the present perfect."
+        },
+        {
+          "q": "I am responsible ___ a team of five.",
+          "answer": "for",
+          "wrong": [
+            "of",
+            "to"
+          ],
+          "why": "The expression is \"responsible for\"."
+        },
+        {
+          "q": "In my last job, I ___ a new booking system.",
+          "answer": "introduced",
+          "wrong": [
+            "have introduced",
+            "introduce"
+          ],
+          "why": "\"My last job\" is finished, so use the past simple."
+        },
+        {
+          "q": "I am good at ___ under pressure.",
+          "answer": "working",
+          "wrong": [
+            "work",
+            "to work"
+          ],
+          "why": "After a preposition such as \"at\", use -ing."
+        },
+        {
+          "q": "___ do you see yourself in five years?",
+          "answer": "Where",
+          "wrong": [
+            "What",
+            "Who"
+          ],
+          "why": "This common interview question starts with \"Where\"."
+        }
+      ]
+    }
+  }
+]

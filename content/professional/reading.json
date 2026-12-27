@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "professional-email-change-of-schedule",
+    "title": "Email: change of schedule",
+    "type": "reading",
+    "content": {
+      "text": "Subject: Website launch moved to 18 June\n\nDear all,\n\nFollowing yesterday's testing, we have decided to move the launch from 11 June to 18 June. The payment page failed on older phones, and we would rather fix it now than after the launch.\n\nWhat this means for you:\n- Design: no action needed.\n- Marketing: please hold all scheduled posts until I confirm the new date on Monday.\n- Support: the training session on 10 June will go ahead as planned.\n\nI realise this is inconvenient, particularly for Marketing. If the change causes a serious problem, please call me today.\n\nBest regards,\nPriya",
+      "questions": [
+        {
+          "q": "Why has the launch been moved?",
+          "answer": "A page did not work on some phones",
+          "wrong": [
+            "Marketing was not ready",
+            "The training was cancelled"
+          ],
+          "why": "\"The payment page failed on older phones.\""
+        },
+        {
+          "q": "What should Marketing do now?",
+          "answer": "Pause its scheduled posts",
+          "wrong": [
+            "Publish the posts early",
+            "Contact customers"
+          ],
+          "why": "\"Hold\" here means to pause or delay."
+        },
+        {
+          "q": "What happens on 10 June?",
+          "answer": "The support training takes place",
+          "wrong": [
+            "The website launches",
+            "Priya confirms the date"
+          ],
+          "why": "The session \"will go ahead as planned\"."
+        },
+        {
+          "q": "What should someone with a serious problem do?",
+          "answer": "Phone Priya today",
+          "wrong": [
+            "Wait until Monday",
+            "Reply next week"
+          ],
+          "why": "\"Please call me today.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-report-remote-work-trial",
+    "title": "Report: remote work trial",
+    "type": "reading",
+    "content": {
+      "text": "Between January and June, 120 employees took part in a trial that allowed them to work from home for up to three days a week.\n\nOutput remained steady, with no significant difference between the trial group and other teams. Staff turnover in the group fell from 9% to 5%. However, new employees reported more difficulty in getting help, and 40% of managers said that solving problems across teams took longer.\n\nWe recommend extending the trial by six months, with two changes: new employees should spend their first eight weeks in the office, and each team should choose one shared office day.",
+      "questions": [
+        {
+          "q": "What happened to output?",
+          "answer": "It did not change much",
+          "wrong": [
+            "It rose sharply",
+            "It fell by 9%"
+          ],
+          "why": "\"Output remained steady.\""
+        },
+        {
+          "q": "What does \"staff turnover\" mean?",
+          "answer": "The rate at which employees leave",
+          "wrong": [
+            "The money a company earns",
+            "The number of hours worked"
+          ],
+          "why": "Turnover here is about people leaving and being replaced."
+        },
+        {
+          "q": "Who found the trial difficult?",
+          "answer": "New employees",
+          "wrong": [
+            "Experienced designers",
+            "Customers"
+          ],
+          "why": "New employees had more difficulty getting help."
+        },
+        {
+          "q": "What does the report recommend?",
+          "answer": "Continuing with some changes",
+          "wrong": [
+            "Ending the trial",
+            "Closing the office"
+          ],
+          "why": "\"We recommend extending the trial ... with two changes.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-giving-feedback-that-works",
+    "title": "Giving feedback that works",
+    "type": "reading",
+    "content": {
+      "text": "Many managers dread giving critical feedback, and it shows. They hide the message between two compliments, and the employee leaves the room unsure whether anything is wrong.\n\nA clearer approach has three parts: describe the situation, describe the behaviour, and explain its effect. Compare \"You need to be more professional\" with \"In Tuesday's client call, you interrupted Ms Lee twice, and she stopped sharing her concerns.\" The second is specific, difficult to dispute and, above all, possible to act on.\n\nTiming matters too. Feedback given within a few days feels like help; the same words saved for an annual review feel like a verdict.",
+      "questions": [
+        {
+          "q": "What is wrong with hiding criticism between compliments?",
+          "answer": "The message becomes unclear",
+          "wrong": [
+            "It takes too long",
+            "It is too rude"
+          ],
+          "why": "The employee is \"unsure whether anything is wrong\"."
+        },
+        {
+          "q": "Why is the second example better?",
+          "answer": "It describes a specific action and its effect",
+          "wrong": [
+            "It is shorter",
+            "It is more emotional"
+          ],
+          "why": "It is \"specific, difficult to dispute\" and can be acted on."
+        },
+        {
+          "q": "What does \"act on\" mean here?",
+          "answer": "Do something about",
+          "wrong": [
+            "Pretend about",
+            "Talk about"
+          ],
+          "why": "To act on feedback is to change something because of it."
+        },
+        {
+          "q": "When should feedback be given?",
+          "answer": "Soon after the event",
+          "wrong": [
+            "Only once a year",
+            "Before the event"
+          ],
+          "why": "\"Within a few days feels like help.\""
+        }
+      ]
+    }
+  }
+]

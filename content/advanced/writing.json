@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "advanced-a-book-or-film-that-changed-your-mind",
+    "title": "A book or film that changed your mind",
+    "type": "writing",
+    "content": {
+      "prompt": "Discuss a book or film that changed how you think about something. Explain what you believed before and why it persuaded you.",
+      "minWords": 220,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-the-value-of-failure",
+    "title": "The value of failure",
+    "type": "writing",
+    "content": {
+      "prompt": "\"Failure teaches more than success.\" To what extent do you agree?",
+      "minWords": 220,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-a-letter-to-the-editor",
+    "title": "A letter to the editor",
+    "type": "writing",
+    "content": {
+      "prompt": "Your city plans to replace a public park with housing. Write a letter to a newspaper giving a balanced but clear position.",
+      "minWords": 220,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-technology-and-attention",
+    "title": "Technology and attention",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "Some people believe that technology has damaged our ability to concentrate. Discuss both sides and give your own view.",
+      "minWords": 220,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-work-and-free-time",
+    "title": "Work and free time",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "Some people believe that a shorter working week would benefit society. Discuss both sides and give your own view.",
+      "minWords": 220,
+      "maxWords": 300
+    }
+  }
+]

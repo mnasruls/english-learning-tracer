@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "intermediate-an-email-to-a-friend",
+    "title": "An email to a friend",
+    "type": "writing",
+    "content": {
+      "prompt": "A friend from another country will visit your city for three days. Write an email with your suggestions and reasons.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-a-problem-i-solved",
+    "title": "A problem I solved",
+    "type": "writing",
+    "content": {
+      "prompt": "Describe a problem you had and how you solved it. What did you learn?",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-online-or-classroom",
+    "title": "Online or classroom?",
+    "type": "writing",
+    "content": {
+      "prompt": "Is it better to learn online or in a classroom? Give your opinion with reasons and examples.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-phones-at-the-table",
+    "title": "Phones at the table",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "Some families do not allow phones during meals. Do you agree? Give reasons and examples.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-city-or-village",
+    "title": "City or village",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "Is it better to live in a city or in a village? Give reasons and examples.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  }
+]

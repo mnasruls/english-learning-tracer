@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "intermediate-present-perfect-or-past-simple",
+    "title": "Present perfect or past simple",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ in this city since 2019.",
+          "answer": "have lived",
+          "wrong": [
+            "lived",
+            "am living"
+          ],
+          "why": "\"Since 2019\" connects the past to now, so use the present perfect."
+        },
+        {
+          "q": "She ___ her passport last week.",
+          "answer": "lost",
+          "wrong": [
+            "has lost",
+            "loses"
+          ],
+          "why": "\"Last week\" is finished time, so use the past simple."
+        },
+        {
+          "q": "Have you ever ___ sushi?",
+          "answer": "eaten",
+          "wrong": [
+            "ate",
+            "eat"
+          ],
+          "why": "The present perfect needs the past participle: eat, ate, eaten."
+        },
+        {
+          "q": "We ___ the film yet.",
+          "answer": "haven't seen",
+          "wrong": [
+            "didn't saw",
+            "haven't saw"
+          ],
+          "why": "\"Yet\" in a negative sentence goes with the present perfect here."
+        },
+        {
+          "q": "How long ___ him?",
+          "answer": "have you known",
+          "wrong": [
+            "do you know",
+            "are you knowing"
+          ],
+          "why": "\"How long\" up to now takes the present perfect. \"Know\" is not used in the -ing form."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-conditionals",
+    "title": "Conditionals",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "If it rains tomorrow, we ___ at home.",
+          "answer": "will stay",
+          "wrong": [
+            "would stay",
+            "stayed"
+          ],
+          "why": "A real future possibility: if + present, will + verb."
+        },
+        {
+          "q": "If I ___ more money, I would travel more.",
+          "answer": "had",
+          "wrong": [
+            "have",
+            "would have"
+          ],
+          "why": "An imaginary present situation: if + past, would + verb."
+        },
+        {
+          "q": "Water boils if you ___ it to 100°C at sea level.",
+          "answer": "heat",
+          "wrong": [
+            "will heat",
+            "heated"
+          ],
+          "why": "For facts, use the present in both parts."
+        },
+        {
+          "q": "If I were you, I ___ to the doctor.",
+          "answer": "would go",
+          "wrong": [
+            "will go",
+            "went"
+          ],
+          "why": "\"If I were you\" gives advice with \"would\"."
+        },
+        {
+          "q": "We'll miss the train unless we ___ now.",
+          "answer": "leave",
+          "wrong": [
+            "will leave",
+            "don't leave"
+          ],
+          "why": "\"Unless\" means \"if not\", and it is followed by the present here."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-comparing-things",
+    "title": "Comparing things",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "This phone is ___ than my old one.",
+          "answer": "much better",
+          "wrong": [
+            "more better",
+            "much good"
+          ],
+          "why": "\"Better\" is already comparative. Make it stronger with \"much\"."
+        },
+        {
+          "q": "It was the ___ day of my life.",
+          "answer": "happiest",
+          "wrong": [
+            "most happy",
+            "happier"
+          ],
+          "why": "Two-syllable adjectives ending in -y take -iest."
+        },
+        {
+          "q": "He is not as tall ___ his brother.",
+          "answer": "as",
+          "wrong": [
+            "than",
+            "like"
+          ],
+          "why": "The pattern is \"as ... as\"."
+        },
+        {
+          "q": "The more you practise, ___ you get.",
+          "answer": "the better",
+          "wrong": [
+            "better",
+            "the best"
+          ],
+          "why": "The pattern is \"the more ..., the better ...\"."
+        },
+        {
+          "q": "She drives ___ than I do.",
+          "answer": "more carefully",
+          "wrong": [
+            "carefuller",
+            "more careful"
+          ],
+          "why": "\"Drives\" is a verb, so we need an adverb: more carefully."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-passive-voice",
+    "title": "Passive voice",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "This bridge ___ in 1950.",
+          "answer": "was built",
+          "wrong": [
+            "built",
+            "is built"
+          ],
+          "why": "The bridge did not build itself. Past passive: was + participle."
+        },
+        {
+          "q": "English ___ in many countries.",
+          "answer": "is spoken",
+          "wrong": [
+            "speaks",
+            "is speaking"
+          ],
+          "why": "Present passive: is + participle."
+        },
+        {
+          "q": "The results ___ tomorrow.",
+          "answer": "will be announced",
+          "wrong": [
+            "will announce",
+            "are announced yesterday"
+          ],
+          "why": "Future passive: will be + participle."
+        },
+        {
+          "q": "My bike has ___.",
+          "answer": "been stolen",
+          "wrong": [
+            "stolen",
+            "be stolen"
+          ],
+          "why": "Perfect passive: has been + participle."
+        },
+        {
+          "q": "The room ___ at the moment, so please wait.",
+          "answer": "is being cleaned",
+          "wrong": [
+            "is cleaning",
+            "cleans"
+          ],
+          "why": "An action happening now to the room: is being + participle."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-verb-patterns",
+    "title": "Verb patterns",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I enjoy ___ new recipes.",
+          "answer": "trying",
+          "wrong": [
+            "to try",
+            "try"
+          ],
+          "why": "\"Enjoy\" is followed by -ing."
+        },
+        {
+          "q": "She decided ___ a new job.",
+          "answer": "to look for",
+          "wrong": [
+            "looking for",
+            "look for"
+          ],
+          "why": "\"Decide\" is followed by to + verb."
+        },
+        {
+          "q": "He suggested ___ a taxi.",
+          "answer": "taking",
+          "wrong": [
+            "to take",
+            "take him"
+          ],
+          "why": "\"Suggest\" is followed by -ing, not by to + verb."
+        },
+        {
+          "q": "My parents let me ___ out late.",
+          "answer": "stay",
+          "wrong": [
+            "to stay",
+            "staying"
+          ],
+          "why": "\"Let someone\" is followed by the basic verb."
+        },
+        {
+          "q": "I'm looking forward to ___ you.",
+          "answer": "meeting",
+          "wrong": [
+            "meet",
+            "met"
+          ],
+          "why": "In \"look forward to\", \"to\" is a preposition, so use -ing."
+        }
+      ]
+    }
+  }
+]

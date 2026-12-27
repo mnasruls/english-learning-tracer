@@ -20,25 +20,25 @@ Quizzes have one correct answer, so code checks them instantly and for free. AI 
 
 `attempts`: `id`, `user_id`, `exercise_id`, `answer` (JSON), `score` (empty for writing), `word_count`, `status`, `submitted_at`
 
-- [ ] Define a Zod schema for each exercise type's `content` and `answer`
+- [x] Define a Zod schema for each exercise type's `content` and `answer`
 
 ### 2. Content
-- [ ] Store exercises as JSON files in `content/<level>/`, so changes are visible in git
-- [ ] `npm run content:sync` validates the files, then inserts or updates by `slug`
-- [ ] Write a starter set per level: 5 grammar quizzes, 3 readings, 5 writing prompts (52 in total)
-- [ ] Mark 2 writing prompts per level as checkpoints. Phase 4 uses them to measure progress fairly
-- [ ] AI may draft exercises, but a person checks every answer key before it is added
+- [x] Store exercises as JSON files in `content/<level>/`, so changes are visible in git
+- [x] `npm run content:sync` validates the files, then inserts or updates by `slug`
+- [x] Write a starter set per level: 5 grammar quizzes, 3 readings, 5 writing prompts (52 in total)
+- [x] Mark 2 writing prompts per level as checkpoints. Phase 4 uses them to measure progress fairly
+- [x] AI may draft exercises, but a person checks every answer key before it is added
 
 ### 3. Pages
-- [ ] `/levels/[level]`: exercises grouped by skill, with completed ones marked
-- [ ] `/exercises/[slug]`: the exercise and its submit button
-- [ ] `/history`: past attempts, with filters for level and skill
-- [ ] Quiz result: score, correct answers and a short explanation of each
-- [ ] Writing page: live word count, and a draft saved in the browser so a refresh does not lose it
+- [x] `/levels/[level]`: exercises grouped by skill, with completed ones marked
+- [x] `/exercises/[slug]`: the exercise and its submit button
+- [x] `/history`: past attempts, with filters for level and skill
+- [x] Quiz result: score, correct answers and a short explanation of each
+- [x] Writing page: live word count, and a draft saved in the browser so a refresh does not lose it
 
 ### 4. Starting level
-- [ ] A 20-question placement quiz on first login, from easy to hard
-- [ ] Suggest a level from the result; the user can change it at any time
+- [x] A 20-question placement quiz on first login, from easy to hard
+- [x] Suggest a level from the result; the user can change it at any time
 
 ## Tests
 - Quiz scoring, including unanswered questions
@@ -47,6 +47,6 @@ Quizzes have one correct answer, so code checks them instantly and for free. AI 
 - The answer key is not sent to the browser before submission
 
 ## Done when
-- [ ] All four menus have exercises
+- [x] All four menus have exercises
 - [ ] Both users have completed at least one exercise of each type
-- [ ] Every attempt appears in the history
+- [x] Every attempt appears in the history

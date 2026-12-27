@@ -18,5 +18,6 @@ const run = (...args: string[]) =>
     env: { ...process.env, USER_PASSWORD: "e2e password 123", USER_TIMEZONE: "Asia/Jakarta" },
   });
 run("scripts/migrate.ts");
+run("scripts/content-sync.ts");
 run("scripts/user-create.ts", "budi");
 run("scripts/user-create.ts", "adik");

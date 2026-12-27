@@ -1,0 +1,53 @@
+"use server";
+
+import { redirect } from "next/navigation";
+import { z } from "zod";
+import { requireUser } from "@/lib/auth/current-user";
+import { getExercise, saveAttempt } from "@/lib/exercises/queries";
+import { gradeQuiz } from "@/lib/exercises/quiz";
+import { countWords, MAX_WORDS } from "@/lib/words";
+
+export type SubmitState = { error?: string };
+
+export async function submitQuiz(slug: string, _previous: SubmitState, form: FormData): Promise<SubmitState> {
+  const user = await requireUser();
+  const exercise = await getExercise(slug);
+  const submissionId = z.uuid().safeParse(form.get("submissionId"));
+  if (!submissionId.success || !exercise || !("questions" in exercise.content)) {
+    return { error: "This form is out of date. Reload the page." };
+  }
+  const { questions } = exercise.content;
+  const choices = questions.map((_, i) => form.get(`q${i}`)?.toString() ?? null);
+  const { result, score } = gradeQuiz(questions, choices);
+  const { attempt } = await saveAttempt({
+    userId: user.id,
+    exerciseId: exercise.id,
+    submissionId: submissionId.data,
+    answer: { kind: "quiz", result },
+    score,
+  });
+  redirect(`/history/${attempt.id}`);
+}
+
+export async function submitWriting(slug: string, _previous: SubmitState, form: FormData): Promise<SubmitState> {
+  const user = await requireUser();
+  const exercise = await getExercise(slug);
+  const submissionId = z.uuid().safeParse(form.get("submissionId"));
+  if (!submissionId.success || exercise?.type !== "writing") {
+    return { error: "This form is out of date. Copy your text and reload the page." };
+  }
+  const text = String(form.get("text") ?? "").replace(/\r\n/g, "\n").trim();
+  const wordCount = countWords(text);
+  if (wordCount < 10) return { error: "Write at least 10 words." };
+  if (wordCount > MAX_WORDS || text.length > MAX_WORDS * 12) {
+    return { error: `Your text is too long. The limit is ${MAX_WORDS} words.` };
+  }
+  const { attempt } = await saveAttempt({
+    userId: user.id,
+    exerciseId: exercise.id,
+    submissionId: submissionId.data,
+    answer: { kind: "writing", text },
+    wordCount,
+  });
+  redirect(`/history/${attempt.id}`);
+}

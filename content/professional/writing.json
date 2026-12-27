@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "professional-asking-for-a-deadline-extension",
+    "title": "Asking for a deadline extension",
+    "type": "writing",
+    "content": {
+      "prompt": "You cannot finish a client report by Friday. Write an email to your manager. Explain why, and propose a new plan.",
+      "minWords": 120,
+      "maxWords": 200
+    }
+  },
+  {
+    "slug": "professional-introducing-yourself-for-a-job",
+    "title": "Introducing yourself for a job",
+    "type": "writing",
+    "content": {
+      "prompt": "Write the main part of a cover letter for a job you would like. Connect your experience to the job.",
+      "minWords": 120,
+      "maxWords": 200
+    }
+  },
+  {
+    "slug": "professional-meeting-summary",
+    "title": "Meeting summary",
+    "type": "writing",
+    "content": {
+      "prompt": "Summarise a meeting, real or imaginary. Include decisions, who does what, and dates.",
+      "minWords": 120,
+      "maxWords": 200
+    }
+  },
+  {
+    "slug": "professional-reply-to-an-unhappy-customer",
+    "title": "Reply to an unhappy customer",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "A customer received a damaged product and is angry. Write a reply that apologises, explains and offers a solution.",
+      "minWords": 120,
+      "maxWords": 200
+    }
+  },
+  {
+    "slug": "professional-reply-to-a-late-delivery-complaint",
+    "title": "Reply to a late delivery complaint",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "A business client received an order two weeks late and is unhappy. Write a reply that apologises, explains and offers a solution.",
+      "minWords": 120,
+      "maxWords": 200
+    }
+  }
+]

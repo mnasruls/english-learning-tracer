@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "beginner-my-family",
+    "title": "My family",
+    "type": "writing",
+    "content": {
+      "prompt": "Write about your family. Who are they? What do they do? What do you like to do together?",
+      "minWords": 40,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-my-morning",
+    "title": "My morning",
+    "type": "writing",
+    "content": {
+      "prompt": "What do you do every morning? Write about the things you do, in order, with times.",
+      "minWords": 40,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-my-favourite-food",
+    "title": "My favourite food",
+    "type": "writing",
+    "content": {
+      "prompt": "What is your favourite food? What is in it, and when do you eat it?",
+      "minWords": 40,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-last-weekend",
+    "title": "Last weekend",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "What did you do last weekend? Where did you go, and who was with you?",
+      "minWords": 40,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-my-last-holiday",
+    "title": "My last holiday",
+    "type": "writing",
+    "isCheckpoint": true,
+    "content": {
+      "prompt": "Write about a holiday or a free day you enjoyed. Where were you? What did you do?",
+      "minWords": 40,
+      "maxWords": 80
+    }
+  }
+]

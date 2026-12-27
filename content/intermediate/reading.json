@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "intermediate-learning-to-cook-at-forty",
+    "title": "Learning to cook at forty",
+    "type": "reading",
+    "content": {
+      "text": "When Daniel turned forty, he realised that he could cook only three dishes. For years he had eaten in restaurants or ordered food to his door. It was convenient, but it was also expensive, and he often felt tired.\n\nHe decided to cook one new recipe every week. The first month was a disaster: he burned rice, forgot salt and once set off the smoke alarm. Friends told him to take a course, but he preferred to learn from his own mistakes.\n\nA year later, he has cooked more than fifty dishes. He spends half as much on food as before. What surprises him most, however, is that cooking helps him relax after work.",
+      "questions": [
+        {
+          "q": "Why did Daniel start cooking?",
+          "answer": "He could cook very little and eating out was costly",
+          "wrong": [
+            "A doctor told him to",
+            "He wanted a new career"
+          ],
+          "why": "He knew three dishes, and restaurant food was expensive."
+        },
+        {
+          "q": "What did his friends suggest?",
+          "answer": "Taking a course",
+          "wrong": [
+            "Buying a smoke alarm",
+            "Eating with them"
+          ],
+          "why": "\"Friends told him to take a course.\""
+        },
+        {
+          "q": "How has his spending on food changed?",
+          "answer": "It has fallen by half",
+          "wrong": [
+            "It has doubled",
+            "It is the same"
+          ],
+          "why": "\"He spends half as much on food as before.\""
+        },
+        {
+          "q": "What surprised him most?",
+          "answer": "Cooking helps him relax",
+          "wrong": [
+            "Cooking is cheap",
+            "He has fifty recipes"
+          ],
+          "why": "The last sentence says what surprises him most."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-should-cities-ban-cars",
+    "title": "Should cities ban cars?",
+    "type": "reading",
+    "content": {
+      "text": "Several European cities have closed parts of their centres to private cars. Supporters say the air is cleaner, the streets are safer and people spend more time outdoors. In some places, shops have reported more customers, not fewer.\n\nNot everyone is convinced. People who live outside the city may have no good bus or train service, so a ban makes their lives harder. Small businesses worry about deliveries.\n\nThe most successful cities seem to have changed things slowly. They improved public transport first and closed streets later. A ban alone, it appears, is not enough.",
+      "questions": [
+        {
+          "q": "What has happened to some shops?",
+          "answer": "They have more customers",
+          "wrong": [
+            "They have all closed",
+            "They have moved out of the city"
+          ],
+          "why": "\"Shops have reported more customers, not fewer.\""
+        },
+        {
+          "q": "Who may suffer from a ban?",
+          "answer": "People outside the city with poor transport",
+          "wrong": [
+            "Tourists on foot",
+            "Bus drivers"
+          ],
+          "why": "People without a good bus or train service depend on cars."
+        },
+        {
+          "q": "What did successful cities do first?",
+          "answer": "They improved public transport",
+          "wrong": [
+            "They closed all streets",
+            "They built car parks"
+          ],
+          "why": "\"They improved public transport first and closed streets later.\""
+        },
+        {
+          "q": "What is the writer's main point?",
+          "answer": "A ban works best together with other changes",
+          "wrong": [
+            "Bans never work",
+            "Cars should be cheaper"
+          ],
+          "why": "\"A ban alone ... is not enough.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-the-forgotten-suitcase",
+    "title": "The forgotten suitcase",
+    "type": "reading",
+    "content": {
+      "text": "Last summer, Maya found an old suitcase under the stairs of the house she had just bought. It was locked, and there was no name on it. Her husband wanted to throw it away, but Maya was curious.\n\nA locksmith opened it in two minutes. Inside were letters, all written in the 1960s by a sailor to a woman called Ruth. Maya posted a photo of one envelope online, and within a week she received a message from Ruth's granddaughter.\n\nIt turned out that the family had been looking for the letters for years. When Maya returned them, Ruth, now eighty-six, read the first one aloud and laughed.",
+      "questions": [
+        {
+          "q": "Where did Maya find the suitcase?",
+          "answer": "In her new house",
+          "wrong": [
+            "On a ship",
+            "At a market"
+          ],
+          "why": "It was under the stairs of the house she had just bought."
+        },
+        {
+          "q": "What did her husband want to do?",
+          "answer": "Get rid of it",
+          "wrong": [
+            "Sell it",
+            "Open it"
+          ],
+          "why": "\"Throw it away\" means to get rid of it."
+        },
+        {
+          "q": "How did Maya find the family?",
+          "answer": "By posting a photo online",
+          "wrong": [
+            "By reading the name on the case",
+            "By calling the police"
+          ],
+          "why": "She posted a photo of an envelope, and the granddaughter wrote to her."
+        },
+        {
+          "q": "What do we learn about Ruth?",
+          "answer": "She is still alive",
+          "wrong": [
+            "She was a sailor",
+            "She never saw the letters again"
+          ],
+          "why": "Ruth is eighty-six, and she read a letter aloud."
+        }
+      ]
+    }
+  }
+]

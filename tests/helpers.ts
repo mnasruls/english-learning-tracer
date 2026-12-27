@@ -5,7 +5,7 @@ import { createUser } from "@/lib/auth/users";
 export const PASSWORD = "correct horse battery";
 
 export async function resetDb() {
-  await getDb().execute(sql`truncate users, login_attempts restart identity cascade`);
+  await getDb().execute(sql`truncate users, login_attempts, exercises restart identity cascade`);
 }
 
 export const makeUser = (username = "budi", timezone = "Asia/Jakarta") =>

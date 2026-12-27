@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "advanced-the-cost-of-convenience",
+    "title": "The cost of convenience",
+    "type": "reading",
+    "content": {
+      "text": "It is tempting to regard convenience as an unqualified good. Who, after all, would choose to queue at a bank when a transfer takes ten seconds on a phone? Yet the effort we have eliminated was seldom only effort. The queue was also a place where neighbours exchanged news, and where an elderly customer might have the only conversation of the day.\n\nNone of this is an argument for restoring the queue. Nostalgia has a habit of forgetting the boredom. The point is subtler: when a service removes friction, it rarely tells us what else has been removed along with it.\n\nPerhaps the sensible response is not to resist convenience, but to notice what it displaces and, where that matters, to rebuild it deliberately elsewhere.",
+      "questions": [
+        {
+          "q": "What does \"an unqualified good\" mean here?",
+          "answer": "Something entirely positive",
+          "wrong": [
+            "Something without a certificate",
+            "Something of poor quality"
+          ],
+          "why": "\"Unqualified\" can mean \"without any limits or doubts\"."
+        },
+        {
+          "q": "Why does the writer mention an elderly customer?",
+          "answer": "To show that queues had a social value",
+          "wrong": [
+            "To show that queues were tiring",
+            "To criticise banks for poor service"
+          ],
+          "why": "The queue might provide the day's only conversation."
+        },
+        {
+          "q": "What is the writer's attitude to nostalgia?",
+          "answer": "Cautious",
+          "wrong": [
+            "Enthusiastic",
+            "Angry"
+          ],
+          "why": "\"Nostalgia has a habit of forgetting the boredom.\""
+        },
+        {
+          "q": "What does the writer recommend?",
+          "answer": "Replacing what is lost on purpose",
+          "wrong": [
+            "Refusing new technology",
+            "Accepting every change"
+          ],
+          "why": "\"Rebuild it deliberately elsewhere.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-why-we-misremember",
+    "title": "Why we misremember",
+    "type": "reading",
+    "content": {
+      "text": "Memory feels like a recording, but decades of research suggest that it behaves more like a story retold. Each time we recall an event, we reconstruct it, and in doing so we may add details that were never there. In well-known experiments, a single misleading word in a question changed what witnesses later claimed to have seen.\n\nThis is less of a flaw than it appears. A system that stored everything exactly would be slow and largely useless. What we need from the past is not every detail but a guide to the future, and for that purpose an edited version often serves us better.\n\nThe danger lies in confusing confidence with accuracy. A vivid memory is not necessarily a true one.",
+      "questions": [
+        {
+          "q": "How does the writer describe memory?",
+          "answer": "As something we rebuild each time",
+          "wrong": [
+            "As an exact recording",
+            "As something that disappears quickly"
+          ],
+          "why": "\"Each time we recall an event, we reconstruct it.\""
+        },
+        {
+          "q": "What did the experiments show?",
+          "answer": "The wording of a question can change a memory",
+          "wrong": [
+            "Witnesses usually lie",
+            "Memory improves with practice"
+          ],
+          "why": "\"A single misleading word ... changed what witnesses later claimed.\""
+        },
+        {
+          "q": "Why might imperfect memory be useful?",
+          "answer": "It keeps what helps us act in the future",
+          "wrong": [
+            "It makes us confident",
+            "It stores more detail"
+          ],
+          "why": "We need \"a guide to the future\", not every detail."
+        },
+        {
+          "q": "What does the final paragraph warn against?",
+          "answer": "Trusting a memory because it feels certain",
+          "wrong": [
+            "Forgetting important events",
+            "Asking witnesses questions"
+          ],
+          "why": "Confidence is not the same as accuracy."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-an-unlikely-gardener",
+    "title": "An unlikely gardener",
+    "type": "reading",
+    "content": {
+      "text": "Had anyone told Helena at twenty that she would spend her retirement arguing with slugs, she would have been insulted. She had been a litigator, and a feared one, who billed in six-minute units and regarded weekends as a design flaw.\n\nThe garden came with the house, and for two years she ignored it. Then a neighbour, meaning well, offered to pave it over. Helena, who had never knowingly let an opponent have the last word, bought a spade that afternoon.\n\nShe is not, by her own admission, any good. But the slugs, unlike opposing counsel, do not settle, and she finds that oddly restful.",
+      "questions": [
+        {
+          "q": "What was Helena's job?",
+          "answer": "A lawyer",
+          "wrong": [
+            "A gardener",
+            "An architect"
+          ],
+          "why": "\"Litigator\" and \"opposing counsel\" are legal terms."
+        },
+        {
+          "q": "What does \"regarded weekends as a design flaw\" suggest?",
+          "answer": "She worked all the time",
+          "wrong": [
+            "She disliked architecture",
+            "She was often ill"
+          ],
+          "why": "It is a joke: for her, days off were a mistake in the system."
+        },
+        {
+          "q": "Why did she start gardening?",
+          "answer": "The neighbour's offer provoked her",
+          "wrong": [
+            "She had always loved plants",
+            "Her doctor advised it"
+          ],
+          "why": "She did not want to let the neighbour \"have the last word\"."
+        },
+        {
+          "q": "What is the tone of the text?",
+          "answer": "Dry and humorous",
+          "wrong": [
+            "Sad and bitter",
+            "Formal and scientific"
+          ],
+          "why": "Phrases such as \"arguing with slugs\" are gently funny."
+        }
+      ]
+    }
+  }
+]

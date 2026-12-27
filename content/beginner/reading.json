@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "beginner-a-day-at-the-market",
+    "title": "A day at the market",
+    "type": "reading",
+    "content": {
+      "text": "Every Saturday, Rina goes to the market with her mother. They leave home at six in the morning because the market is quiet then. Rina carries a big green bag.\n\nFirst, they buy vegetables and fish. Then Rina buys fruit. She likes mangoes, but today they are expensive, so she buys bananas. At eight o'clock they go home and cook lunch together.",
+      "questions": [
+        {
+          "q": "When does Rina go to the market?",
+          "answer": "On Saturday",
+          "wrong": [
+            "On Sunday",
+            "Every day"
+          ],
+          "why": "The first sentence says \"Every Saturday\"."
+        },
+        {
+          "q": "Why do they leave early?",
+          "answer": "The market is quiet",
+          "wrong": [
+            "The food is cheap",
+            "Rina has school"
+          ],
+          "why": "\"Because the market is quiet then.\""
+        },
+        {
+          "q": "What fruit does Rina buy today?",
+          "answer": "Bananas",
+          "wrong": [
+            "Mangoes",
+            "Apples"
+          ],
+          "why": "Mangoes are expensive today, so she buys bananas."
+        },
+        {
+          "q": "What do they do after they go home?",
+          "answer": "They cook lunch",
+          "wrong": [
+            "They sleep",
+            "They clean the bag"
+          ],
+          "why": "\"They go home and cook lunch together.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-tom-s-new-flat",
+    "title": "Tom's new flat",
+    "type": "reading",
+    "content": {
+      "text": "Tom has a new flat in the city. It is small, but it has a big window in the living room. From the window he can see a park.\n\nThere is one bedroom, a kitchen and a bathroom. Tom doesn't have a car. He walks to work, and it takes ten minutes. He is happy, but his neighbour plays loud music at night.",
+      "questions": [
+        {
+          "q": "What can Tom see from the window?",
+          "answer": "A park",
+          "wrong": [
+            "A river",
+            "His office"
+          ],
+          "why": "\"From the window he can see a park.\""
+        },
+        {
+          "q": "How does Tom go to work?",
+          "answer": "On foot",
+          "wrong": [
+            "By car",
+            "By bus"
+          ],
+          "why": "\"He walks to work\" means he goes on foot."
+        },
+        {
+          "q": "How many bedrooms are there?",
+          "answer": "One",
+          "wrong": [
+            "Two",
+            "Three"
+          ],
+          "why": "\"There is one bedroom.\""
+        },
+        {
+          "q": "What is the problem with the flat?",
+          "answer": "The neighbour is noisy",
+          "wrong": [
+            "It is far from work",
+            "It has no kitchen"
+          ],
+          "why": "The neighbour plays loud music at night."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-a-message-from-ana",
+    "title": "A message from Ana",
+    "type": "reading",
+    "content": {
+      "text": "Hi Leo,\n\nAre you free on Friday evening? It's my sister's birthday, and we are having dinner at the Italian restaurant near the station. We are meeting there at seven.\n\nYou don't need to bring a present, but please bring your camera. You take great photos! Tell me before Wednesday, because I need to book the table.\n\nAna",
+      "questions": [
+        {
+          "q": "Whose birthday is it?",
+          "answer": "Ana's sister's",
+          "wrong": [
+            "Ana's",
+            "Leo's"
+          ],
+          "why": "\"It's my sister's birthday.\""
+        },
+        {
+          "q": "What does Ana ask Leo to bring?",
+          "answer": "His camera",
+          "wrong": [
+            "A present",
+            "Some food"
+          ],
+          "why": "\"Please bring your camera.\""
+        },
+        {
+          "q": "Where is the restaurant?",
+          "answer": "Near the station",
+          "wrong": [
+            "Near Leo's house",
+            "In Italy"
+          ],
+          "why": "\"The Italian restaurant near the station.\""
+        },
+        {
+          "q": "Why must Leo answer before Wednesday?",
+          "answer": "Ana needs to book a table",
+          "wrong": [
+            "Ana is going away",
+            "The restaurant closes"
+          ],
+          "why": "\"Because I need to book the table.\""
+        }
+      ]
+    }
+  }
+]
