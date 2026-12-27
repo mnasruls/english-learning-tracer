@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, isNotNull, lt, max } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNotNull, lt, max } from "drizzle-orm";
 import { getDb } from "../../db";
 import { attempts, exercises, type AttemptAnswer } from "../../db/schema";
 import type { Level } from "../levels";
@@ -101,4 +101,14 @@ export async function getAttempt(userId: number, id: number) {
     .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
     .where(and(eq(attempts.id, id), eq(attempts.userId, userId)));
   return row;
+}
+
+/** Titles of exercises that still exist. */
+export async function exerciseTitles(slugs: string[]) {
+  if (!slugs.length) return new Map<string, string>();
+  const rows = await getDb()
+    .select({ slug: exercises.slug, title: exercises.title })
+    .from(exercises)
+    .where(and(inArray(exercises.slug, slugs), eq(exercises.isActive, true)));
+  return new Map(rows.map((r) => [r.slug, r.title]));
 }

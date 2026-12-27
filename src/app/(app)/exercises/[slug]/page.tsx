@@ -43,6 +43,7 @@ export default async function ExercisePage({ params }: Props) {
             draftKey={`draft:${user.id}:${exercise.slug}`}
             minWords={exercise.content.minWords}
             maxWords={exercise.content.maxWords}
+            isCheckpoint={exercise.isCheckpoint}
           />
         </>
       ) : (

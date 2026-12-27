@@ -21,3 +21,5 @@ run("scripts/migrate.ts");
 run("scripts/content-sync.ts");
 run("scripts/user-create.ts", "budi");
 run("scripts/user-create.ts", "adik");
+run("scripts/user-create.ts", "tamu");
+run("e2e/seed.ts");

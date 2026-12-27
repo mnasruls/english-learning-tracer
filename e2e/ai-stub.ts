@@ -1,7 +1,22 @@
+import type { Report } from "../src/lib/progress/report-schema";
 import { sampleAssessment, startAiStub } from "../tests/support/ai-stub";
 
-await startAiStub(async () => {
+const report: Report = {
+  summary: "You wrote regularly this week. Grammar is moving up slowly.",
+  improved: ["Fewer spelling mistakes than before."],
+  not_improved: ["Articles are still a problem in most texts."],
+  repeated_mistake: {
+    title: "Verb tense",
+    explanation: "Use have with I, you, we and they.",
+    examples: [{ original: "I has", correction: "I have" }],
+  },
+  exercises: [{ slug: "beginner-a-an-and-the", reason: "Articles are your most common mistake." }],
+};
+
+await startAiStub(async (body) => {
   await new Promise((done) => setTimeout(done, 500));
+  const properties = body.output_config?.format?.schema.properties ?? {};
+  if ("not_improved" in properties) return { json: report };
   return { json: sampleAssessment };
 }, 3198);
 console.log("AI stub is ready");

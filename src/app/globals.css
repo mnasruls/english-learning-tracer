@@ -16,6 +16,7 @@
   --warn-soft: #fcefd3;
   --bad: #b3261e;
   --bad-soft: #fce6e4;
+  --chart-before: #8791a6;
 }
 
 @theme inline {

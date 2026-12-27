@@ -10,11 +10,13 @@ export function WritingForm({
   draftKey,
   minWords,
   maxWords,
+  isCheckpoint,
 }: {
   action: (previous: State, form: FormData) => Promise<State>;
   draftKey: string;
   minWords: number;
   maxWords: number;
+  isCheckpoint: boolean;
 }) {
   const submissionId = useRef<string>(undefined);
   const [text, setText] = useState("");
@@ -62,6 +64,12 @@ export function WritingForm({
         {words} {words === 1 ? "word" : "words"} (target {minWords}–{maxWords}, {hint}). Your draft is saved on this
         device.
       </p>
+      {isCheckpoint && (
+        <label className="flex items-start gap-3">
+          <input type="checkbox" required className="mt-1 size-4 accent-accent" />
+          <span>This is a checkpoint. I wrote it without a dictionary, a translator or any other help.</span>
+        </label>
+      )}
       {state.error && (
         <p className="error" role="alert">
           {state.error}

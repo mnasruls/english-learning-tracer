@@ -1,0 +1,97 @@
+import { and, asc, eq, isNotNull, max, sql } from "drizzle-orm";
+import { cache } from "react";
+import { getDb } from "../../db";
+import { assessments, attempts, exercises, mistakes } from "../../db/schema";
+import type { MistakeCategory } from "../ai/assessment-schema";
+import type { Level } from "../levels";
+import type { ProgressData } from "./stats";
+
+export const loadProgress = cache(async (userId: number): Promise<ProgressData> => {
+  const db = getDb();
+  const [writings, all] = await Promise.all([
+    db
+      .select({
+        attemptId: attempts.id,
+        date: attempts.submittedAt,
+        title: exercises.title,
+        answer: attempts.answer,
+        wordCount: attempts.wordCount,
+        isCheckpoint: exercises.isCheckpoint,
+        model: assessments.model,
+        rubricVersion: assessments.rubricVersion,
+        grammar: assessments.grammar,
+        vocabulary: assessments.vocabulary,
+        clarity: assessments.clarity,
+        task: assessments.task,
+        categories: sql<MistakeCategory[]>`coalesce((
+          select json_agg(${mistakes.category}) from ${mistakes}
+          where ${mistakes.assessmentId} = ${assessments.id}), '[]'::json)`,
+      })
+      .from(assessments)
+      .innerJoin(attempts, eq(attempts.id, assessments.attemptId))
+      .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
+      .where(eq(assessments.userId, userId))
+      .orderBy(asc(attempts.submittedAt), asc(attempts.id)),
+    db
+      .select({
+        date: attempts.submittedAt,
+        skill: exercises.skill,
+        score: attempts.score,
+        wordCount: attempts.wordCount,
+      })
+      .from(attempts)
+      .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
+      .where(eq(attempts.userId, userId)),
+  ]);
+  return {
+    writings: writings.map(({ answer, wordCount, ...w }) => ({
+      ...w,
+      wordCount: wordCount ?? 0,
+      text: answer.kind === "writing" ? answer.text : "",
+    })),
+    scored: all.flatMap(({ date, skill, score }) => (score === null ? [] : [{ date, skill, score }])),
+    activity: all.map(({ date, wordCount }) => ({ date, words: wordCount ?? 0 })),
+  };
+});
+
+/** The checkpoint this user did longest ago, or never. */
+export async function nextCheckpoint(userId: number, level: Level) {
+  const last = max(attempts.submittedAt);
+  const [row] = await getDb()
+    .select({ slug: exercises.slug, title: exercises.title })
+    .from(exercises)
+    .leftJoin(attempts, and(eq(attempts.exerciseId, exercises.id), eq(attempts.userId, userId)))
+    .where(
+      and(
+        eq(exercises.level, level),
+        eq(exercises.type, "writing"),
+        eq(exercises.isCheckpoint, true),
+        eq(exercises.isActive, true),
+      ),
+    )
+    .groupBy(exercises.id)
+    .orderBy(sql`${last} asc nulls first`, asc(exercises.id))
+    .limit(1);
+  return row;
+}
+
+/** Real mistakes from one period, newest first, for the weekly report. */
+export async function recentMistakes(userId: number, from: Date) {
+  return getDb()
+    .select({
+      category: mistakes.category,
+      original: mistakes.original,
+      correction: mistakes.correction,
+    })
+    .from(mistakes)
+    .innerJoin(assessments, eq(assessments.id, mistakes.assessmentId))
+    .where(
+      and(
+        eq(mistakes.userId, userId),
+        isNotNull(assessments.attemptId),
+        sql`${assessments.createdAt} >= ${from.toISOString()}`,
+      ),
+    )
+    .orderBy(sql`${mistakes.id} desc`)
+    .limit(100);
+}

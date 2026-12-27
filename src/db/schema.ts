@@ -1,6 +1,7 @@
 import { sql } from "drizzle-orm";
 import {
   boolean,
+  date,
   index,
   integer,
   jsonb,
@@ -17,6 +18,8 @@ import { AI_KINDS } from "../lib/ai/kinds";
 import type { QuizResultItem } from "../lib/exercises/quiz";
 import { EXERCISE_TYPES, SKILLS, type ExerciseContent } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
+import type { Report } from "../lib/progress/report-schema";
+import type { Stats } from "../lib/progress/stats";
 
 const id = () => integer().primaryKey().generatedAlwaysAsIdentity();
 const createdAt = () => timestamp("created_at", { withTimezone: true }).notNull().defaultNow();
@@ -181,4 +184,22 @@ export const mistakes = pgTable(
     index("mistakes_assessment_idx").on(t.assessmentId),
     index("mistakes_user_idx").on(t.userId, t.category),
   ],
+);
+
+export const progressReports = pgTable(
+  "progress_reports",
+  {
+    id: id(),
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    /** Monday of the week the report is about. */
+    weekStart: date("week_start").notNull(),
+    stats: jsonb().$type<{ week: Stats; fourWeeks: Stats }>().notNull(),
+    /** Empty while the AI is writing it. */
+    report: jsonb().$type<Report>(),
+    model: text(),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("progress_reports_week_uq").on(t.userId, t.weekStart)],
 );

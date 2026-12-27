@@ -58,7 +58,9 @@ export default async function LevelPage({ params }: Props) {
               {list.map((e) => (
                 <li key={e.slug}>
                   <Link href={`/exercises/${e.slug}`} className="flex min-h-12 items-center gap-3 py-2 hover:text-accent">
-                    <span className="flex-1">{e.title}</span>
+                    <span className="flex-1">
+                      {e.title} {e.isCheckpoint && <span className="tag">Checkpoint</span>}
+                    </span>
                     {e.done && (
                       <span className="text-sm font-bold text-good">
                         ✓ {e.best === null ? "Done" : `Best ${e.best}%`}

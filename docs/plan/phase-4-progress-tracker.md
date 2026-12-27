@@ -23,38 +23,38 @@ Mistakes per 100 words can rise when someone tries harder sentences. Always show
 ## Tasks
 
 ### 1. Calculations
-- [ ] Compare the last 4 weeks with the 4 weeks before
-- [ ] Show "not enough data yet" with fewer than 3 writings in either period
-- [ ] Label each skill `improving`, `steady` or `declining`. A change under 1 step is `steady`, because the AI score itself varies a little
-- [ ] Group days by the user's own timezone
-- [ ] Compare only scores with the same model and rubric version. Mark any change of version on the chart
+- [x] Compare the last 4 weeks with the 4 weeks before
+- [x] Show "not enough data yet" with fewer than 3 writings in either period
+- [x] Label each skill `improving`, `steady` or `declining`. A change under 1 step is `steady`, because the AI score itself varies a little
+- [x] Group days by the user's own timezone
+- [x] Compare only scores with the same model and rubric version. Mark any change of version on the chart
 
 ### 2. Monthly checkpoint
-- [ ] Once a month, offer a checkpoint writing with a similar task and the same word range
-- [ ] No hints or dictionary; the user confirms this before starting
-- [ ] Show checkpoints as larger points on the chart. They are the fairest comparison
+- [x] Once a month, offer a checkpoint writing with a similar task and the same word range
+- [x] No hints or dictionary; the user confirms this before starting
+- [x] Show checkpoints as larger points on the chart. They are the fairest comparison
 
 ### 3. Dashboard
-- [ ] Current level per skill, with its trend label
-- [ ] Line chart of skill bands over time
-- [ ] Bar chart of the top 5 mistake categories, compared with the previous period
-- [ ] First writing and latest writing, side by side
-- [ ] A useful empty state for new users
+- [x] Current level per skill, with its trend label
+- [x] Line chart of skill bands over time
+- [x] Bar chart of the top 5 mistake categories, compared with the previous period
+- [x] First writing and latest writing, side by side
+- [x] A useful empty state for new users
 
 ### 4. Weekly AI report
 
 `progress_reports`: `id`, `user_id`, `week_start`, `stats` (JSON), `report` (JSON), `model`, `created_at`, unique on (`user_id`, `week_start`)
 
-- [ ] Create it when the user first opens the dashboard in a new week. No scheduled job is needed
-- [ ] Send the AI the calculated stats, plus a few example mistakes from the top categories
-- [ ] The report contains: what improved, what did not, one repeated mistake with examples, and 3 recommended exercises
-- [ ] The AI may only recommend exercises from a list we send; check the returned slugs
-- [ ] Tell the AI to be honest, including when there is no improvement
-- [ ] Skip the AI call if there was no activity that week
+- [x] Create it when the user first opens the dashboard in a new week. No scheduled job is needed
+- [x] Send the AI the calculated stats, plus a few example mistakes from the top categories
+- [x] The report contains: what improved, what did not, one repeated mistake with examples, and 3 recommended exercises
+- [x] The AI may only recommend exercises from a list we send; check the returned slugs
+- [x] Tell the AI to be honest, including when there is no improvement
+- [x] Skip the AI call if there was no activity that week
 
 ### 5. Level recommendation
-- [ ] Suggest the next level when the last 2 checkpoints both reach its band
-- [ ] The user decides; the app never changes the level by itself
+- [x] Suggest the next level when the last 2 checkpoints both reach its band
+- [x] The user decides; the app never changes the level by itself
 
 ## Tests
 - Trend labels for improving, steady, declining and too little data
@@ -63,6 +63,6 @@ Mistakes per 100 words can rise when someone tries harder sentences. Always show
 - A recommended exercise that does not exist is removed
 
 ## Done when
-- [ ] The dashboard is correct for a test user with 3 months of sample data
-- [ ] The weekly report matches the calculated numbers
+- [x] The dashboard is correct for a test user with 3 months of sample data
+- [x] The weekly report matches the calculated numbers
 - [ ] Both users can name their most common mistake from the dashboard
