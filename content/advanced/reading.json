@@ -136,5 +136,189 @@
         }
       ]
     }
+  },
+  {
+    "slug": "advanced-the-trouble-with-averages",
+    "title": "The trouble with averages",
+    "type": "reading",
+    "content": {
+      "text": "In the 1950s, the American air force had a puzzling problem: too many pilots were losing control of their planes. The cockpit had been designed decades earlier to fit the average man, and officials assumed that pilots had simply grown larger. A young researcher named Gilbert Daniels was asked to measure more than four thousand of them.\n\nDaniels had a different question. How many pilots were actually average? He took ten body measurements and counted the men who were close to the middle on all ten. The officials expected most pilots to qualify. The correct number was zero. A man with average arms might have long legs; another with an average chest might have narrow hips. A cockpit made for the average pilot was made for nobody.\n\nThe air force responded by demanding equipment that could be adjusted, and the seats and straps that engineers then developed seem obvious to us today. The lesson, however, has travelled slowly. We still speak confidently of the average student, the average patient and the average customer, as though we might meet one.",
+      "questions": [
+        {
+          "q": "What did officials first believe caused the problem?",
+          "answer": "Pilots had become bigger",
+          "wrong": [
+            "The planes were too fast",
+            "The pilots were badly trained"
+          ],
+          "why": "They \"assumed that pilots had simply grown larger\"."
+        },
+        {
+          "q": "What did Daniels discover?",
+          "answer": "No pilot was average in every way",
+          "wrong": [
+            "Most pilots were average",
+            "Pilots had short arms"
+          ],
+          "why": "The number close to the middle on all ten measurements was zero."
+        },
+        {
+          "q": "How did the air force react?",
+          "answer": "It asked for adjustable equipment",
+          "wrong": [
+            "It chose only average pilots",
+            "It built larger planes"
+          ],
+          "why": "It demanded \"equipment that could be adjusted\"."
+        },
+        {
+          "q": "What does the final sentence imply?",
+          "answer": "The \"average\" person does not really exist",
+          "wrong": [
+            "Averages are always calculated wrongly",
+            "Students are like pilots"
+          ],
+          "why": "\"As though we might meet one\" suggests that we never will."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-a-language-dies-quietly",
+    "title": "A language dies quietly",
+    "type": "reading",
+    "content": {
+      "text": "Languages rarely die in a dramatic way. No law is passed and no date is recorded. Parents simply begin to speak to their children in the language of the market, the school and the television, believing, often correctly, that it will open doors. The old language retreats to the kitchen, then to the conversations of grandparents, and finally to silence.\n\nOf the roughly seven thousand languages spoken today, a large share may disappear within this century. Some economists shrug. A common language, they point out, makes trade easier and misunderstanding rarer. Linguists reply that the comparison is false: most people in the world already speak more than one language, so gaining a common one does not require losing another.\n\nWhat is lost is harder to measure than what is gained. A language holds names for local plants, jokes that cannot be translated, and ways of dividing up time and space. Whether that is worth the cost of saving is a fair question. That it costs nothing to lose is not a fair answer.",
+      "questions": [
+        {
+          "q": "Why do parents often stop using the old language with their children?",
+          "answer": "They believe another one offers more chances",
+          "wrong": [
+            "A law forbids it",
+            "They have forgotten it"
+          ],
+          "why": "They believe the other language \"will open doors\"."
+        },
+        {
+          "q": "What is the linguists' reply to the economists?",
+          "answer": "People can have both languages",
+          "wrong": [
+            "Trade is not important",
+            "Translation is easy"
+          ],
+          "why": "Gaining a common language \"does not require losing another\"."
+        },
+        {
+          "q": "In the first paragraph, what does \"retreats\" suggest?",
+          "answer": "A gradual loss of ground",
+          "wrong": [
+            "A sudden end",
+            "A planned holiday"
+          ],
+          "why": "It moves step by step from public life to silence."
+        },
+        {
+          "q": "What is the writer's position?",
+          "answer": "Losing a language has a real cost",
+          "wrong": [
+            "All languages must be saved at any price",
+            "Economists are right"
+          ],
+          "why": "The writer accepts the question of cost but rejects the idea that nothing is lost."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-the-honest-shop",
+    "title": "The shop without a shopkeeper",
+    "type": "reading",
+    "content": {
+      "text": "At the edge of a village in the hills there is a shop with no shopkeeper. Vegetables lie on a wooden shelf beside a tin box and a handwritten price list. You take what you want, drop your coins into the box and, if necessary, help yourself to change.\n\nI had expected the owner, Mrs Laras, to talk about trust and tradition. Instead she talked about arithmetic. A worker would cost her more in a week than thieves take in a year. \"People ask me if everyone pays,\" she said, wiping her hands on her apron. \"Of course not. But I can afford a few dishonest people. I couldn't afford one honest employee.\"\n\nAnd yet arithmetic is not quite the whole story. On the day I visited, a boy ran back up the hill, out of breath, to put in a coin he had forgotten. Nobody had seen him leave without paying. When I told Mrs Laras, she tried hard to look unimpressed.",
+      "questions": [
+        {
+          "q": "Why does Mrs Laras have no shopkeeper?",
+          "answer": "It would cost more than the thefts",
+          "wrong": [
+            "She trusts everyone completely",
+            "Nobody wants the job"
+          ],
+          "why": "A worker costs more in a week than thieves take in a year."
+        },
+        {
+          "q": "What had the writer expected to hear?",
+          "answer": "Something about trust",
+          "wrong": [
+            "Something about prices",
+            "Something about crime"
+          ],
+          "why": "\"I had expected the owner ... to talk about trust and tradition.\""
+        },
+        {
+          "q": "What does the story of the boy show?",
+          "answer": "Some people are honest even when unseen",
+          "wrong": [
+            "Children often steal",
+            "The prices are too low"
+          ],
+          "why": "He came back although \"nobody had seen him leave without paying\"."
+        },
+        {
+          "q": "What does the last sentence suggest about Mrs Laras?",
+          "answer": "She was secretly pleased",
+          "wrong": [
+            "She was angry with the boy",
+            "She did not believe the writer"
+          ],
+          "why": "She \"tried hard to look unimpressed\", so she was in fact impressed."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-working-from-anywhere",
+    "title": "Working from anywhere",
+    "type": "reading",
+    "content": {
+      "text": "The laptop on the beach has become the standard image of remote work, and almost everyone who has tried it knows that it is nonsense. Sand gets into the keys, the sun makes the screen unreadable, and the connection fails during the only call that matters. The image survives because it sells something other than work: the idea that a job need not have a place.\n\nFor some, this is a genuine liberation. A designer can care for an ageing parent without giving up a career. A small town can keep the young people it used to lose. But a job without a place can easily become a job without an end. Those who answer messages from anywhere are soon expected to answer them at any time.\n\nNor are the effects limited to the workers themselves. In several coastal cities, visitors who earn foreign salaries have pushed rents beyond the reach of the waiters and teachers who made those cities attractive. The freedom to work from anywhere is, for someone else, the loss of somewhere.",
+      "questions": [
+        {
+          "q": "Why does the beach image survive, according to the writer?",
+          "answer": "It sells an appealing idea",
+          "wrong": [
+            "It is accurate",
+            "Employers insist on it"
+          ],
+          "why": "It sells \"the idea that a job need not have a place\"."
+        },
+        {
+          "q": "What risk for workers does the writer mention?",
+          "answer": "They may never stop working",
+          "wrong": [
+            "They may lose their careers",
+            "They may be paid less"
+          ],
+          "why": "\"A job without a place can easily become a job without an end.\""
+        },
+        {
+          "q": "Who suffers in some coastal cities?",
+          "answer": "Local workers who can't afford the rent",
+          "wrong": [
+            "Foreign visitors",
+            "Hotel owners"
+          ],
+          "why": "Rents are \"beyond the reach of the waiters and teachers\"."
+        },
+        {
+          "q": "What does the final sentence express?",
+          "answer": "One person's freedom has a cost for another",
+          "wrong": [
+            "Everyone should work remotely",
+            "Cities should ban visitors"
+          ],
+          "why": "The gain for visitors is a loss for the people who lived there."
+        }
+      ]
+    }
   }
 ]

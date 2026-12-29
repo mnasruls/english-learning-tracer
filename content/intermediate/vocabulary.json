@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "intermediate-phrasal-verbs",
+    "title": "Phrasal verbs",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We've ___ out of coffee. Can you buy some?",
+          "answer": "run",
+          "wrong": [
+            "gone",
+            "put"
+          ],
+          "why": "\"Run out of\" means have no more."
+        },
+        {
+          "q": "Who ___ after your cat when you travel?",
+          "answer": "looks",
+          "wrong": [
+            "takes",
+            "sees"
+          ],
+          "why": "\"Look after\" means take care of."
+        },
+        {
+          "q": "The car ___ down on the motorway, so we were late.",
+          "answer": "broke",
+          "wrong": [
+            "turned",
+            "put"
+          ],
+          "why": "A car that breaks down stops working."
+        },
+        {
+          "q": "It's raining, so they've put ___ the match until Sunday.",
+          "answer": "off",
+          "wrong": [
+            "up",
+            "on"
+          ],
+          "why": "\"Put off\" means do it later."
+        },
+        {
+          "q": "She offered him the job, but he turned it ___.",
+          "answer": "down",
+          "wrong": [
+            "off",
+            "out"
+          ],
+          "why": "\"Turn down\" means refuse."
+        },
+        {
+          "q": "I want to ___ out why the bill is so high.",
+          "answer": "find",
+          "wrong": [
+            "look",
+            "get"
+          ],
+          "why": "\"Find out\" means get information."
+        },
+        {
+          "q": "Smoking is bad for you. You should ___ up.",
+          "answer": "give",
+          "wrong": [
+            "turn",
+            "carry"
+          ],
+          "why": "\"Give up\" means stop doing something."
+        },
+        {
+          "q": "Do you get ___ with your new boss?",
+          "answer": "along",
+          "wrong": [
+            "up",
+            "over"
+          ],
+          "why": "\"Get along with\" means have a good relationship."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-words-for-opinions",
+    "title": "Words for opinions",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The flat is cheap. On the other ___, it's far from work.",
+          "answer": "hand",
+          "wrong": [
+            "side",
+            "way"
+          ],
+          "why": "The phrase is \"on the other hand\"."
+        },
+        {
+          "q": "One ___ of living here is the noise.",
+          "answer": "drawback",
+          "wrong": [
+            "benefit",
+            "support"
+          ],
+          "why": "A drawback is a disadvantage."
+        },
+        {
+          "q": "She ___ me to change my mind.",
+          "answer": "convinced",
+          "wrong": [
+            "believed",
+            "agreed"
+          ],
+          "why": "\"Convince\" someone to do something means make them do it by giving reasons."
+        },
+        {
+          "q": "___ my view, this law is unfair.",
+          "answer": "In",
+          "wrong": [
+            "On",
+            "By"
+          ],
+          "why": "The phrase is \"in my view\"."
+        },
+        {
+          "q": "You have a ___. I hadn't thought about the cost.",
+          "answer": "point",
+          "wrong": [
+            "view",
+            "side"
+          ],
+          "why": "\"You have a point\" means you said something worth thinking about."
+        },
+        {
+          "q": "I'm ___ the plan. It will harm the river.",
+          "answer": "against",
+          "wrong": [
+            "support",
+            "opposite"
+          ],
+          "why": "\"Be against\" means not agree with."
+        },
+        {
+          "q": "Ten dollars for lunch is a ___ price. It's fair.",
+          "answer": "reasonable",
+          "wrong": [
+            "reasoning",
+            "drawback"
+          ],
+          "why": "\"Reasonable\" means fair and sensible."
+        },
+        {
+          "q": "The food was cold, but ___ we enjoyed the evening.",
+          "answer": "overall",
+          "wrong": [
+            "all",
+            "whole"
+          ],
+          "why": "\"Overall\" means when you think about everything."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-words-for-travel",
+    "title": "Words for travel",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "There are no free rooms. The hotel is fully ___.",
+          "answer": "booked",
+          "wrong": [
+            "boarded",
+            "ordered"
+          ],
+          "why": "\"Fully booked\" means no free rooms."
+        },
+        {
+          "q": "We ___ off early to avoid the traffic.",
+          "answer": "set",
+          "wrong": [
+            "put",
+            "looked"
+          ],
+          "why": "\"Set off\" means start a journey."
+        },
+        {
+          "q": "Passengers for flight 206 should now ___ the plane.",
+          "answer": "board",
+          "wrong": [
+            "book",
+            "climb"
+          ],
+          "why": "You \"board\" a plane."
+        },
+        {
+          "q": "How much ___ do you have?",
+          "answer": "luggage",
+          "wrong": [
+            "luggages",
+            "bags"
+          ],
+          "why": "\"How much\" goes with things we cannot count."
+        },
+        {
+          "q": "We had no map and we ___ lost.",
+          "answer": "got",
+          "wrong": [
+            "went",
+            "made"
+          ],
+          "why": "The phrase is \"get lost\"."
+        },
+        {
+          "q": "I'd like a ___ ticket, because I'm coming back on Friday.",
+          "answer": "return",
+          "wrong": [
+            "single",
+            "board"
+          ],
+          "why": "A return ticket takes you there and back."
+        },
+        {
+          "q": "Because of the storm there was a ___ of three hours.",
+          "answer": "delay",
+          "wrong": [
+            "late",
+            "destination"
+          ],
+          "why": "A delay means it happens later than planned."
+        },
+        {
+          "q": "The price includes flights and ___.",
+          "answer": "accommodation",
+          "wrong": [
+            "destination",
+            "board on"
+          ],
+          "why": "\"Accommodation\" is a place to stay."
+        }
+      ]
+    }
+  }
+]

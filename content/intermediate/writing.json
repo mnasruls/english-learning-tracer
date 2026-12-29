@@ -50,5 +50,55 @@
       "minWords": 120,
       "maxWords": 180
     }
+  },
+  {
+    "slug": "intermediate-advice-for-a-new-student",
+    "title": "Advice for a new student",
+    "type": "writing",
+    "content": {
+      "prompt": "A friend will start studying or working in your city next month. Write an email with advice about transport, food and meeting people.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-a-journey-that-went-wrong",
+    "title": "A journey that went wrong",
+    "type": "writing",
+    "content": {
+      "prompt": "Tell the story of a trip that did not go as planned. What had you planned? What happened? How did it end?",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-should-homework-be-banned",
+    "title": "Should homework be banned?",
+    "type": "writing",
+    "content": {
+      "prompt": "Some schools have stopped giving homework. Is this a good idea? Give reasons and examples, and mention the other side.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-a-complaint-to-a-hotel",
+    "title": "A complaint to a hotel",
+    "type": "writing",
+    "content": {
+      "prompt": "You stayed at a hotel and had two problems. Write a polite email. Explain what happened and say what you would like the hotel to do.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "intermediate-a-film-review",
+    "title": "A film or series review",
+    "type": "writing",
+    "content": {
+      "prompt": "Write a review of a film or series. Describe the story briefly, say what was good and bad, and say who would enjoy it.",
+      "minWords": 120,
+      "maxWords": 180
+    }
   }
 ]

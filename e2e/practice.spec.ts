@@ -27,6 +27,24 @@ test("a quiz is graded, and its answers are not in the page", async ({ page }) =
   await expect(page.getByText("Best 80%")).toBeVisible();
 });
 
+test("a lesson leads to its exercises, and back", async ({ page }) => {
+  await logIn(page, "pelajar");
+  await page.goto("/levels/beginner");
+  await page.getByRole("link", { name: /Food and shopping.*0 of 2 done/ }).click();
+  await expect(page.getByText("Keep the receipt, please.")).toBeVisible();
+  await page.getByRole("button", { name: "Save to my words" }).nth(2).click();
+  await expect(page.getByText("Saved to your words")).toBeVisible();
+  await page.screenshot({ path: "test-results/lesson.png", fullPage: true });
+  await page.getByRole("link", { name: "At the supermarket" }).click();
+  await expect(page.getByText("Excuse me, where is the rice?")).toBeVisible();
+  await page.getByRole("link", { name: "Lesson: Food and shopping" }).click();
+  await expect(page.getByRole("heading", { name: "Food and shopping" })).toBeVisible();
+  await page.goto("/lessons/advanced-inversion");
+  await page.screenshot({ path: "test-results/lesson-grammar.png", fullPage: true });
+  await page.goto("/levels/beginner");
+  await page.screenshot({ path: "test-results/level.png" });
+});
+
 test("a writing draft survives a reload", async ({ page }) => {
   await logIn(page);
   await page.goto("/exercises/beginner-my-family");

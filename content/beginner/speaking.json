@@ -71,6 +71,48 @@
     }
   },
   {
+    "slug": "beginner-read-my-family",
+    "title": "My family",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "I have one brother and two sisters.",
+        "My father works in an office.",
+        "My mother is a very good cook.",
+        "We eat dinner together every evening.",
+        "On Sundays we visit our grandparents."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-asking-questions",
+    "title": "Asking questions",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "What's your name?",
+        "Where are you from?",
+        "What time is it, please?",
+        "How much does this cost?",
+        "Can you help me, please?"
+      ]
+    }
+  },
+  {
+    "slug": "beginner-read-yesterday",
+    "title": "Yesterday: words with -ed",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "I walked to work yesterday.",
+        "We watched a film and cooked dinner.",
+        "She called me and we talked for an hour.",
+        "They played football and wanted to win.",
+        "He started late but finished early."
+      ]
+    }
+  },
+  {
     "slug": "beginner-sounds-ship-and-sheep",
     "title": "Sounds: ship and sheep",
     "type": "similar_sounds",
@@ -127,6 +169,26 @@
         "leave",
         "Five vans arrived.",
         "I have a very fast van."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-sounds-bed-and-bet",
+    "title": "Sounds: bed and bet",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "d",
+        "t"
+      ],
+      "tip": "At the end of a word, use your voice for \"d\" and make the vowel a little longer. For \"t\", stop the sound quickly.",
+      "items": [
+        "bed",
+        "bet",
+        "bad",
+        "bat",
+        "I had a red bed.",
+        "He sat on the wet mat."
       ]
     }
   }

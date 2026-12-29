@@ -50,5 +50,85 @@
       "minWords": 120,
       "maxWords": 200
     }
+  },
+  {
+    "slug": "professional-telling-a-client-about-a-delay",
+    "title": "Telling a client about a delay",
+    "type": "writing",
+    "content": {
+      "prompt": "Your team will deliver a project two weeks late. Write to the client. Say it early, explain briefly, and say what you are doing about it.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "professional-asking-a-colleague-for-help",
+    "title": "Asking a colleague for help",
+    "type": "writing",
+    "content": {
+      "prompt": "You need help from a busy colleague in another department. Write a polite email. Explain what you need, why, and by when.",
+      "minWords": 100,
+      "maxWords": 150
+    }
+  },
+  {
+    "slug": "professional-a-project-update",
+    "title": "A project update",
+    "type": "writing",
+    "content": {
+      "prompt": "Write a short update for your manager about a real or imagined project: what is done, what is behind schedule, what you need and what comes next.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "professional-a-cover-letter",
+    "title": "A cover letter",
+    "type": "writing",
+    "content": {
+      "prompt": "Write a cover letter for a job you would really like. Give two concrete examples of what you have done, and say why you want this job.",
+      "minWords": 150,
+      "maxWords": 220
+    }
+  },
+  {
+    "slug": "professional-chasing-a-late-payment",
+    "title": "Chasing a late payment",
+    "type": "writing",
+    "content": {
+      "prompt": "A good customer has not paid an invoice that was due three weeks ago. Write a polite but clear reminder. Give the invoice number, the amount and a new date.",
+      "minWords": 100,
+      "maxWords": 150
+    }
+  },
+  {
+    "slug": "professional-negotiating-a-price",
+    "title": "Negotiating a price",
+    "type": "writing",
+    "content": {
+      "prompt": "A supplier has sent you a quote that is above your budget. Reply by email. Say what you like, make a conditional offer and suggest a next step.",
+      "minWords": 120,
+      "maxWords": 180
+    }
+  },
+  {
+    "slug": "professional-a-difficult-message-to-a-colleague",
+    "title": "A difficult message to a colleague",
+    "type": "writing",
+    "content": {
+      "prompt": "A colleague often sends you files late, and it affects your work. Write a diplomatic but clear message. Focus on the problem, not the person, and suggest a solution.",
+      "minWords": 100,
+      "maxWords": 150
+    }
+  },
+  {
+    "slug": "professional-saying-no-to-a-request",
+    "title": "Saying no to a request",
+    "type": "writing",
+    "content": {
+      "prompt": "A good customer asks for a 30% discount, and you cannot give it. Write a reply that refuses clearly, gives a reason and offers something else.",
+      "minWords": 100,
+      "maxWords": 150
+    }
   }
 ]

@@ -63,5 +63,57 @@
         "Your sister knows their name."
       ]
     }
+  },
+  {
+    "slug": "beginner-dictation-my-family",
+    "title": "My family",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "My brother is older than me.",
+        "Her parents live in a small house.",
+        "They have three children.",
+        "His daughter goes to school."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-times-and-days",
+    "title": "Times and days",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The shop opens at nine on Wednesday.",
+        "We have English on Tuesday and Thursday.",
+        "My birthday is in February.",
+        "I go to bed at half past ten."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-at-home",
+    "title": "At home",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "There are two chairs in the kitchen.",
+        "Please close the window.",
+        "The bathroom is next to the bedroom.",
+        "I cannot find my glasses."
+      ]
+    }
+  },
+  {
+    "slug": "beginner-dictation-yesterday",
+    "title": "Yesterday",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I went to the market with my friend.",
+        "She bought some bread and fruit.",
+        "We were very tired in the evening.",
+        "He did not answer the phone."
+      ]
+    }
   }
 ]

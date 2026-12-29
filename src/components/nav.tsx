@@ -19,7 +19,7 @@ export function Nav() {
       className="fixed inset-x-0 bottom-0 z-10 flex border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] sm:static sm:gap-1 sm:border-0 sm:bg-transparent sm:pb-0"
     >
       {LINKS.map(({ href, label }) => {
-        const active = href === "/" ? path === "/" : path.startsWith(href);
+        const active = href === "/" ? path === "/" : path.startsWith(href) || (href === "/levels" && /^\/(lessons|exercises)\//.test(path));
         return (
           <Link
             key={href}

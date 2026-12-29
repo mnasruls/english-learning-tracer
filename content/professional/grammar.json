@@ -268,5 +268,815 @@
         }
       ]
     }
+  },
+  {
+    "slug": "professional-more-polite-requests",
+    "title": "More practice: polite requests",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Would you mind ___ the meeting to Tuesday?",
+          "answer": "moving",
+          "wrong": [
+            "to move",
+            "move"
+          ],
+          "why": "\"Would you mind\" is followed by -ing."
+        },
+        {
+          "q": "I was wondering ___ you could help me with this.",
+          "answer": "if",
+          "wrong": [
+            "that",
+            "whether or"
+          ],
+          "why": "\"I was wondering if\" starts a polite request."
+        },
+        {
+          "q": "Could you ___ me know by Friday?",
+          "answer": "let",
+          "wrong": [
+            "make",
+            "allow"
+          ],
+          "why": "The phrase is \"let me know\"."
+        },
+        {
+          "q": "___ you please send me the latest version?",
+          "answer": "Could",
+          "wrong": [
+            "Shall",
+            "May"
+          ],
+          "why": "\"Could you\" makes a polite request."
+        },
+        {
+          "q": "I'd appreciate it if you ___ reply today.",
+          "answer": "could",
+          "wrong": [
+            "can to",
+            "will have"
+          ],
+          "why": "\"I'd appreciate it if you could\" is a fixed polite form."
+        },
+        {
+          "q": "I'm ___ I can't take on any more work this week.",
+          "answer": "afraid",
+          "wrong": [
+            "fear",
+            "worry"
+          ],
+          "why": "\"I'm afraid\" introduces bad news politely."
+        },
+        {
+          "q": "Would it be possible ___ the deadline?",
+          "answer": "to extend",
+          "wrong": [
+            "extending",
+            "extend"
+          ],
+          "why": "\"Would it be possible\" is followed by \"to\" + verb."
+        },
+        {
+          "q": "Do you think you ___ have a look at this?",
+          "answer": "could",
+          "wrong": [
+            "shall",
+            "must"
+          ],
+          "why": "\"Do you think you could\" softens the request."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-more-email-language",
+    "title": "More practice: emails",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Thank you for ___ me the figures.",
+          "answer": "sending",
+          "wrong": [
+            "send",
+            "to send"
+          ],
+          "why": "After \"for\", use -ing."
+        },
+        {
+          "q": "I am writing ___ the vacancy on your website.",
+          "answer": "regarding",
+          "wrong": [
+            "regard",
+            "about to"
+          ],
+          "why": "\"Regarding\" means \"about\"."
+        },
+        {
+          "q": "Please do not ___ to contact me if you have questions.",
+          "answer": "hesitate",
+          "wrong": [
+            "wait",
+            "stop"
+          ],
+          "why": "\"Do not hesitate to contact me\" is a standard closing."
+        },
+        {
+          "q": "I've ___ Dina in this email so that she can answer your question.",
+          "answer": "copied",
+          "wrong": [
+            "copying",
+            "copy to"
+          ],
+          "why": "To \"copy someone in\" is to send them the same email."
+        },
+        {
+          "q": "Please find the agenda ___.",
+          "answer": "attached",
+          "wrong": [
+            "attach",
+            "attaching"
+          ],
+          "why": "The agenda is attached: use the participle."
+        },
+        {
+          "q": "I'm following ___ on our call yesterday.",
+          "answer": "up",
+          "wrong": [
+            "in",
+            "off"
+          ],
+          "why": "\"Follow up on\" means come back to something."
+        },
+        {
+          "q": "Which subject line is the clearest?",
+          "answer": "Invoice 482: payment due 5 March",
+          "wrong": [
+            "Hello",
+            "Important!!!"
+          ],
+          "why": "It says what the email is about and the date."
+        },
+        {
+          "q": "I apologise ___ the late reply.",
+          "answer": "for",
+          "wrong": [
+            "about of",
+            "to"
+          ],
+          "why": "You apologise \"for\" something."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-more-meetings",
+    "title": "More practice: meetings",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Let's ___ the budget first.",
+          "answer": "discuss",
+          "wrong": [
+            "discuss about",
+            "talk"
+          ],
+          "why": "\"Discuss\" takes no preposition. \"Talk\" needs \"about\"."
+        },
+        {
+          "q": "Sorry to ___, but we're running out of time.",
+          "answer": "interrupt",
+          "wrong": [
+            "interfere",
+            "disturb to"
+          ],
+          "why": "You \"interrupt\" someone who is speaking."
+        },
+        {
+          "q": "Can we ___ back to the first point?",
+          "answer": "come",
+          "wrong": [
+            "return go",
+            "turn off"
+          ],
+          "why": "\"Come back to\" means talk about it again."
+        },
+        {
+          "q": "I ___ with Rani. The date is too early.",
+          "answer": "agree",
+          "wrong": [
+            "am agree",
+            "agreed on"
+          ],
+          "why": "\"Agree\" is a verb and takes no \"am\"."
+        },
+        {
+          "q": "Shall we ___ on to the next item?",
+          "answer": "move",
+          "wrong": [
+            "pass by",
+            "walk"
+          ],
+          "why": "\"Move on to\" means go to the next topic."
+        },
+        {
+          "q": "Who is going to ___ the minutes?",
+          "answer": "take",
+          "wrong": [
+            "do",
+            "speak"
+          ],
+          "why": "You \"take\" the minutes when you write notes of a meeting."
+        },
+        {
+          "q": "I'm sorry, I didn't ___ that. Could you repeat it?",
+          "answer": "catch",
+          "wrong": [
+            "take in it",
+            "hold"
+          ],
+          "why": "\"I didn't catch that\" means I didn't hear or understand it."
+        },
+        {
+          "q": "The meeting has been ___ off because the client is ill.",
+          "answer": "called",
+          "wrong": [
+            "got",
+            "taken"
+          ],
+          "why": "\"Call off\" means cancel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-more-reports-and-results",
+    "title": "More practice: reports",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Sales ___ by 8% last year.",
+          "answer": "rose",
+          "wrong": [
+            "raised",
+            "have risen"
+          ],
+          "why": "\"Last year\" is finished, and \"raise\" needs an object."
+        },
+        {
+          "q": "The price went up ___ 40 to 50 dollars.",
+          "answer": "from",
+          "wrong": [
+            "by",
+            "between"
+          ],
+          "why": "Use \"from ... to\" for the start and the end."
+        },
+        {
+          "q": "There has been a sharp increase ___ demand.",
+          "answer": "in",
+          "wrong": [
+            "on",
+            "at"
+          ],
+          "why": "An increase \"in\" something."
+        },
+        {
+          "q": "The fall in profit was ___ to higher fuel costs.",
+          "answer": "due",
+          "wrong": [
+            "because",
+            "result"
+          ],
+          "why": "\"Due to\" gives the reason."
+        },
+        {
+          "q": "The new system ___ in fewer errors.",
+          "answer": "resulted",
+          "wrong": [
+            "led",
+            "caused"
+          ],
+          "why": "\"Result in\" and \"lead to\" have different prepositions."
+        },
+        {
+          "q": "Orders ___ stable at about 300 a month.",
+          "answer": "remained",
+          "wrong": [
+            "stayed on",
+            "were remaining to"
+          ],
+          "why": "\"Remain stable\" means not change."
+        },
+        {
+          "q": "Output fell ___ 10%, from 500 to 450 units.",
+          "answer": "by",
+          "wrong": [
+            "to",
+            "at"
+          ],
+          "why": "\"By\" gives the size of the change."
+        },
+        {
+          "q": "The number of complaints ___ falling.",
+          "answer": "is",
+          "wrong": [
+            "are",
+            "have"
+          ],
+          "why": "\"The number of\" takes a singular verb."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-more-job-interviews",
+    "title": "More practice: interviews",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ in sales since 2018.",
+          "answer": "have worked",
+          "wrong": [
+            "work",
+            "worked"
+          ],
+          "why": "It started in 2018 and continues now."
+        },
+        {
+          "q": "In my previous job, I ___ for training new staff.",
+          "answer": "was responsible",
+          "wrong": [
+            "had responsible",
+            "have been responsible"
+          ],
+          "why": "A finished job takes the past, and \"responsible\" needs \"be\"."
+        },
+        {
+          "q": "I'm looking for a role ___ I can use my languages.",
+          "answer": "where",
+          "wrong": [
+            "which",
+            "that there"
+          ],
+          "why": "You use them in the role, so \"where\" or \"in which\"."
+        },
+        {
+          "q": "I'm interested ___ learning more about your products.",
+          "answer": "in",
+          "wrong": [
+            "for",
+            "to"
+          ],
+          "why": "You are interested \"in\" something."
+        },
+        {
+          "q": "I used to ___ nervous about presentations, but I've practised a lot.",
+          "answer": "be",
+          "wrong": [
+            "being",
+            "was"
+          ],
+          "why": "\"Used to\" + basic verb describes the past."
+        },
+        {
+          "q": "My greatest ___ is planning. I'm always organised.",
+          "answer": "strength",
+          "wrong": [
+            "strong",
+            "strongly"
+          ],
+          "why": "\"Strength\" is the noun for something you are good at."
+        },
+        {
+          "q": "I ___ a project that saved the company 20,000 dollars.",
+          "answer": "led",
+          "wrong": [
+            "leaded",
+            "lead to"
+          ],
+          "why": "\"Lead\" is irregular: lead, led."
+        },
+        {
+          "q": "When ___ I expect to hear from you?",
+          "answer": "can",
+          "wrong": [
+            "do",
+            "am"
+          ],
+          "why": "This is a polite question at the end of an interview."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-offers-and-conditions",
+    "title": "Offers and conditions",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "If you ordered 1,000, we ___ offer free delivery.",
+          "answer": "could",
+          "wrong": [
+            "can to",
+            "would have"
+          ],
+          "why": "The second conditional keeps the offer open."
+        },
+        {
+          "q": "We can start on Monday, ___ you sign today.",
+          "answer": "provided that",
+          "wrong": [
+            "unless",
+            "in case of"
+          ],
+          "why": "\"Provided that\" means \"only if\"."
+        },
+        {
+          "q": "___ we receive payment, we will not send the goods.",
+          "answer": "Unless",
+          "wrong": [
+            "If",
+            "When"
+          ],
+          "why": "\"Unless\" means \"if we do not\"."
+        },
+        {
+          "q": "If you ___ us a better price, we'll sign this week.",
+          "answer": "give",
+          "wrong": [
+            "will give",
+            "would give"
+          ],
+          "why": "Use the present after \"if\"."
+        },
+        {
+          "q": "We would be ___ to reduce the price a little.",
+          "answer": "prepared",
+          "wrong": [
+            "prepare",
+            "preparing"
+          ],
+          "why": "\"Be prepared to\" means be willing to."
+        },
+        {
+          "q": "That's a ___ above our budget.",
+          "answer": "little",
+          "wrong": [
+            "few",
+            "less"
+          ],
+          "why": "\"A little above\" is a soft way to say it is too expensive."
+        },
+        {
+          "q": "What if we ___ the contract to two years?",
+          "answer": "extended",
+          "wrong": [
+            "extending",
+            "will extend"
+          ],
+          "why": "\"What if we\" + past makes a careful suggestion."
+        },
+        {
+          "q": "We have a ___: 450 units at 12 dollars each.",
+          "answer": "deal",
+          "wrong": [
+            "business",
+            "discuss"
+          ],
+          "why": "A \"deal\" is an agreement."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-presentation-language",
+    "title": "Presentation language",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Let me explain ___.",
+          "answer": "the process to you",
+          "wrong": [
+            "you the process",
+            "to you process"
+          ],
+          "why": "\"Explain\" something \"to\" someone."
+        },
+        {
+          "q": "As you can ___ from this chart, costs are falling.",
+          "answer": "see",
+          "wrong": [
+            "look",
+            "watch"
+          ],
+          "why": "The phrase is \"as you can see\"."
+        },
+        {
+          "q": "Let's ___ to the next slide.",
+          "answer": "turn",
+          "wrong": [
+            "see",
+            "show"
+          ],
+          "why": "\"Turn to\" means start to look at something new."
+        },
+        {
+          "q": "To ___ up, we need more staff.",
+          "answer": "sum",
+          "wrong": [
+            "end",
+            "total"
+          ],
+          "why": "\"To sum up\" introduces the main point again."
+        },
+        {
+          "q": "I'd like to begin ___ thanking the team.",
+          "answer": "by",
+          "wrong": [
+            "with to",
+            "for"
+          ],
+          "why": "\"Begin by\" + -ing."
+        },
+        {
+          "q": "My talk is divided ___ three parts.",
+          "answer": "into",
+          "wrong": [
+            "in to be",
+            "on"
+          ],
+          "why": "You divide something \"into\" parts."
+        },
+        {
+          "q": "I'd be happy to ___ any questions.",
+          "answer": "take",
+          "wrong": [
+            "make",
+            "do"
+          ],
+          "why": "You \"take\" or \"answer\" questions."
+        },
+        {
+          "q": "___ does the new design look like?",
+          "answer": "What",
+          "wrong": [
+            "How",
+            "Which way"
+          ],
+          "why": "The question is \"What does it look like?\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-direct-or-diplomatic",
+    "title": "Direct or diplomatic?",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Which is the most diplomatic?",
+          "answer": "There seems to be an error in the invoice.",
+          "wrong": [
+            "You made an error in the invoice.",
+            "Your invoice is wrong again."
+          ],
+          "why": "It names the problem without blaming the person."
+        },
+        {
+          "q": "We ___ need a few more days.",
+          "answer": "may",
+          "wrong": [
+            "must to",
+            "should to"
+          ],
+          "why": "\"May\" softens bad news."
+        },
+        {
+          "q": "The results are not ___ encouraging.",
+          "answer": "very",
+          "wrong": [
+            "too much",
+            "so many"
+          ],
+          "why": "\"Not very\" + a positive word is softer than a negative word."
+        },
+        {
+          "q": "Which refusal keeps the relationship?",
+          "answer": "I'm afraid we can't do that, but we could offer next week.",
+          "wrong": [
+            "No, that's impossible.",
+            "Why are you asking us?"
+          ],
+          "why": "It is clear, polite and gives an alternative."
+        },
+        {
+          "q": "It ___ be better to wait for the test results.",
+          "answer": "would",
+          "wrong": [
+            "will have",
+            "is"
+          ],
+          "why": "\"It would be better to\" gives careful advice."
+        },
+        {
+          "q": "The wrong file ___ sent to the client.",
+          "answer": "was",
+          "wrong": [
+            "has",
+            "did"
+          ],
+          "why": "The passive avoids saying who did it."
+        },
+        {
+          "q": "Which message is right for something urgent?",
+          "answer": "We need your approval by 5 p.m. today.",
+          "wrong": [
+            "Maybe you could possibly reply at some point.",
+            "Hurry up!"
+          ],
+          "why": "It is polite but clear about the time."
+        },
+        {
+          "q": "I'm not sure I ___ agree.",
+          "answer": "entirely",
+          "wrong": [
+            "total",
+            "very"
+          ],
+          "why": "\"Not entirely agree\" is a soft way to disagree."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-prepositions-at-work",
+    "title": "Prepositions at work",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Please send the form ___ Friday at the latest.",
+          "answer": "by",
+          "wrong": [
+            "until",
+            "for"
+          ],
+          "why": "A deadline takes \"by\"."
+        },
+        {
+          "q": "She applied ___ the manager's position.",
+          "answer": "for",
+          "wrong": [
+            "to",
+            "at"
+          ],
+          "why": "You apply \"for\" a job."
+        },
+        {
+          "q": "I'll be out of the office ___ Monday. I return on Tuesday.",
+          "answer": "until",
+          "wrong": [
+            "by",
+            "to"
+          ],
+          "why": "A situation that continues takes \"until\"."
+        },
+        {
+          "q": "Please ___ our support team.",
+          "answer": "contact",
+          "wrong": [
+            "contact with",
+            "contact to"
+          ],
+          "why": "\"Contact\" takes no preposition."
+        },
+        {
+          "q": "Who is responsible ___ this account?",
+          "answer": "for",
+          "wrong": [
+            "of",
+            "about"
+          ],
+          "why": "You are responsible \"for\" something."
+        },
+        {
+          "q": "It depends ___ the price.",
+          "answer": "on",
+          "wrong": [
+            "of",
+            "from"
+          ],
+          "why": "\"Depend\" is followed by \"on\"."
+        },
+        {
+          "q": "I can't ___ the conference this year.",
+          "answer": "attend",
+          "wrong": [
+            "attend to",
+            "assist"
+          ],
+          "why": "You \"attend\" an event, with no preposition."
+        },
+        {
+          "q": "We are very satisfied ___ your service.",
+          "answer": "with",
+          "wrong": [
+            "of",
+            "for"
+          ],
+          "why": "You are satisfied \"with\" something."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-formal-and-informal",
+    "title": "Formal and informal",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Which word is a formal choice for \"ask for\"?",
+          "answer": "request",
+          "wrong": [
+            "want",
+            "beg"
+          ],
+          "why": "\"Request\" is the usual formal verb."
+        },
+        {
+          "q": "In a formal letter: \"We regret to ___ you that the post has been filled.\"",
+          "answer": "inform",
+          "wrong": [
+            "say",
+            "tell to"
+          ],
+          "why": "\"Inform\" is formal and takes a person."
+        },
+        {
+          "q": "Which phrase fits a formal email?",
+          "answer": "I would be grateful for your reply.",
+          "wrong": [
+            "Get back to me ASAP!",
+            "Drop me a line, yeah?"
+          ],
+          "why": "It is polite and complete."
+        },
+        {
+          "q": "A formal word for \"put off\" is ___.",
+          "answer": "postpone",
+          "wrong": [
+            "cancel",
+            "remove"
+          ],
+          "why": "To postpone is to move to a later date."
+        },
+        {
+          "q": "\"We'll sort it out\" is informal. A formal version is \"We will ___ the matter.\"",
+          "answer": "resolve",
+          "wrong": [
+            "dissolve",
+            "order"
+          ],
+          "why": "\"Resolve\" means find a solution."
+        },
+        {
+          "q": "You know a colleague well. The most natural greeting is ___.",
+          "answer": "Hi Lina,",
+          "wrong": [
+            "Dear Sir or Madam,",
+            "To whom it may concern,"
+          ],
+          "why": "Very formal greetings sound cold between colleagues."
+        },
+        {
+          "q": "\"We require further information.\" In plain English: \"We need ___ information.\"",
+          "answer": "more",
+          "wrong": [
+            "farther",
+            "plus"
+          ],
+          "why": "\"Further\" here means \"more\"."
+        },
+        {
+          "q": "\"I ___ your email of 2 May\" is formal for \"I got your email\".",
+          "answer": "received",
+          "wrong": [
+            "obtained to",
+            "took"
+          ],
+          "why": "\"Receive\" is the formal verb for \"get\" here."
+        }
+      ]
+    }
   }
 ]

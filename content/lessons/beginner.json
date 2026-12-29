@@ -1,0 +1,916 @@
+[
+  {
+    "slug": "beginner-to-be",
+    "title": "The verb \"to be\": am, is, are",
+    "kind": "grammar",
+    "intro": "Use \"to be\" to say who someone is, how they feel and where they are.",
+    "sections": [
+      {
+        "title": "The forms",
+        "text": "I am, you are, he is, she is, it is, we are, they are. In speech we use short forms: I'm, you're, he's, we're.",
+        "examples": [
+          {
+            "text": "I'm a student.",
+            "note": "Who you are"
+          },
+          {
+            "text": "She's tired today.",
+            "note": "How someone feels"
+          },
+          {
+            "text": "They're in the kitchen.",
+            "note": "Where people are"
+          }
+        ]
+      },
+      {
+        "title": "Negatives and questions",
+        "text": "Add \"not\" for a negative. For a question, put the verb first.",
+        "examples": [
+          {
+            "text": "He isn't at home."
+          },
+          {
+            "text": "Are you ready?"
+          },
+          {
+            "text": "Where is my phone?"
+          }
+        ]
+      },
+      {
+        "title": "There is and there are",
+        "text": "Use \"there is\" for one thing and \"there are\" for more than one.",
+        "examples": [
+          {
+            "text": "There is a bank near my house."
+          },
+          {
+            "text": "There are three bedrooms."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am agree with you.",
+        "right": "I agree with you.",
+        "why": "\"Agree\" is already a verb, so it does not need \"am\"."
+      },
+      {
+        "wrong": "She very happy.",
+        "right": "She is very happy.",
+        "why": "An English sentence needs a verb. Before an adjective, use \"to be\"."
+      }
+    ],
+    "practice": [
+      "beginner-the-verb-to-be",
+      "beginner-more-to-be"
+    ]
+  },
+  {
+    "slug": "beginner-present-simple",
+    "title": "Present simple: habits and facts",
+    "kind": "grammar",
+    "intro": "Use the present simple for things that happen often and things that are always true.",
+    "sections": [
+      {
+        "title": "With he, she and it, add -s",
+        "text": "I work, you work, we work, they work, but he works, she works, it works. Some verbs take -es: goes, does, watches. \"Have\" becomes \"has\".",
+        "examples": [
+          {
+            "text": "My sister works in a hospital."
+          },
+          {
+            "text": "Water boils at 100 degrees.",
+            "note": "A fact"
+          },
+          {
+            "text": "He has two brothers."
+          }
+        ]
+      },
+      {
+        "title": "Negatives",
+        "text": "Use \"don't\" or \"doesn't\", then the verb with no -s.",
+        "examples": [
+          {
+            "text": "I don't like coffee."
+          },
+          {
+            "text": "She doesn't eat fish."
+          }
+        ]
+      },
+      {
+        "title": "Questions",
+        "text": "Use \"do\" or \"does\" first.",
+        "examples": [
+          {
+            "text": "Do you live near here?"
+          },
+          {
+            "text": "What time does the shop open?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He don't like tea.",
+        "right": "He doesn't like tea.",
+        "why": "Use \"doesn't\" with he, she and it."
+      },
+      {
+        "wrong": "Does she likes music?",
+        "right": "Does she like music?",
+        "why": "\"Does\" already has the -s, so the main verb does not need it."
+      }
+    ],
+    "practice": [
+      "beginner-present-simple",
+      "beginner-more-present-simple"
+    ]
+  },
+  {
+    "slug": "beginner-present-continuous",
+    "title": "Present continuous: happening now",
+    "kind": "grammar",
+    "intro": "Use the present continuous for actions at this moment, and for plans that are already arranged.",
+    "sections": [
+      {
+        "title": "How to make it",
+        "text": "Use am, is or are, and add -ing to the verb: I am reading, she is reading, they are reading.",
+        "examples": [
+          {
+            "text": "I'm cooking dinner now."
+          },
+          {
+            "text": "It's raining."
+          },
+          {
+            "text": "We're meeting Dina tomorrow.",
+            "note": "An arranged plan"
+          }
+        ]
+      },
+      {
+        "title": "Spelling",
+        "text": "Verbs that end in -e lose it: make, making. Short verbs often double the last letter: run, running; sit, sitting.",
+        "examples": [
+          {
+            "text": "He is making a cake."
+          },
+          {
+            "text": "The children are running in the park."
+          }
+        ]
+      },
+      {
+        "title": "Now or usually?",
+        "text": "Words such as \"now\" and \"at the moment\" go with the continuous. \"Every day\" and \"usually\" go with the present simple.",
+        "examples": [
+          {
+            "text": "She usually takes the bus, but today she is walking."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I reading a book now.",
+        "right": "I am reading a book now.",
+        "why": "Do not forget \"am\", \"is\" or \"are\"."
+      },
+      {
+        "wrong": "I am knowing the answer.",
+        "right": "I know the answer.",
+        "why": "Know, like, want and need are normally not used with -ing."
+      }
+    ],
+    "practice": [
+      "beginner-present-continuous",
+      "beginner-my-street-now"
+    ]
+  },
+  {
+    "slug": "beginner-past-simple",
+    "title": "Past simple: finished actions",
+    "kind": "grammar",
+    "intro": "Use the past simple for actions that are finished, often with words such as \"yesterday\", \"last week\" or \"two days ago\".",
+    "sections": [
+      {
+        "title": "Regular verbs",
+        "text": "Add -ed: work, worked; play, played. If the verb ends in -e, add only -d: live, lived. Study becomes studied.",
+        "examples": [
+          {
+            "text": "We watched a film last night."
+          },
+          {
+            "text": "I lived in Bandung in 2015."
+          }
+        ]
+      },
+      {
+        "title": "Irregular verbs",
+        "text": "Many common verbs change their form. Learn them in small groups.",
+        "examples": [
+          {
+            "text": "go, went: She went home early."
+          },
+          {
+            "text": "buy, bought: I bought new shoes."
+          },
+          {
+            "text": "see, saw: We saw a snake."
+          },
+          {
+            "text": "eat, ate: They ate all the rice."
+          }
+        ]
+      },
+      {
+        "title": "Negatives and questions",
+        "text": "Use \"did\". Then the main verb goes back to its basic form.",
+        "examples": [
+          {
+            "text": "I didn't sleep well."
+          },
+          {
+            "text": "Did you call your mother?"
+          },
+          {
+            "text": "What did he say?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I didn't went to school.",
+        "right": "I didn't go to school.",
+        "why": "\"Did\" already shows the past."
+      },
+      {
+        "wrong": "Yesterday I go to the market.",
+        "right": "Yesterday I went to the market.",
+        "why": "English changes the verb, even when \"yesterday\" already shows the time."
+      }
+    ],
+    "practice": [
+      "beginner-past-simple",
+      "beginner-more-past-simple"
+    ]
+  },
+  {
+    "slug": "beginner-future",
+    "title": "Talking about the future: going to and will",
+    "kind": "grammar",
+    "intro": "English has more than one way to talk about the future. These two are the most useful.",
+    "sections": [
+      {
+        "title": "Going to: plans",
+        "text": "Use am, is or are + going to + verb for something you have already decided.",
+        "examples": [
+          {
+            "text": "I'm going to visit my uncle on Sunday."
+          },
+          {
+            "text": "Are you going to buy that bag?"
+          },
+          {
+            "text": "Look at those clouds. It's going to rain.",
+            "note": "You can see the signs now"
+          }
+        ]
+      },
+      {
+        "title": "Will: decisions now, offers and promises",
+        "text": "Use \"will\" + verb when you decide at the moment you speak. The short form is 'll, and the negative is \"won't\".",
+        "examples": [
+          {
+            "text": "The phone is ringing. I'll answer it.",
+            "note": "A decision now"
+          },
+          {
+            "text": "I'll help you with that box.",
+            "note": "An offer"
+          },
+          {
+            "text": "I won't tell anyone.",
+            "note": "A promise"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I will to call you.",
+        "right": "I will call you.",
+        "why": "After \"will\", use the verb without \"to\"."
+      },
+      {
+        "wrong": "I going to cook tonight.",
+        "right": "I am going to cook tonight.",
+        "why": "\"Going to\" needs am, is or are."
+      }
+    ],
+    "practice": [
+      "beginner-future-plans",
+      "beginner-a-message-about-plans"
+    ]
+  },
+  {
+    "slug": "beginner-articles",
+    "title": "A, an, the",
+    "kind": "grammar",
+    "intro": "Many languages do not have these small words, so they are easy to forget. They tell the listener whether you mean any one thing or a specific one.",
+    "sections": [
+      {
+        "title": "A and an: one, not specific",
+        "text": "Use \"a\" before a consonant sound and \"an\" before a vowel sound. The sound matters, not the letter.",
+        "examples": [
+          {
+            "text": "I need a pen.",
+            "note": "Any pen"
+          },
+          {
+            "text": "She ate an apple."
+          },
+          {
+            "text": "He waited for an hour.",
+            "note": "The \"h\" is silent"
+          },
+          {
+            "text": "It is a useful book.",
+            "note": "\"Useful\" starts with a \"y\" sound"
+          }
+        ]
+      },
+      {
+        "title": "The: we both know which one",
+        "text": "Use \"the\" when you already spoke about it, or when there is only one.",
+        "examples": [
+          {
+            "text": "I saw a dog. The dog was very big."
+          },
+          {
+            "text": "Please close the door."
+          }
+        ]
+      },
+      {
+        "title": "No article",
+        "text": "Use no article when you speak about things in general, and with most names of people, cities and countries.",
+        "examples": [
+          {
+            "text": "I like music."
+          },
+          {
+            "text": "Children need sleep."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "My mother is teacher.",
+        "right": "My mother is a teacher.",
+        "why": "Use \"a\" or \"an\" with jobs."
+      },
+      {
+        "wrong": "I like the cats. (all cats)",
+        "right": "I like cats.",
+        "why": "Use no article for things in general."
+      }
+    ],
+    "practice": [
+      "beginner-a-an-and-the",
+      "beginner-more-articles"
+    ]
+  },
+  {
+    "slug": "beginner-plurals",
+    "title": "Plurals, some, any, much and many",
+    "kind": "grammar",
+    "intro": "English nouns change when there is more than one. Some nouns cannot be counted at all.",
+    "sections": [
+      {
+        "title": "Plural forms",
+        "text": "Add -s: books. After s, x, ch and sh, add -es: boxes, watches. City becomes cities. Some are irregular: man, men; woman, women; child, children; person, people.",
+        "examples": [
+          {
+            "text": "I have two watches."
+          },
+          {
+            "text": "Three children are playing."
+          }
+        ]
+      },
+      {
+        "title": "Things we cannot count",
+        "text": "Water, rice, money, bread, homework, information and advice have no plural form.",
+        "examples": [
+          {
+            "text": "I have some homework tonight."
+          },
+          {
+            "text": "She gave me good advice."
+          }
+        ]
+      },
+      {
+        "title": "Some, any, much, many",
+        "text": "Use \"some\" in positive sentences, and \"any\" in negatives and most questions. Use \"many\" with things you can count and \"much\" with things you cannot.",
+        "examples": [
+          {
+            "text": "There is some milk, but there aren't any eggs."
+          },
+          {
+            "text": "How many people are there?"
+          },
+          {
+            "text": "How much money do you have?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I have two brother.",
+        "right": "I have two brothers.",
+        "why": "After a number bigger than one, use the plural."
+      },
+      {
+        "wrong": "I need some informations.",
+        "right": "I need some information.",
+        "why": "\"Information\" cannot be counted."
+      }
+    ],
+    "practice": [
+      "beginner-plurals-and-quantity"
+    ]
+  },
+  {
+    "slug": "beginner-prepositions",
+    "title": "In, on, at: time and place",
+    "kind": "grammar",
+    "intro": "These three words are used for both time and place. Go from big to small: in, on, at.",
+    "sections": [
+      {
+        "title": "Time",
+        "text": "\"In\" for months, years and parts of the day; \"on\" for days and dates; \"at\" for clock times and \"night\".",
+        "examples": [
+          {
+            "text": "My exam is in June."
+          },
+          {
+            "text": "We met on Monday."
+          },
+          {
+            "text": "The train leaves at 6.30."
+          },
+          {
+            "text": "I read at night, but I study in the morning."
+          }
+        ]
+      },
+      {
+        "title": "Place",
+        "text": "\"In\" for inside, cities and countries; \"on\" for surfaces; \"at\" for a point or an event.",
+        "examples": [
+          {
+            "text": "The milk is in the fridge."
+          },
+          {
+            "text": "Your glasses are on the desk."
+          },
+          {
+            "text": "I'm at the bus stop."
+          }
+        ]
+      },
+      {
+        "title": "No preposition",
+        "text": "Do not use in, on or at before \"last\", \"next\", \"this\" and \"every\".",
+        "examples": [
+          {
+            "text": "I saw him last Friday."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I was born on 2001.",
+        "right": "I was born in 2001.",
+        "why": "Use \"in\" with years."
+      },
+      {
+        "wrong": "See you at Sunday.",
+        "right": "See you on Sunday.",
+        "why": "Use \"on\" with days."
+      }
+    ],
+    "practice": [
+      "beginner-in-on-and-at",
+      "beginner-more-prepositions"
+    ]
+  },
+  {
+    "slug": "beginner-pronouns",
+    "title": "I, me, my, mine",
+    "kind": "grammar",
+    "intro": "English has different words for the person who acts, the person who receives the action, and the owner.",
+    "sections": [
+      {
+        "title": "Before and after the verb",
+        "text": "Before the verb: I, you, he, she, it, we, they. After the verb or a preposition: me, you, him, her, it, us, them.",
+        "examples": [
+          {
+            "text": "She called him."
+          },
+          {
+            "text": "They live near us."
+          }
+        ]
+      },
+      {
+        "title": "Whose is it?",
+        "text": "Before a noun: my, your, his, her, its, our, their. Without a noun: mine, yours, his, hers, ours, theirs.",
+        "examples": [
+          {
+            "text": "This is my bag. That one is yours."
+          },
+          {
+            "text": "Their house is bigger than ours."
+          }
+        ]
+      },
+      {
+        "title": "Names and 's",
+        "text": "Add 's to a name to show the owner.",
+        "examples": [
+          {
+            "text": "This is Rina's phone."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She is my brother.",
+        "right": "He is my brother.",
+        "why": "Use \"he\" for a man or boy, and \"she\" for a woman or girl."
+      },
+      {
+        "wrong": "This is the car of my father.",
+        "right": "This is my father's car.",
+        "why": "For people, 's is much more natural."
+      }
+    ],
+    "practice": [
+      "beginner-pronouns-and-owners"
+    ]
+  },
+  {
+    "slug": "beginner-can-must",
+    "title": "Can, must and have to",
+    "kind": "grammar",
+    "intro": "These verbs say what is possible, allowed or necessary.",
+    "sections": [
+      {
+        "title": "Can and can't",
+        "text": "Use \"can\" for ability, permission and requests. It never changes, and there is no \"to\" after it.",
+        "examples": [
+          {
+            "text": "I can swim."
+          },
+          {
+            "text": "Can I open the window?"
+          },
+          {
+            "text": "You can't park here."
+          }
+        ]
+      },
+      {
+        "title": "Must and have to",
+        "text": "Both mean something is necessary. \"Have to\" is more common in speech.",
+        "examples": [
+          {
+            "text": "You must wear a helmet."
+          },
+          {
+            "text": "She has to work on Saturday."
+          }
+        ]
+      },
+      {
+        "title": "Be careful with the negative",
+        "text": "\"Mustn't\" means it is not allowed. \"Don't have to\" means it is not necessary.",
+        "examples": [
+          {
+            "text": "You mustn't touch that wire.",
+            "note": "It is dangerous"
+          },
+          {
+            "text": "You don't have to come.",
+            "note": "You can stay at home if you want"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She can to drive.",
+        "right": "She can drive.",
+        "why": "Never use \"to\" after \"can\" or \"must\"."
+      },
+      {
+        "wrong": "He cans swim.",
+        "right": "He can swim.",
+        "why": "\"Can\" never takes -s."
+      }
+    ],
+    "practice": [
+      "beginner-can-must-and-have-to"
+    ]
+  },
+  {
+    "slug": "beginner-vocab-daily-life",
+    "title": "Words for daily life",
+    "kind": "vocabulary",
+    "intro": "Learn whole phrases, not single words. Most of these are verbs plus a noun that belong together.",
+    "words": [
+      {
+        "word": "wake up",
+        "meaning": "to stop sleeping",
+        "example": "I wake up at six every day."
+      },
+      {
+        "word": "get dressed",
+        "meaning": "to put on your clothes",
+        "example": "She gets dressed after her shower."
+      },
+      {
+        "word": "have breakfast",
+        "meaning": "to eat in the morning",
+        "example": "We have breakfast together."
+      },
+      {
+        "word": "do the laundry",
+        "meaning": "to wash clothes",
+        "example": "I do the laundry on Sundays."
+      },
+      {
+        "word": "wash the dishes",
+        "meaning": "to clean plates and cups",
+        "example": "He washes the dishes after dinner."
+      },
+      {
+        "word": "take a shower",
+        "meaning": "to wash your body standing under water",
+        "example": "I take a shower before work."
+      },
+      {
+        "word": "go shopping",
+        "meaning": "to go out to buy things",
+        "example": "They went shopping yesterday."
+      },
+      {
+        "word": "get home",
+        "meaning": "to arrive at your house",
+        "example": "What time do you get home?"
+      },
+      {
+        "word": "take a break",
+        "meaning": "to stop working for a short time",
+        "example": "Let's take a break."
+      },
+      {
+        "word": "go to bed",
+        "meaning": "to get into bed to sleep",
+        "example": "The children go to bed at nine."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I do breakfast at seven.",
+        "right": "I have breakfast at seven.",
+        "why": "We \"have\" meals."
+      }
+    ],
+    "practice": [
+      "beginner-words-for-daily-life",
+      "beginner-my-evening"
+    ]
+  },
+  {
+    "slug": "beginner-vocab-food-shopping",
+    "title": "Food and shopping",
+    "kind": "vocabulary",
+    "intro": "These words help you in a shop, in a market or in a restaurant.",
+    "sections": [
+      {
+        "title": "Useful sentences",
+        "text": "You can use these in almost any shop.",
+        "examples": [
+          {
+            "text": "How much is this?"
+          },
+          {
+            "text": "Do you have this in a bigger size?"
+          },
+          {
+            "text": "I'd like a kilo of rice, please."
+          },
+          {
+            "text": "Can I pay by card?"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "word": "cheap",
+        "meaning": "not costing much money",
+        "example": "This shirt is cheap."
+      },
+      {
+        "word": "expensive",
+        "meaning": "costing a lot of money",
+        "example": "That hotel is very expensive."
+      },
+      {
+        "word": "a receipt",
+        "meaning": "the paper that shows what you paid",
+        "example": "Keep the receipt, please."
+      },
+      {
+        "word": "change",
+        "meaning": "the money you get back when you pay too much",
+        "example": "Here is your change."
+      },
+      {
+        "word": "a discount",
+        "meaning": "a lower price than usual",
+        "example": "Students get a discount."
+      },
+      {
+        "word": "a bill",
+        "meaning": "the paper that says how much you must pay in a restaurant",
+        "example": "Can we have the bill, please?"
+      },
+      {
+        "word": "a customer",
+        "meaning": "a person who buys something",
+        "example": "The shop has many customers."
+      },
+      {
+        "word": "delicious",
+        "meaning": "very good to eat",
+        "example": "The soup was delicious."
+      },
+      {
+        "word": "spicy",
+        "meaning": "with a strong, hot taste",
+        "example": "I can't eat very spicy food."
+      },
+      {
+        "word": "try on",
+        "meaning": "to put on clothes to see if they fit",
+        "example": "Can I try on these trousers?"
+      }
+    ],
+    "practice": [
+      "beginner-words-for-food-and-shopping",
+      "beginner-at-the-supermarket"
+    ]
+  },
+  {
+    "slug": "beginner-vocab-people-feelings",
+    "title": "People and feelings",
+    "kind": "vocabulary",
+    "intro": "Use these words to describe family, friends and how you feel.",
+    "words": [
+      {
+        "word": "friendly",
+        "meaning": "kind and easy to talk to",
+        "example": "Our neighbours are very friendly."
+      },
+      {
+        "word": "shy",
+        "meaning": "nervous when talking to people",
+        "example": "He was shy at school."
+      },
+      {
+        "word": "kind",
+        "meaning": "wanting to help other people",
+        "example": "It was kind of you to call."
+      },
+      {
+        "word": "lazy",
+        "meaning": "not wanting to work",
+        "example": "I feel lazy on Sundays."
+      },
+      {
+        "word": "hard-working",
+        "meaning": "putting a lot of effort into work",
+        "example": "She is a hard-working student."
+      },
+      {
+        "word": "worried",
+        "meaning": "thinking that something bad may happen",
+        "example": "I'm worried about the exam."
+      },
+      {
+        "word": "excited",
+        "meaning": "very happy about something that will happen",
+        "example": "They are excited about the trip."
+      },
+      {
+        "word": "bored",
+        "meaning": "unhappy because there is nothing interesting",
+        "example": "I was bored in the meeting."
+      },
+      {
+        "word": "proud",
+        "meaning": "very pleased about something you or your family did",
+        "example": "We are proud of you."
+      },
+      {
+        "word": "angry",
+        "meaning": "feeling that something is wrong or unfair",
+        "example": "Why are you angry with me?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am boring.",
+        "right": "I am bored.",
+        "why": "\"Bored\" is how you feel. \"Boring\" describes the thing that makes you feel it."
+      }
+    ],
+    "practice": [
+      "beginner-words-for-people-and-feelings",
+      "beginner-my-best-friend"
+    ]
+  },
+  {
+    "slug": "beginner-writing-sentences",
+    "title": "How to write a short, clear text",
+    "kind": "writing",
+    "intro": "You do not need long words. Short, correct sentences are better than long sentences with many mistakes.",
+    "sections": [
+      {
+        "title": "Build each sentence in this order",
+        "text": "Who, does what, where, when. Start with a capital letter and finish with a full stop.",
+        "examples": [
+          {
+            "text": "My brother plays football in the park on Sundays."
+          }
+        ]
+      },
+      {
+        "title": "Join sentences with easy words",
+        "text": "Use and, but, because and so.",
+        "examples": [
+          {
+            "text": "I like my job, but it is far from my house."
+          },
+          {
+            "text": "She was tired, so she went to bed early."
+          },
+          {
+            "text": "We stayed at home because it was raining."
+          }
+        ]
+      },
+      {
+        "title": "A model text",
+        "text": "Look at how each sentence adds one new thing. Do not copy it: write about your own life.",
+        "examples": [
+          {
+            "text": "My favourite place is a small beach near my town. I go there with my family in the holidays. The sand is white and the water is warm. We swim in the morning and eat fish for lunch. I love it because it is quiet."
+          }
+        ]
+      },
+      {
+        "title": "Check before you send",
+        "text": "Does every sentence have a verb? Do he, she and it have a verb with -s? Did you use the past for finished actions?",
+        "examples": [
+          {
+            "text": "My father works in a shop. Yesterday he worked until eight."
+          }
+        ]
+      }
+    ],
+    "practice": [
+      "beginner-my-favourite-place",
+      "beginner-my-best-friend",
+      "beginner-my-street-now",
+      "beginner-a-funny-day"
+    ]
+  }
+]

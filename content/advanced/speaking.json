@@ -67,6 +67,48 @@
     }
   },
   {
+    "slug": "advanced-read-contrast-and-emphasis",
+    "title": "Contrast and emphasis",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "It wasn't the price that worried me; it was the quality.",
+        "I didn't say he stole it. I said he borrowed it.",
+        "What we need is patience, not another plan.",
+        "She may be young, but she is hardly inexperienced.",
+        "Not only was it late, it was also wrong."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-describing-research",
+    "title": "Describing research",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "The study followed two thousand adults for twelve years.",
+        "Participants who slept less tended to gain more weight.",
+        "This does not necessarily mean that one causes the other.",
+        "Several other factors may explain the difference.",
+        "Further research is needed before we draw conclusions."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-read-long-words",
+    "title": "Long words",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "The photographer specialises in architectural photography.",
+        "Environmental responsibility is increasingly important.",
+        "Her characteristic enthusiasm was unmistakable.",
+        "The pharmaceutical industry is heavily regulated.",
+        "Unfortunately, the explanation was incomprehensible."
+      ]
+    }
+  },
+  {
     "slug": "advanced-sounds-then-and-den",
     "title": "Sounds: then and den",
     "type": "similar_sounds",
@@ -123,6 +165,26 @@
         "lock",
         "My uncle locked his lunch in the box.",
         "Someone got stuck at the bus stop."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-sounds-vest-and-west",
+    "title": "Sounds: vest and west",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "v",
+        "w"
+      ],
+      "tip": "For \"v\", touch your lower lip with your top teeth and use your voice. For \"w\", round your lips and do not touch your teeth.",
+      "items": [
+        "vest",
+        "west",
+        "vine",
+        "wine",
+        "We never visit the west village in winter.",
+        "Every volunteer was very well aware of it."
       ]
     }
   }

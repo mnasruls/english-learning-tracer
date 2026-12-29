@@ -63,5 +63,57 @@
         "She spoke so quietly that hardly anyone noticed."
       ]
     }
+  },
+  {
+    "slug": "advanced-dictation-science-and-society",
+    "title": "Science and society",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The government has introduced new environmental laws.",
+        "Scientists disagree about the significance of the results.",
+        "Technology has fundamentally changed how we communicate.",
+        "The research was published in a respected journal."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-tricky-endings",
+    "title": "Tricky endings",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The performance was unforgettable.",
+        "He is an independent and responsible person.",
+        "Her absence was hardly noticeable.",
+        "The evidence was visible to everyone."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-what-might-have-been",
+    "title": "What might have been",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I would have called if I had known.",
+        "They must have forgotten about the appointment.",
+        "She could not have been more helpful.",
+        "We should have listened to their warning."
+      ]
+    }
+  },
+  {
+    "slug": "advanced-dictation-ideas-in-contrast",
+    "title": "Ideas in contrast",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Although the task seemed impossible, nobody gave up.",
+        "Despite the criticism, the project was a success.",
+        "The method is simple, whereas the theory is not.",
+        "Nevertheless, the consequences were severe."
+      ]
+    }
   }
 ]

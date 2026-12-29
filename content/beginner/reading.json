@@ -136,5 +136,189 @@
         }
       ]
     }
+  },
+  {
+    "slug": "beginner-my-evening",
+    "title": "An evening at home",
+    "type": "reading",
+    "content": {
+      "text": "Wati gets home from work at six o'clock. First she takes a shower and puts on comfortable clothes. Then she cooks dinner with her husband, Joko. Tonight they are making fried rice with egg.\n\nAfter dinner Joko washes the dishes and Wati helps their son with his homework. He is good at maths, but he doesn't like history. At nine o'clock the boy goes to bed.\n\nWati and Joko don't watch TV. They sit outside, drink tea and talk about their day. It is Wati's favourite time.",
+      "questions": [
+        {
+          "q": "What does Wati do first when she gets home?",
+          "answer": "She takes a shower",
+          "wrong": [
+            "She cooks dinner",
+            "She drinks tea"
+          ],
+          "why": "\"First she takes a shower.\""
+        },
+        {
+          "q": "Who washes the dishes?",
+          "answer": "Joko",
+          "wrong": [
+            "Wati",
+            "Their son"
+          ],
+          "why": "\"After dinner Joko washes the dishes.\""
+        },
+        {
+          "q": "Which subject does the boy not like?",
+          "answer": "History",
+          "wrong": [
+            "Maths",
+            "English"
+          ],
+          "why": "\"He doesn't like history.\""
+        },
+        {
+          "q": "What do Wati and Joko do after nine o'clock?",
+          "answer": "They sit outside and talk",
+          "wrong": [
+            "They watch TV",
+            "They cook"
+          ],
+          "why": "The last paragraph says they sit outside, drink tea and talk."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-at-the-supermarket",
+    "title": "At the supermarket",
+    "type": "reading",
+    "content": {
+      "text": "Hadi: Excuse me, where is the rice?\n\nWorker: It's next to the bread, near the door.\n\nHadi: Thank you. And do you have any fresh milk?\n\nWorker: I'm sorry, we don't have any today. We will have some tomorrow morning.\n\nHadi: OK. How much are these apples?\n\nWorker: They are usually four dollars a kilo, but today they are three.\n\nHadi: Great, I'll take two kilos. Can I pay by card?\n\nWorker: Yes, of course. You can pay over there.",
+      "questions": [
+        {
+          "q": "Where is the rice?",
+          "answer": "Near the door",
+          "wrong": [
+            "Next to the milk",
+            "Behind the apples"
+          ],
+          "why": "The worker says it is next to the bread, near the door."
+        },
+        {
+          "q": "When can Hadi buy fresh milk?",
+          "answer": "Tomorrow morning",
+          "wrong": [
+            "This evening",
+            "Next week"
+          ],
+          "why": "\"We will have some tomorrow morning.\""
+        },
+        {
+          "q": "How much will Hadi pay for the apples?",
+          "answer": "Six dollars",
+          "wrong": [
+            "Three dollars",
+            "Eight dollars"
+          ],
+          "why": "Two kilos at three dollars a kilo is six dollars."
+        },
+        {
+          "q": "How does Hadi want to pay?",
+          "answer": "By card",
+          "wrong": [
+            "With cash",
+            "With his phone"
+          ],
+          "why": "He asks, \"Can I pay by card?\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-a-bad-start",
+    "title": "A bad start to the day",
+    "type": "reading",
+    "content": {
+      "text": "Last Monday was a terrible day for Lina. She woke up at eight, but her class started at eight fifteen! She got dressed quickly and ran to the bus stop. The bus was not there, so she took a taxi.\n\nIn the taxi she opened her bag. Her books were not in it. They were on her bed. She felt very worried because she had a test that day.\n\nLina arrived at school at eight forty. The door was closed and nobody was there. Then she saw a paper on the door: \"School is closed today. Happy holiday!\" Lina laughed and walked home.",
+      "questions": [
+        {
+          "q": "Why did Lina take a taxi?",
+          "answer": "The bus was not there",
+          "wrong": [
+            "Her school was very far",
+            "She had no money"
+          ],
+          "why": "\"The bus was not there, so she took a taxi.\""
+        },
+        {
+          "q": "Where were her books?",
+          "answer": "On her bed",
+          "wrong": [
+            "In the taxi",
+            "At school"
+          ],
+          "why": "\"They were on her bed.\""
+        },
+        {
+          "q": "What time did she arrive at school?",
+          "answer": "Eight forty",
+          "wrong": [
+            "Eight fifteen",
+            "Eight o'clock"
+          ],
+          "why": "\"Lina arrived at school at eight forty.\""
+        },
+        {
+          "q": "Why was nobody at school?",
+          "answer": "It was a holiday",
+          "wrong": [
+            "The test was finished",
+            "It was too early"
+          ],
+          "why": "The paper says, \"School is closed today. Happy holiday!\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-a-small-island",
+    "title": "A small island",
+    "type": "reading",
+    "content": {
+      "text": "Pari is a small island near Jakarta. You can go there by boat in about two hours. Many people visit at the weekend, but it is quiet from Monday to Thursday.\n\nThere are no big hotels on the island. Visitors usually sleep in small guest houses with local families. The families cook fresh fish every evening.\n\nYou don't need a car on Pari because the island is very small. Most people rent a bicycle. You can swim, take photos or plant a small tree on the beach. Bring some cash, because not every shop takes cards.",
+      "questions": [
+        {
+          "q": "How do people travel to Pari?",
+          "answer": "By boat",
+          "wrong": [
+            "By car",
+            "By bicycle"
+          ],
+          "why": "\"You can go there by boat.\""
+        },
+        {
+          "q": "When is the island quiet?",
+          "answer": "On Tuesday",
+          "wrong": [
+            "On Saturday",
+            "On Sunday"
+          ],
+          "why": "It is quiet from Monday to Thursday."
+        },
+        {
+          "q": "Where do visitors usually sleep?",
+          "answer": "In guest houses",
+          "wrong": [
+            "In big hotels",
+            "On the beach"
+          ],
+          "why": "\"Visitors usually sleep in small guest houses.\""
+        },
+        {
+          "q": "Why should visitors bring cash?",
+          "answer": "Some shops don't take cards",
+          "wrong": [
+            "The boat is expensive",
+            "There are no shops"
+          ],
+          "why": "\"Not every shop takes cards.\""
+        }
+      ]
+    }
   }
 ]

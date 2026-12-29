@@ -136,5 +136,189 @@
         }
       ]
     }
+  },
+  {
+    "slug": "professional-notes-from-a-project-meeting",
+    "title": "Notes from a project meeting",
+    "type": "reading",
+    "content": {
+      "text": "Project: New booking website. Date: 14 March. Present: Ayu (chair), Mark, Priya, Tom.\n\n1. Progress. The design is finished and was approved by the client on 10 March. Development is about a week behind schedule because the payment system took longer than expected. Mark believes that the team can still launch on 2 May if testing starts by 11 April.\n\n2. Budget. We have spent 60% of the budget. Priya warned that extra testing would cost about 3,000 dollars, which is not in the plan. Ayu will ask the client whether they want to pay for it or reduce the scope.\n\n3. Actions. Ayu: speak to the client by 16 March. Mark: send a new schedule by 18 March. Tom: find two people outside the company to test the site.\n\nNext meeting: 21 March. Priya will be on holiday, so Tom will report on costs.",
+      "questions": [
+        {
+          "q": "Why is development late?",
+          "answer": "The payment system took too long",
+          "wrong": [
+            "The client rejected the design",
+            "Mark was on holiday"
+          ],
+          "why": "It is behind \"because the payment system took longer than expected\"."
+        },
+        {
+          "q": "What must happen for the site to launch on 2 May?",
+          "answer": "Testing must start by 11 April",
+          "wrong": [
+            "The budget must double",
+            "The design must change"
+          ],
+          "why": "Mark believes it is possible \"if testing starts by 11 April\"."
+        },
+        {
+          "q": "What will Ayu ask the client?",
+          "answer": "To pay for testing or reduce the scope",
+          "wrong": [
+            "To approve the design",
+            "To find testers"
+          ],
+          "why": "She will ask whether they want to pay or do less."
+        },
+        {
+          "q": "Who will talk about costs on 21 March?",
+          "answer": "Tom",
+          "wrong": [
+            "Priya",
+            "Mark"
+          ],
+          "why": "\"Priya will be on holiday, so Tom will report on costs.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-report-customer-survey",
+    "title": "Report: customer survey",
+    "type": "reading",
+    "content": {
+      "text": "In September we sent a survey to 2,000 customers and received 640 replies. Overall satisfaction rose from 71% to 78%. The largest improvement was in delivery, where complaints fell by almost half after we changed our transport partner in June.\n\nSupport remains our weakest area. Customers wait an average of four days for an answer by email, although the replies themselves are rated highly. Several customers wrote that they would have preferred \"a short answer today to a perfect answer next week\".\n\nWe recommend two steps. First, every email should receive a personal reply within one working day, even if the problem is not yet solved. Second, we should publish answers to the twenty most common questions. Hiring more staff should be considered only if waiting times have not improved by January.",
+      "questions": [
+        {
+          "q": "What probably explains fewer delivery complaints?",
+          "answer": "A new transport partner",
+          "wrong": [
+            "Lower prices",
+            "More support staff"
+          ],
+          "why": "Complaints fell \"after we changed our transport partner\"."
+        },
+        {
+          "q": "What is the main problem with support?",
+          "answer": "It is slow",
+          "wrong": [
+            "It gives wrong answers",
+            "It is rude"
+          ],
+          "why": "Customers wait four days, but the replies are rated highly."
+        },
+        {
+          "q": "What should happen within one working day?",
+          "answer": "Customers should get a personal reply",
+          "wrong": [
+            "Every problem should be solved",
+            "New staff should be hired"
+          ],
+          "why": "A reply should be sent \"even if the problem is not yet solved\"."
+        },
+        {
+          "q": "When should the company consider hiring?",
+          "answer": "If waiting times are no better by January",
+          "wrong": [
+            "Immediately",
+            "After the next survey in September"
+          ],
+          "why": "\"Only if waiting times have not improved by January.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-email-a-delayed-order",
+    "title": "Email: a delayed order",
+    "type": "reading",
+    "content": {
+      "text": "Subject: Order 5519: new delivery date\n\nDear Mr Okafor,\n\nI'm sorry to tell you that the 40 office chairs you ordered will not arrive on 6 June as planned. A quality check found a fault in the wheels of one series, and we decided not to send any of them.\n\nNew chairs are being produced now, and we expect to deliver them on 17 June. I know that you are opening your new office on the 10th. To help, we can lend you 40 chairs of a similar model free of charge from 8 June and collect them when your order arrives.\n\nIf you would like to accept this offer, please reply by Thursday noon so that I can reserve the transport. If you would rather cancel, we will of course refund the full amount.\n\nKind regards,\n\nHelena Brandt",
+      "questions": [
+        {
+          "q": "Why is the order late?",
+          "answer": "A fault was found",
+          "wrong": [
+            "The transport was full",
+            "The customer changed the order"
+          ],
+          "why": "\"A quality check found a fault in the wheels.\""
+        },
+        {
+          "q": "What does Helena offer?",
+          "answer": "To lend chairs for free",
+          "wrong": [
+            "A lower price",
+            "Faster production"
+          ],
+          "why": "\"We can lend you 40 chairs of a similar model free of charge.\""
+        },
+        {
+          "q": "What must Mr Okafor do by Thursday noon if he accepts?",
+          "answer": "Reply to the email",
+          "wrong": [
+            "Pay the invoice",
+            "Collect the chairs"
+          ],
+          "why": "\"Please reply by Thursday noon so that I can reserve the transport.\""
+        },
+        {
+          "q": "What happens if he cancels?",
+          "answer": "He gets all his money back",
+          "wrong": [
+            "He pays a small fee",
+            "He keeps the borrowed chairs"
+          ],
+          "why": "\"We will of course refund the full amount.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-slides-that-help",
+    "title": "Slides that help your audience",
+    "type": "reading",
+    "content": {
+      "text": "Most bad presentations share one mistake: the slides were written for the speaker, not for the audience. When every sentence of the talk appears on the screen, people read ahead, finish before you do, and wait. They are no longer listening.\n\nA useful slide does something that your voice cannot do. It shows a trend, compares two pictures or keeps a key number in view while you explain it. If a slide only repeats your words, remove it and simply talk. A dark screen for two minutes is not a technical problem; it is an invitation to look at you.\n\nIf people ask for your slides afterwards, resist the temptation to add more text to them. Write a one-page summary instead. A document is for reading and a slide is for looking, and a file that tries to be both usually fails at each.",
+      "questions": [
+        {
+          "q": "What is the common mistake?",
+          "answer": "Slides are made for the speaker",
+          "wrong": [
+            "Slides have too many pictures",
+            "Talks are too short"
+          ],
+          "why": "\"The slides were written for the speaker, not for the audience.\""
+        },
+        {
+          "q": "What should a slide do?",
+          "answer": "Show what your voice cannot",
+          "wrong": [
+            "Contain the whole talk",
+            "Keep people reading"
+          ],
+          "why": "\"A useful slide does something that your voice cannot do.\""
+        },
+        {
+          "q": "How does the writer see a dark screen?",
+          "answer": "As a way to get attention",
+          "wrong": [
+            "As a technical fault",
+            "As a sign of bad planning"
+          ],
+          "why": "It is \"an invitation to look at you\"."
+        },
+        {
+          "q": "What does the writer suggest for people who want the slides?",
+          "answer": "A one-page summary",
+          "wrong": [
+            "Slides with more text",
+            "A recording"
+          ],
+          "why": "\"Write a one-page summary instead.\""
+        }
+      ]
+    }
   }
 ]

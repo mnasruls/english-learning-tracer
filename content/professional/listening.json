@@ -63,5 +63,57 @@
         "The negotiations were surprisingly brief."
       ]
     }
+  },
+  {
+    "slug": "professional-dictation-projects",
+    "title": "Projects",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "The project is behind schedule and over budget.",
+        "We need to prioritise the most urgent tasks.",
+        "The deadline has been extended until the end of August.",
+        "Our supplier has guaranteed delivery by Wednesday."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-applying-for-a-job",
+    "title": "Applying for a job",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I am applying for the position of assistant manager.",
+        "She has excellent references and relevant experience.",
+        "The interview will last approximately forty minutes.",
+        "We received more than ninety applications."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-customer-service",
+    "title": "Customer service",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "I apologise for the inconvenience.",
+        "Your complaint has been forwarded to our manager.",
+        "We will refund the full amount immediately.",
+        "Thank you for your patience and understanding."
+      ]
+    }
+  },
+  {
+    "slug": "professional-dictation-presentations",
+    "title": "Presentations",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "Let me begin with a brief summary.",
+        "This chart illustrates our quarterly performance.",
+        "There are several possible explanations.",
+        "I would be grateful for your questions and suggestions."
+      ]
+    }
   }
 ]

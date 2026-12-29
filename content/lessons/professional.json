@@ -1,0 +1,936 @@
+[
+  {
+    "slug": "professional-polite-requests",
+    "title": "Polite requests at work",
+    "kind": "grammar",
+    "intro": "At work, a direct order can sound rude even when you do not intend it. Longer, softer questions usually sound more polite.",
+    "sections": [
+      {
+        "title": "From direct to very polite",
+        "text": "Choose by how big the request is and how well you know the person.",
+        "examples": [
+          {
+            "text": "Can you send me the file?",
+            "note": "A colleague you know well"
+          },
+          {
+            "text": "Could you send me the file by noon, please?",
+            "note": "Safe with anyone"
+          },
+          {
+            "text": "Would you mind sending me the file again?",
+            "note": "It costs the person some effort"
+          },
+          {
+            "text": "I was wondering if you could review the contract.",
+            "note": "A big favour"
+          }
+        ]
+      },
+      {
+        "title": "Say why, and make it easy",
+        "text": "A short reason and a clear deadline help the other person.",
+        "examples": [
+          {
+            "text": "Could you check page two before Thursday? The client needs it on Friday."
+          }
+        ]
+      },
+      {
+        "title": "Refusing politely",
+        "text": "Show that you understand, give a reason and offer something else.",
+        "examples": [
+          {
+            "text": "I'm afraid I can't join on Monday. Would Tuesday work for you?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Would you mind to call me?",
+        "right": "Would you mind calling me?",
+        "why": "\"Mind\" is followed by -ing."
+      },
+      {
+        "wrong": "I want you send the report today.",
+        "right": "Could you send the report today, please?",
+        "why": "\"I want you to\" is correct grammar but sounds like an order."
+      }
+    ],
+    "practice": [
+      "professional-polite-requests-at-work",
+      "professional-more-polite-requests",
+      "professional-asking-a-colleague-for-help"
+    ]
+  },
+  {
+    "slug": "professional-email-language",
+    "title": "Clear work emails",
+    "kind": "grammar",
+    "intro": "A good email tells the reader in the first two lines why you are writing and what they should do.",
+    "sections": [
+      {
+        "title": "Opening",
+        "text": "Match the greeting to the relationship.",
+        "examples": [
+          {
+            "text": "Dear Ms Tanaka,",
+            "note": "Formal"
+          },
+          {
+            "text": "Hi Sam,",
+            "note": "Informal"
+          },
+          {
+            "text": "I'm writing to confirm our meeting on 3 May."
+          },
+          {
+            "text": "I'm following up on my email of last week."
+          }
+        ]
+      },
+      {
+        "title": "The middle",
+        "text": "Short paragraphs, one topic each. Put dates and actions where they are easy to see.",
+        "examples": [
+          {
+            "text": "Please find the invoice attached."
+          },
+          {
+            "text": "Could you let me know by Wednesday?"
+          }
+        ]
+      },
+      {
+        "title": "Closing",
+        "text": "End with the next step and a simple sign-off.",
+        "examples": [
+          {
+            "text": "I look forward to hearing from you."
+          },
+          {
+            "text": "Kind regards,"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "why": "Here \"to\" is a preposition, so use -ing."
+      },
+      {
+        "wrong": "Please revert back to me soonest.",
+        "right": "Please reply by Thursday.",
+        "why": "Plain words and a real date are clearer."
+      }
+    ],
+    "practice": [
+      "professional-email-language",
+      "professional-more-email-language",
+      "professional-chasing-a-late-payment",
+      "professional-email-a-delayed-order"
+    ]
+  },
+  {
+    "slug": "professional-meetings",
+    "title": "Speaking in meetings",
+    "kind": "grammar",
+    "intro": "You do not need perfect English in a meeting. You need phrases for joining in, checking and moving on.",
+    "sections": [
+      {
+        "title": "Joining in",
+        "text": "Signal first, then speak.",
+        "examples": [
+          {
+            "text": "Could I just add something here?"
+          },
+          {
+            "text": "Sorry to interrupt, but I have a question about the budget."
+          }
+        ]
+      },
+      {
+        "title": "Checking that you understood",
+        "text": "It is professional to check. Pretending is not.",
+        "examples": [
+          {
+            "text": "Just to make sure I understand: we launch in June?"
+          },
+          {
+            "text": "Could you say a little more about that?"
+          }
+        ]
+      },
+      {
+        "title": "Disagreeing",
+        "text": "Accept part of the idea before you give the other view.",
+        "examples": [
+          {
+            "text": "I see your point, but I'm concerned about the cost."
+          },
+          {
+            "text": "I'm not sure that would work, because we have only two developers."
+          }
+        ]
+      },
+      {
+        "title": "Closing",
+        "text": "Repeat who does what, and when.",
+        "examples": [
+          {
+            "text": "So, Budi will contact the supplier by Friday. Is that right?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am disagree.",
+        "right": "I don't agree. / I disagree.",
+        "why": "\"Disagree\" is a verb, so it takes no \"am\"."
+      },
+      {
+        "wrong": "Let's discuss about the plan.",
+        "right": "Let's discuss the plan.",
+        "why": "\"Discuss\" takes no preposition."
+      }
+    ],
+    "practice": [
+      "professional-meetings",
+      "professional-more-meetings",
+      "professional-notes-from-a-project-meeting"
+    ]
+  },
+  {
+    "slug": "professional-reports",
+    "title": "Describing results and trends",
+    "kind": "grammar",
+    "intro": "Reports need exact verbs, exact numbers and the right prepositions.",
+    "sections": [
+      {
+        "title": "Up, down and level",
+        "text": "rise, grow, increase; fall, drop, decrease; remain stable, level off",
+        "examples": [
+          {
+            "text": "Sales rose by 12% in March."
+          },
+          {
+            "text": "Costs have fallen since January."
+          },
+          {
+            "text": "The number of visitors remained stable."
+          }
+        ]
+      },
+      {
+        "title": "By, from, to, of",
+        "text": "\"By\" gives the size of the change. \"From ... to\" gives the start and end. \"Of\" follows a noun.",
+        "examples": [
+          {
+            "text": "Profit fell by 5%, from 200 to 190."
+          },
+          {
+            "text": "There was an increase of 8%."
+          }
+        ]
+      },
+      {
+        "title": "How fast, how much",
+        "text": "slightly, steadily, sharply, dramatically",
+        "examples": [
+          {
+            "text": "Demand increased sharply in the last quarter."
+          }
+        ]
+      },
+      {
+        "title": "Reason and result",
+        "text": "due to, as a result of, led to, resulted in",
+        "examples": [
+          {
+            "text": "The delay was due to a shortage of parts."
+          },
+          {
+            "text": "The campaign led to a rise in orders."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Sales raised by 10%.",
+        "right": "Sales rose by 10%.",
+        "why": "\"Raise\" needs an object: \"We raised prices.\""
+      },
+      {
+        "wrong": "There was an increase of sales in 5%.",
+        "right": "There was a 5% increase in sales.",
+        "why": "Increase \"in\" something, \"of\" an amount."
+      }
+    ],
+    "practice": [
+      "professional-reports-and-results",
+      "professional-more-reports-and-results",
+      "professional-report-customer-survey"
+    ]
+  },
+  {
+    "slug": "professional-interviews",
+    "title": "Answering interview questions",
+    "kind": "grammar",
+    "intro": "Interviewers listen for clear examples. The right tense tells them what is finished and what you still do.",
+    "sections": [
+      {
+        "title": "Your experience",
+        "text": "Present perfect for time up to now, past simple for finished jobs.",
+        "examples": [
+          {
+            "text": "I've worked in logistics for six years."
+          },
+          {
+            "text": "In my last job, I managed a team of five."
+          }
+        ]
+      },
+      {
+        "title": "Tell a short story",
+        "text": "Situation, task, action, result. Two or three sentences for the action.",
+        "examples": [
+          {
+            "text": "Our supplier closed suddenly. I had to find a new one in a week. I contacted twelve companies, compared their prices, and we lost only one day of production."
+          }
+        ]
+      },
+      {
+        "title": "Weaknesses",
+        "text": "Be honest about something small, and say what you do about it.",
+        "examples": [
+          {
+            "text": "I used to take on too much myself. Now I plan with my team every Monday."
+          }
+        ]
+      },
+      {
+        "title": "Your questions",
+        "text": "Always have two.",
+        "examples": [
+          {
+            "text": "What would success look like in the first six months?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am working here since 2021.",
+        "right": "I have been working here since 2021.",
+        "why": "It started in the past and continues now."
+      },
+      {
+        "wrong": "I have responsible for the budget.",
+        "right": "I am responsible for the budget.",
+        "why": "\"Responsible\" is an adjective."
+      }
+    ],
+    "practice": [
+      "professional-job-interviews",
+      "professional-more-job-interviews",
+      "professional-introducing-yourself-for-a-job",
+      "professional-a-cover-letter"
+    ]
+  },
+  {
+    "slug": "professional-negotiation",
+    "title": "Offers, conditions and agreement",
+    "kind": "grammar",
+    "intro": "Negotiation language is mostly conditional: what you give depends on what you get.",
+    "sections": [
+      {
+        "title": "Make the offer conditional",
+        "text": "\"If you ..., we could ...\" keeps the offer open. \"Will\" sounds final; \"could\" and \"would\" leave room.",
+        "examples": [
+          {
+            "text": "If you ordered 500 units, we could offer a 10% discount."
+          },
+          {
+            "text": "We would be prepared to deliver early, provided that you pay in advance."
+          }
+        ]
+      },
+      {
+        "title": "Say no without closing the door",
+        "text": "Use soft language and give an alternative.",
+        "examples": [
+          {
+            "text": "I'm afraid that's a little above our budget."
+          },
+          {
+            "text": "That would be difficult for us. What if we extended the deadline?"
+          }
+        ]
+      },
+      {
+        "title": "Confirm",
+        "text": "Repeat the terms before you finish.",
+        "examples": [
+          {
+            "text": "So we agree on 450 units, with delivery by 1 July."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If you will order more, we give you discount.",
+        "right": "If you order more, we'll give you a discount.",
+        "why": "Use the present after \"if\", and \"a\" before \"discount\"."
+      },
+      {
+        "wrong": "We can't accept, it's too expensive!",
+        "right": "I'm afraid that's more than we planned to spend.",
+        "why": "The message is the same, but the relationship survives."
+      }
+    ],
+    "practice": [
+      "professional-offers-and-conditions",
+      "professional-negotiating-a-price"
+    ]
+  },
+  {
+    "slug": "professional-presentations",
+    "title": "Guiding your audience",
+    "kind": "grammar",
+    "intro": "Listeners cannot turn back a page. Tell them where you are and where you are going.",
+    "sections": [
+      {
+        "title": "Start",
+        "text": "Say who you are, what the talk is about and why it matters to them.",
+        "examples": [
+          {
+            "text": "Good morning. Today I'd like to show you how we can cut delivery times by half."
+          },
+          {
+            "text": "I'll start with the problem, then look at two solutions."
+          }
+        ]
+      },
+      {
+        "title": "Move on",
+        "text": "Signal each new part.",
+        "examples": [
+          {
+            "text": "Let's turn to the costs."
+          },
+          {
+            "text": "As you can see from this chart, demand peaks in December."
+          }
+        ]
+      },
+      {
+        "title": "Finish",
+        "text": "Repeat the main point, then invite questions.",
+        "examples": [
+          {
+            "text": "To sum up, option B is slower but much cheaper."
+          },
+          {
+            "text": "I'd be happy to take any questions."
+          }
+        ]
+      },
+      {
+        "title": "When you don't know the answer",
+        "text": "Say so and promise to follow up.",
+        "examples": [
+          {
+            "text": "I don't have that figure with me, but I'll send it to you this afternoon."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I will explain you the chart.",
+        "right": "I will explain the chart to you.",
+        "why": "\"Explain\" something \"to\" someone."
+      },
+      {
+        "wrong": "How it looks like?",
+        "right": "What does it look like?",
+        "why": "Use \"what ... look like\", with \"does\"."
+      }
+    ],
+    "practice": [
+      "professional-presentation-language",
+      "professional-slides-that-help"
+    ]
+  },
+  {
+    "slug": "professional-tone",
+    "title": "Direct or diplomatic?",
+    "kind": "grammar",
+    "intro": "Good news can be direct. Bad news needs a softer form, but it must still be clear.",
+    "sections": [
+      {
+        "title": "Soften with would, may and a little",
+        "text": "These words reduce the force without hiding the message.",
+        "examples": [
+          {
+            "text": "We may need a little more time."
+          },
+          {
+            "text": "It would be better to test this first."
+          }
+        ]
+      },
+      {
+        "title": "Focus on the problem, not the person",
+        "text": "The passive or \"there is\" avoids blame.",
+        "examples": [
+          {
+            "text": "The wrong file was sent.",
+            "note": "Not \"You sent the wrong file\""
+          },
+          {
+            "text": "There seems to be a mistake in the total."
+          }
+        ]
+      },
+      {
+        "title": "Negative ideas in positive words",
+        "text": "\"Not very\" plus a positive adjective is softer than a negative one.",
+        "examples": [
+          {
+            "text": "The results are not very encouraging."
+          }
+        ]
+      },
+      {
+        "title": "Not too soft",
+        "text": "If something is urgent, say so.",
+        "examples": [
+          {
+            "text": "We need your approval by 5 p.m., or the shipment will be delayed."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You are wrong about the price.",
+        "right": "I think there may be a mistake in the price.",
+        "why": "You correct the fact and leave the person out of it."
+      },
+      {
+        "wrong": "Why didn't you answer my email?",
+        "right": "I'm not sure whether you saw my email of Tuesday.",
+        "why": "It gives the other person a way to answer without losing face."
+      }
+    ],
+    "practice": [
+      "professional-direct-or-diplomatic",
+      "professional-a-difficult-message-to-a-colleague"
+    ]
+  },
+  {
+    "slug": "professional-work-prepositions",
+    "title": "Prepositions at work",
+    "kind": "grammar",
+    "intro": "Most mistakes in business emails are small words. Learn them as part of the phrase.",
+    "sections": [
+      {
+        "title": "Verb + preposition",
+        "text": "apply for, deal with, depend on, focus on, agree with a person, agree on a plan",
+        "examples": [
+          {
+            "text": "She applied for the position."
+          },
+          {
+            "text": "We agreed on a new date."
+          }
+        ]
+      },
+      {
+        "title": "Adjective + preposition",
+        "text": "responsible for, interested in, familiar with, satisfied with",
+        "examples": [
+          {
+            "text": "I'm familiar with this software."
+          }
+        ]
+      },
+      {
+        "title": "No preposition",
+        "text": "discuss something, contact someone, attend a meeting, answer a question",
+        "examples": [
+          {
+            "text": "Please contact our office."
+          }
+        ]
+      },
+      {
+        "title": "Time",
+        "text": "by Friday means at the latest on Friday. Until Friday means the whole time up to Friday.",
+        "examples": [
+          {
+            "text": "Send it by Friday.",
+            "note": "One action, before the limit"
+          },
+          {
+            "text": "The office is closed until Friday.",
+            "note": "A situation that continues"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I will attend to the meeting.",
+        "right": "I will attend the meeting.",
+        "why": "\"Attend\" a meeting takes no \"to\"."
+      },
+      {
+        "wrong": "Please finish it until Monday.",
+        "right": "Please finish it by Monday.",
+        "why": "A deadline takes \"by\"."
+      }
+    ],
+    "practice": [
+      "professional-prepositions-at-work"
+    ]
+  },
+  {
+    "slug": "professional-formal-informal",
+    "title": "Formal and informal English",
+    "kind": "grammar",
+    "intro": "The same message can be said in several styles. Mixing them in one email is what sounds wrong.",
+    "sections": [
+      {
+        "title": "Verbs",
+        "text": "Formal English prefers one longer verb where informal English uses a phrasal verb.",
+        "examples": [
+          {
+            "text": "We need to postpone the meeting.",
+            "note": "Formal"
+          },
+          {
+            "text": "We need to put off the meeting.",
+            "note": "Informal"
+          },
+          {
+            "text": "ask for, request; find out, determine; set up, establish; get, receive"
+          }
+        ]
+      },
+      {
+        "title": "Short forms",
+        "text": "\"Don't\" and \"we'll\" are normal in most work emails, but not in contracts or very formal letters.",
+        "examples": [
+          {
+            "text": "We're happy to confirm your order.",
+            "note": "Friendly"
+          },
+          {
+            "text": "We are pleased to confirm your order.",
+            "note": "Formal"
+          }
+        ]
+      },
+      {
+        "title": "Modern style",
+        "text": "Very old-fashioned phrases are not more polite.",
+        "examples": [
+          {
+            "text": "Please find attached our price list.",
+            "note": "Fine"
+          },
+          {
+            "text": "Here is our price list.",
+            "note": "Also fine, and simpler"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Dear Sir, thanks a bunch for the info.",
+        "right": "Dear Sir, thank you for the information.",
+        "why": "\"Thanks a bunch\" does not fit a formal greeting."
+      },
+      {
+        "wrong": "Kindly do the needful.",
+        "right": "Please update the address on the form.",
+        "why": "Say exactly what action you need."
+      }
+    ],
+    "practice": [
+      "professional-formal-and-informal"
+    ]
+  },
+  {
+    "slug": "professional-vocab-office",
+    "title": "Projects and deadlines",
+    "kind": "vocabulary",
+    "intro": "These words appear in almost every project email and meeting.",
+    "words": [
+      {
+        "word": "a deadline",
+        "meaning": "the latest time to finish something",
+        "example": "The deadline is Friday at noon."
+      },
+      {
+        "word": "to meet a deadline",
+        "meaning": "to finish in time",
+        "example": "We met every deadline this year."
+      },
+      {
+        "word": "on track",
+        "meaning": "going as planned",
+        "example": "The project is on track."
+      },
+      {
+        "word": "behind schedule",
+        "meaning": "later than planned",
+        "example": "We are two weeks behind schedule."
+      },
+      {
+        "word": "a milestone",
+        "meaning": "an important stage in a project",
+        "example": "The first milestone is the design review."
+      },
+      {
+        "word": "a stakeholder",
+        "meaning": "a person or group affected by a project",
+        "example": "We asked all stakeholders for feedback."
+      },
+      {
+        "word": "the scope",
+        "meaning": "what is and is not part of a project",
+        "example": "Extra reports are outside the scope."
+      },
+      {
+        "word": "to prioritise",
+        "meaning": "to decide what is most important",
+        "example": "We need to prioritise these tasks."
+      },
+      {
+        "word": "to follow up",
+        "meaning": "to contact someone again about something",
+        "example": "I'll follow up with the supplier."
+      },
+      {
+        "word": "a bottleneck",
+        "meaning": "a point that slows everything down",
+        "example": "Testing is the bottleneck."
+      }
+    ],
+    "practice": [
+      "professional-projects-and-deadlines",
+      "professional-a-project-update"
+    ]
+  },
+  {
+    "slug": "professional-vocab-money",
+    "title": "Money and business",
+    "kind": "vocabulary",
+    "intro": "These words are often confused, and a mistake can be expensive.",
+    "words": [
+      {
+        "word": "revenue",
+        "meaning": "all the money a company receives",
+        "example": "Revenue reached two million."
+      },
+      {
+        "word": "profit",
+        "meaning": "the money left after costs",
+        "example": "Profit was lower because costs rose."
+      },
+      {
+        "word": "a loss",
+        "meaning": "when costs are higher than revenue",
+        "example": "The company made a loss last year."
+      },
+      {
+        "word": "an invoice",
+        "meaning": "a document that asks for payment",
+        "example": "We sent the invoice on 1 June."
+      },
+      {
+        "word": "a quote",
+        "meaning": "the price a company offers before the work",
+        "example": "Could you send us a quote?"
+      },
+      {
+        "word": "overdue",
+        "meaning": "not paid or done by the right date",
+        "example": "Your payment is 30 days overdue."
+      },
+      {
+        "word": "a budget",
+        "meaning": "the amount planned for spending",
+        "example": "We went over budget."
+      },
+      {
+        "word": "to afford",
+        "meaning": "to have enough money for something",
+        "example": "We can't afford another delay."
+      },
+      {
+        "word": "a refund",
+        "meaning": "money given back to a customer",
+        "example": "She asked for a full refund."
+      },
+      {
+        "word": "to invest",
+        "meaning": "to put money into something to make a profit later",
+        "example": "They invested in new machines."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The economic flight cost less.",
+        "right": "The economical flight cost less.",
+        "why": "\"Economic\" is about the economy. \"Economical\" means not wasting money."
+      }
+    ],
+    "practice": [
+      "professional-money-and-business"
+    ]
+  },
+  {
+    "slug": "professional-vocab-people",
+    "title": "People, jobs and hiring",
+    "kind": "vocabulary",
+    "intro": "Use these words in interviews, in a CV and when you talk about your team.",
+    "words": [
+      {
+        "word": "to hire",
+        "meaning": "to give someone a job",
+        "example": "We hired two designers."
+      },
+      {
+        "word": "to resign",
+        "meaning": "to leave a job by your own choice",
+        "example": "He resigned in May."
+      },
+      {
+        "word": "to be laid off",
+        "meaning": "to lose a job because there is not enough work",
+        "example": "Fifty workers were laid off."
+      },
+      {
+        "word": "a promotion",
+        "meaning": "a move to a higher position",
+        "example": "She got a promotion after a year."
+      },
+      {
+        "word": "a candidate",
+        "meaning": "a person who applies for a job",
+        "example": "We interviewed six candidates."
+      },
+      {
+        "word": "a skill",
+        "meaning": "something you can do well",
+        "example": "Listening is an important skill."
+      },
+      {
+        "word": "a colleague",
+        "meaning": "a person you work with",
+        "example": "A colleague helped me with the report."
+      },
+      {
+        "word": "notice",
+        "meaning": "the time between saying you will leave and leaving",
+        "example": "I gave one month's notice."
+      },
+      {
+        "word": "a workload",
+        "meaning": "the amount of work a person has",
+        "example": "My workload is heavy this month."
+      },
+      {
+        "word": "to supervise",
+        "meaning": "to be in charge of people or work",
+        "example": "She supervises a team of ten."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "My salary is higher and I got a raise position.",
+        "right": "I got a promotion and a pay rise.",
+        "why": "A promotion is a higher position. A pay rise (raise in American English) is more money."
+      }
+    ],
+    "practice": [
+      "professional-people-and-jobs"
+    ]
+  },
+  {
+    "slug": "professional-writing-work",
+    "title": "How to give bad news in writing",
+    "kind": "writing",
+    "intro": "Late deliveries, refusals and mistakes are part of work. A clear, calm message protects the relationship.",
+    "sections": [
+      {
+        "title": "1. Say it early",
+        "text": "Do not hide the problem in the third paragraph.",
+        "examples": [
+          {
+            "text": "I'm sorry to tell you that your order will arrive on 14 June, one week later than planned."
+          }
+        ]
+      },
+      {
+        "title": "2. Explain briefly",
+        "text": "One or two sentences. Do not blame a colleague.",
+        "examples": [
+          {
+            "text": "A key part was damaged during transport, and we are waiting for a replacement."
+          }
+        ]
+      },
+      {
+        "title": "3. Say what you are doing",
+        "text": "This is the part the reader cares about most.",
+        "examples": [
+          {
+            "text": "We have ordered the part by express delivery, and I will confirm the new date on Monday."
+          }
+        ]
+      },
+      {
+        "title": "4. Offer something and close",
+        "text": "Only promise what you can really do.",
+        "examples": [
+          {
+            "text": "We will not charge you for delivery. If the new date causes difficulties, please call me directly."
+          }
+        ]
+      },
+      {
+        "title": "A model subject line",
+        "text": "It says what, and what changed.",
+        "examples": [
+          {
+            "text": "Order 2281: new delivery date 14 June"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Sorry for the inconvenience caused. (only this)",
+        "right": "I'm sorry about the delay. I know you needed the parts this week.",
+        "why": "Name the real problem. A standard phrase alone sounds cold."
+      }
+    ],
+    "practice": [
+      "professional-telling-a-client-about-a-delay",
+      "professional-reply-to-an-unhappy-customer",
+      "professional-saying-no-to-a-request"
+    ]
+  }
+]

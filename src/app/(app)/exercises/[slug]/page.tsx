@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DictationForm } from "@/components/dictation-form";
+import { LessonLinks } from "@/components/lesson-links";
 import { QuizForm } from "@/components/quiz-form";
 import { SpeakingForm } from "@/components/speaking-form";
 import { WordForm } from "@/components/word-form";
@@ -9,6 +10,7 @@ import { WritingForm } from "@/components/writing-form";
 import { requireUser } from "@/lib/auth/current-user";
 import { getExercise } from "@/lib/exercises/queries";
 import { toPublicQuestion } from "@/lib/exercises/quiz";
+import { lessonsFor } from "@/lib/lessons";
 import { LEVEL_INFO } from "@/lib/levels";
 import { submitDictation, submitQuiz, submitSpeaking, submitWriting } from "./actions";
 
@@ -32,6 +34,7 @@ export default async function ExercisePage({ params }: Props) {
           {LEVEL_INFO[exercise.level].label}
         </Link>
         <h1 className="mt-2">{exercise.title}</h1>
+        <LessonLinks lessons={lessonsFor(exercise.slug)} />
       </div>
       {exercise.type === "reading" && (
         <article className="card grid max-w-prose gap-3 text-lg leading-relaxed whitespace-pre-line">
@@ -73,7 +76,7 @@ export default async function ExercisePage({ params }: Props) {
           />
         </>
       )}
-      {(exercise.type === "grammar_quiz" || exercise.type === "reading") && (
+      {"questions" in exercise.content && (
         <QuizForm
           action={submitQuiz.bind(null, exercise.slug)}
           questions={exercise.content.questions.map(toPublicQuestion)}

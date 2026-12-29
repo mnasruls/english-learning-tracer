@@ -27,9 +27,11 @@ npm test                                # uses the local PostgreSQL
 npm run build && npm run test:e2e       # uses Google Chrome
 ```
 
-## Exercises
+## Lessons and exercises
 
 Exercises are JSON files in `content/<level>/`. Edit them, then run `npm run content:sync`. The command checks every file before it saves anything. Removing an entry hides the exercise but keeps old results.
+
+Lessons are in `content/lessons/<level>.json`. They are part of the app, so they need no sync. Each lesson lists the exercises that practise it in `practice`; `npm test` checks that those exist.
 
 ## AI feedback
 

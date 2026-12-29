@@ -1,0 +1,931 @@
+[
+  {
+    "slug": "advanced-inversion",
+    "title": "Inversion for emphasis",
+    "kind": "grammar",
+    "intro": "In formal or dramatic English, a negative or limiting phrase can come first. The auxiliary verb then goes before the subject, as in a question.",
+    "sections": [
+      {
+        "title": "After negative and limiting phrases",
+        "text": "Never, rarely, seldom, not only, no sooner, hardly, only then, under no circumstances.",
+        "examples": [
+          {
+            "text": "Never have I felt so embarrassed."
+          },
+          {
+            "text": "Not only did they lose, but they also lost badly."
+          },
+          {
+            "text": "Only when she left did I understand."
+          }
+        ]
+      },
+      {
+        "title": "Two fixed pairs",
+        "text": "Hardly goes with \"when\", and no sooner goes with \"than\".",
+        "examples": [
+          {
+            "text": "Hardly had I sat down when the bell rang."
+          },
+          {
+            "text": "No sooner had we arrived than it began to rain."
+          }
+        ]
+      },
+      {
+        "title": "Inversion instead of \"if\"",
+        "text": "Had, were and should can replace \"if\" in formal style.",
+        "examples": [
+          {
+            "text": "Had I known, I would have come.",
+            "note": "If I had known"
+          },
+          {
+            "text": "Should you need help, call this number.",
+            "note": "If you need help"
+          }
+        ]
+      },
+      {
+        "title": "Style",
+        "text": "One such sentence in an essay has an effect. Three sound strange. It is rare in everyday speech.",
+        "examples": []
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Only when he spoke I recognised him.",
+        "right": "Only when he spoke did I recognise him.",
+        "why": "Inversion happens in the main clause, not in the clause after \"when\"."
+      },
+      {
+        "wrong": "Never I have seen that.",
+        "right": "Never have I seen that.",
+        "why": "The auxiliary comes before the subject."
+      }
+    ],
+    "practice": [
+      "advanced-inversion",
+      "advanced-more-inversion"
+    ]
+  },
+  {
+    "slug": "advanced-conditionals",
+    "title": "Third and mixed conditionals",
+    "kind": "grammar",
+    "intro": "These forms describe a past that did not happen, and what the result was or would be now.",
+    "sections": [
+      {
+        "title": "Third: past condition, past result",
+        "text": "If + had + participle, would have + participle.",
+        "examples": [
+          {
+            "text": "If we had left earlier, we would have caught the train."
+          }
+        ]
+      },
+      {
+        "title": "Mixed: past condition, present result",
+        "text": "If + had + participle, would + verb.",
+        "examples": [
+          {
+            "text": "If I had studied medicine, I would be a doctor now."
+          }
+        ]
+      },
+      {
+        "title": "Mixed: permanent condition, past result",
+        "text": "If + past simple, would have + participle.",
+        "examples": [
+          {
+            "text": "If he were more careful, he wouldn't have made that mistake."
+          }
+        ]
+      },
+      {
+        "title": "Other ways to say \"if\"",
+        "text": "Provided that, as long as, otherwise, but for, supposing.",
+        "examples": [
+          {
+            "text": "You can borrow it, provided that you return it."
+          },
+          {
+            "text": "But for the seat belt, she would have been badly hurt."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If I would have known, I would have told you.",
+        "right": "If I had known, I would have told you.",
+        "why": "Keep \"would\" out of the \"if\" part."
+      }
+    ],
+    "practice": [
+      "advanced-mixed-and-past-conditionals",
+      "advanced-more-past-conditionals"
+    ]
+  },
+  {
+    "slug": "advanced-linking",
+    "title": "Linking ideas precisely",
+    "kind": "grammar",
+    "intro": "At this level the question is not whether you link ideas, but whether the link says exactly what you mean and fits the grammar around it.",
+    "sections": [
+      {
+        "title": "Followed by a full clause",
+        "text": "although, whereas, while, so that, now that",
+        "examples": [
+          {
+            "text": "Whereas the first study was small, the second involved ten thousand people."
+          }
+        ]
+      },
+      {
+        "title": "Followed by a noun or -ing",
+        "text": "despite, in spite of, owing to, due to, regardless of",
+        "examples": [
+          {
+            "text": "Despite being warned, he invested everything."
+          },
+          {
+            "text": "The flight was cancelled owing to fog."
+          }
+        ]
+      },
+      {
+        "title": "Between two sentences",
+        "text": "however, nevertheless, consequently, by contrast. Use a full stop or a semicolon before them, not only a comma.",
+        "examples": [
+          {
+            "text": "The evidence is weak. Nevertheless, the theory remains popular."
+          }
+        ]
+      },
+      {
+        "title": "Often no linking word is best",
+        "text": "Repeating a key idea with a noun such as \"this change\" or \"such claims\" connects sentences elegantly.",
+        "examples": [
+          {
+            "text": "Rents doubled in a decade. This increase forced many families out."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Despite of the rain, we went out.",
+        "right": "Despite the rain, we went out.",
+        "why": "\"Despite\" takes no \"of\". \"In spite of\" does."
+      },
+      {
+        "wrong": "The plan failed, however it taught us a lot.",
+        "right": "The plan failed; however, it taught us a lot.",
+        "why": "\"However\" cannot join two sentences with only a comma."
+      }
+    ],
+    "practice": [
+      "advanced-words-that-connect-ideas",
+      "advanced-more-linking",
+      "advanced-is-it-ever-right-to-lie"
+    ]
+  },
+  {
+    "slug": "advanced-clauses",
+    "title": "Relative and participle clauses",
+    "kind": "grammar",
+    "intro": "These clauses let you pack information into one sentence without repeating yourself.",
+    "sections": [
+      {
+        "title": "Formal relative clauses",
+        "text": "In formal style, a preposition can come before \"which\" or \"whom\".",
+        "examples": [
+          {
+            "text": "The principle on which the law is based is simple."
+          },
+          {
+            "text": "She has three sons, two of whom are teachers."
+          }
+        ]
+      },
+      {
+        "title": "Participle clauses",
+        "text": "Use -ing for an active meaning, a past participle for a passive one, and having + participle for something earlier.",
+        "examples": [
+          {
+            "text": "Feeling unwell, he went home."
+          },
+          {
+            "text": "Written in 1850, the novel still seems modern."
+          },
+          {
+            "text": "Having finished the report, she took a holiday."
+          }
+        ]
+      },
+      {
+        "title": "The subject must match",
+        "text": "The person who does the action in the participle clause must be the subject of the main clause.",
+        "examples": [
+          {
+            "text": "Walking to work, I noticed the new café.",
+            "note": "I was walking, and I noticed"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Walking to work, the new café caught my eye.",
+        "right": "Walking to work, I noticed the new café.",
+        "why": "The café was not walking."
+      },
+      {
+        "wrong": "She has two cars, both of them are old.",
+        "right": "She has two cars, both of which are old.",
+        "why": "\"Both of them\" would start a new sentence."
+      }
+    ],
+    "practice": [
+      "advanced-relative-and-participle-clauses",
+      "advanced-more-clauses"
+    ]
+  },
+  {
+    "slug": "advanced-past-modals",
+    "title": "Should have, must have, could have",
+    "kind": "grammar",
+    "intro": "Modal + have + participle lets you judge, regret or guess about the past.",
+    "sections": [
+      {
+        "title": "Criticism and regret",
+        "text": "Should have and shouldn't have.",
+        "examples": [
+          {
+            "text": "You should have told me.",
+            "note": "But you did not"
+          },
+          {
+            "text": "I shouldn't have eaten so much."
+          }
+        ]
+      },
+      {
+        "title": "Conclusions about the past",
+        "text": "Must have means almost certain. Can't have means almost impossible. May, might and could have mean possible.",
+        "examples": [
+          {
+            "text": "She's not here. She must have left."
+          },
+          {
+            "text": "He can't have seen us, or he would have waved."
+          },
+          {
+            "text": "They might have got lost."
+          }
+        ]
+      },
+      {
+        "title": "Unnecessary actions",
+        "text": "Needn't have + participle means you did it, but it was not necessary.",
+        "examples": [
+          {
+            "text": "You needn't have cooked. We've already eaten."
+          }
+        ]
+      },
+      {
+        "title": "Could have",
+        "text": "It was possible, but it did not happen.",
+        "examples": [
+          {
+            "text": "We could have won."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You should of called.",
+        "right": "You should have called.",
+        "why": "\"Should've\" sounds like \"should of\", but it is always \"have\"."
+      },
+      {
+        "wrong": "He must be at home yesterday.",
+        "right": "He must have been at home yesterday.",
+        "why": "Must + have + participle."
+      }
+    ],
+    "practice": [
+      "advanced-modals-for-the-past",
+      "advanced-more-past-modals",
+      "advanced-a-decision-i-regret"
+    ]
+  },
+  {
+    "slug": "advanced-cleft",
+    "title": "Shifting the focus: it was, what I need",
+    "kind": "grammar",
+    "intro": "English word order is fixed, so we use special structures to put weight on one part of the sentence.",
+    "sections": [
+      {
+        "title": "It is ... that",
+        "text": "Use it to correct someone or to point to one element.",
+        "examples": [
+          {
+            "text": "It was Maya who found the mistake.",
+            "note": "Not someone else"
+          },
+          {
+            "text": "It wasn't until midnight that we got home."
+          }
+        ]
+      },
+      {
+        "title": "What ... is",
+        "text": "Start with what you want the listener to wait for.",
+        "examples": [
+          {
+            "text": "What I need is a long holiday."
+          },
+          {
+            "text": "What surprised me was how calm he was."
+          }
+        ]
+      },
+      {
+        "title": "The thing, the reason, the place",
+        "text": "These work in the same way.",
+        "examples": [
+          {
+            "text": "The reason I called is that I need your advice."
+          },
+          {
+            "text": "All I did was ask a question."
+          }
+        ]
+      },
+      {
+        "title": "Adding force with do",
+        "text": "Put do, does or did before the verb.",
+        "examples": [
+          {
+            "text": "I do understand your problem."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It was in 2010 when the company was founded.",
+        "right": "It was in 2010 that the company was founded.",
+        "why": "After \"it was\" + time, \"that\" is the standard choice."
+      },
+      {
+        "wrong": "What I need it is time.",
+        "right": "What I need is time.",
+        "why": "Do not add a second subject."
+      }
+    ],
+    "practice": [
+      "advanced-shifting-the-focus"
+    ]
+  },
+  {
+    "slug": "advanced-articles-nouns",
+    "title": "Abstract nouns and articles",
+    "kind": "grammar",
+    "intro": "Even very good speakers make mistakes here. The question is whether you mean the idea in general or one particular case.",
+    "sections": [
+      {
+        "title": "General idea: no article",
+        "text": "Uncountable abstract nouns have no article when you mean the idea as a whole.",
+        "examples": [
+          {
+            "text": "Freedom is difficult to define."
+          },
+          {
+            "text": "Society expects too much of young parents."
+          }
+        ]
+      },
+      {
+        "title": "Limited to one case: the",
+        "text": "A phrase with \"of\" or a clause usually makes it specific.",
+        "examples": [
+          {
+            "text": "The freedom of the press is under threat."
+          },
+          {
+            "text": "The knowledge she gained there was useful."
+          }
+        ]
+      },
+      {
+        "title": "A certain kind: a",
+        "text": "Some abstract nouns take \"a\" when an adjective describes a type.",
+        "examples": [
+          {
+            "text": "She has a deep knowledge of music."
+          },
+          {
+            "text": "It was a great help."
+          }
+        ]
+      },
+      {
+        "title": "The + adjective",
+        "text": "This names a whole group of people and takes a plural verb.",
+        "examples": [
+          {
+            "text": "The rich are getting richer."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The nature is beautiful here.",
+        "right": "Nature is beautiful here.",
+        "why": "\"Nature\" as a general idea takes no article."
+      },
+      {
+        "wrong": "The poor needs help.",
+        "right": "The poor need help.",
+        "why": "\"The poor\" is plural."
+      }
+    ],
+    "practice": [
+      "advanced-articles-with-ideas"
+    ]
+  },
+  {
+    "slug": "advanced-subjunctive",
+    "title": "Suggest that he go: formal demands",
+    "kind": "grammar",
+    "intro": "After verbs and adjectives of demanding or recommending, formal English uses the basic verb for every person.",
+    "sections": [
+      {
+        "title": "The pattern",
+        "text": "suggest, recommend, insist, demand, request + that + subject + basic verb",
+        "examples": [
+          {
+            "text": "The board insisted that he resign."
+          },
+          {
+            "text": "I recommend that she see a specialist."
+          },
+          {
+            "text": "It is essential that every form be signed."
+          }
+        ]
+      },
+      {
+        "title": "Negatives",
+        "text": "Put \"not\" before the verb, with no \"do\".",
+        "examples": [
+          {
+            "text": "They asked that their names not be published."
+          }
+        ]
+      },
+      {
+        "title": "A common alternative",
+        "text": "British English often uses \"should\".",
+        "examples": [
+          {
+            "text": "I recommend that she should see a specialist."
+          }
+        ]
+      },
+      {
+        "title": "Fixed phrases",
+        "text": "Some old forms remain.",
+        "examples": [
+          {
+            "text": "If need be, we'll start again."
+          },
+          {
+            "text": "Be that as it may, the law is clear."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I suggest him to wait.",
+        "right": "I suggest that he wait.",
+        "why": "\"Suggest\" does not take a person + \"to\"."
+      },
+      {
+        "wrong": "It is vital that he is informed at once. (formal text)",
+        "right": "It is vital that he be informed at once.",
+        "why": "Formal style prefers the basic verb \"be\"."
+      }
+    ],
+    "practice": [
+      "advanced-formal-demands"
+    ]
+  },
+  {
+    "slug": "advanced-hedging",
+    "title": "Being careful: hedging and distance",
+    "kind": "grammar",
+    "intro": "Academic and serious writing avoids claiming more than the evidence shows. This is called hedging.",
+    "sections": [
+      {
+        "title": "Careful verbs",
+        "text": "seem, appear, tend to, suggest, indicate",
+        "examples": [
+          {
+            "text": "The results suggest that sleep affects memory."
+          },
+          {
+            "text": "Older drivers tend to be more cautious."
+          }
+        ]
+      },
+      {
+        "title": "Reporting with distance",
+        "text": "It is said that; he is believed to; there appears to be",
+        "examples": [
+          {
+            "text": "The painting is thought to be a copy."
+          },
+          {
+            "text": "There appears to be a link between the two."
+          }
+        ]
+      },
+      {
+        "title": "Careful adverbs",
+        "text": "arguably, presumably, roughly, largely",
+        "examples": [
+          {
+            "text": "This is arguably her best novel."
+          }
+        ]
+      },
+      {
+        "title": "Do not hedge twice",
+        "text": "One signal is enough. Too many make you sound unsure of everything.",
+        "examples": [
+          {
+            "text": "Coffee may improve concentration.",
+            "note": "Better than \"It seems that coffee might possibly improve concentration\""
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "This proves that all teenagers are lazy.",
+        "right": "This suggests that some teenagers lack motivation.",
+        "why": "One study rarely \"proves\" something about everyone."
+      }
+    ],
+    "practice": [
+      "advanced-careful-claims",
+      "advanced-the-trouble-with-averages"
+    ]
+  },
+  {
+    "slug": "advanced-punctuation",
+    "title": "Commas, semicolons, colons and dashes",
+    "kind": "grammar",
+    "intro": "Punctuation is not decoration. Each mark tells the reader how two ideas are related.",
+    "sections": [
+      {
+        "title": "Semicolon",
+        "text": "Joins two complete sentences that belong closely together.",
+        "examples": [
+          {
+            "text": "The first plan was cheap; the second was realistic."
+          }
+        ]
+      },
+      {
+        "title": "Colon",
+        "text": "Introduces a list or an explanation. A complete sentence should come before it.",
+        "examples": [
+          {
+            "text": "She had one weakness: she could not say no."
+          }
+        ]
+      },
+      {
+        "title": "Comma",
+        "text": "Separates an introduction or extra information. It cannot join two complete sentences alone.",
+        "examples": [
+          {
+            "text": "After a long silence, he began to speak."
+          },
+          {
+            "text": "My sister, who hates flying, took the train."
+          }
+        ]
+      },
+      {
+        "title": "Dash",
+        "text": "Adds a comment or a surprise. Use it rarely in formal writing.",
+        "examples": [
+          {
+            "text": "He opened the box and found it empty – again."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It was late, we went home.",
+        "right": "It was late, so we went home.",
+        "why": "A comma alone cannot join two sentences."
+      },
+      {
+        "wrong": "The company changed it's name.",
+        "right": "The company changed its name.",
+        "why": "\"Its\" shows possession. \"It's\" means \"it is\" or \"it has\"."
+      }
+    ],
+    "practice": [
+      "advanced-punctuation"
+    ]
+  },
+  {
+    "slug": "advanced-vocab-idioms",
+    "title": "Idioms you will really hear",
+    "kind": "vocabulary",
+    "intro": "Understanding idioms matters more than using them. Use one only when you are sure that it fits the situation.",
+    "words": [
+      {
+        "word": "to play it by ear",
+        "meaning": "to decide as things happen, without a plan",
+        "example": "Let's not book anything. We'll play it by ear."
+      },
+      {
+        "word": "a blessing in disguise",
+        "meaning": "something that seems bad but turns out well",
+        "example": "Losing that job was a blessing in disguise."
+      },
+      {
+        "word": "to cut corners",
+        "meaning": "to do something badly to save time or money",
+        "example": "The builders cut corners and the roof leaks."
+      },
+      {
+        "word": "to be on the fence",
+        "meaning": "to be unable to decide",
+        "example": "I'm still on the fence about moving."
+      },
+      {
+        "word": "to get out of hand",
+        "meaning": "to become impossible to control",
+        "example": "The argument got out of hand."
+      },
+      {
+        "word": "once in a blue moon",
+        "meaning": "very rarely",
+        "example": "We eat out once in a blue moon."
+      },
+      {
+        "word": "the last straw",
+        "meaning": "the final problem that makes you lose patience",
+        "example": "His rude email was the last straw."
+      },
+      {
+        "word": "to bite off more than you can chew",
+        "meaning": "to accept more than you can manage",
+        "example": "Three courses at once? You've bitten off more than you can chew."
+      },
+      {
+        "word": "to turn a blind eye",
+        "meaning": "to pretend not to notice something wrong",
+        "example": "The guard turned a blind eye."
+      },
+      {
+        "word": "to be in the same boat",
+        "meaning": "to be in the same difficult situation",
+        "example": "We're all in the same boat."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It's raining cats and dogs. (in everyday speech)",
+        "right": "It's pouring.",
+        "why": "The idiom is famous, but few people use it now."
+      }
+    ],
+    "practice": [
+      "advanced-idioms"
+    ]
+  },
+  {
+    "slug": "advanced-vocab-collocations",
+    "title": "Words that belong together",
+    "kind": "vocabulary",
+    "intro": "\"Strong rain\" is easy to understand but sounds foreign. Learn words with their natural partners.",
+    "words": [
+      {
+        "word": "heavy traffic",
+        "meaning": "a lot of cars on the road",
+        "example": "We were stuck in heavy traffic."
+      },
+      {
+        "word": "a sharp rise",
+        "meaning": "a sudden, large increase",
+        "example": "There was a sharp rise in prices."
+      },
+      {
+        "word": "to raise awareness",
+        "meaning": "to make more people know about something",
+        "example": "The campaign raised awareness of the disease."
+      },
+      {
+        "word": "to reach a conclusion",
+        "meaning": "to decide after thinking",
+        "example": "Both teams reached the same conclusion."
+      },
+      {
+        "word": "deeply concerned",
+        "meaning": "very worried",
+        "example": "Residents are deeply concerned about the plan."
+      },
+      {
+        "word": "to pose a threat",
+        "meaning": "to be a possible danger",
+        "example": "Plastic poses a threat to sea life."
+      },
+      {
+        "word": "widely available",
+        "meaning": "easy to get in many places",
+        "example": "The vaccine is now widely available."
+      },
+      {
+        "word": "to meet a need",
+        "meaning": "to provide what is necessary",
+        "example": "The service meets a real need."
+      },
+      {
+        "word": "a vast majority",
+        "meaning": "almost all",
+        "example": "The vast majority of users are happy."
+      },
+      {
+        "word": "bitterly disappointed",
+        "meaning": "very unhappy about a result",
+        "example": "Fans were bitterly disappointed."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We must do a decision.",
+        "right": "We must make a decision.",
+        "why": "You \"make\" a decision, a mistake, an effort and progress."
+      },
+      {
+        "wrong": "He made a research about it.",
+        "right": "He did research on it.",
+        "why": "You \"do\" research, and \"research\" has no plural or \"a\"."
+      }
+    ],
+    "practice": [
+      "advanced-collocations"
+    ]
+  },
+  {
+    "slug": "advanced-vocab-shades",
+    "title": "Shades of meaning",
+    "kind": "vocabulary",
+    "intro": "Words with nearly the same meaning can show approval, disapproval or a different strength.",
+    "sections": [
+      {
+        "title": "Choose on purpose",
+        "text": "The facts are the same in these sentences, but the opinion is not.",
+        "examples": [
+          {
+            "text": "She is confident.",
+            "note": "Approval"
+          },
+          {
+            "text": "She is arrogant.",
+            "note": "Disapproval"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "word": "slim",
+        "meaning": "thin in an attractive way",
+        "example": "He is tall and slim."
+      },
+      {
+        "word": "skinny",
+        "meaning": "too thin (often negative)",
+        "example": "The stray dog was skinny."
+      },
+      {
+        "word": "determined",
+        "meaning": "not letting anything stop you (positive)",
+        "example": "She is determined to win."
+      },
+      {
+        "word": "stubborn",
+        "meaning": "refusing to change your mind (negative)",
+        "example": "He's too stubborn to apologise."
+      },
+      {
+        "word": "curious",
+        "meaning": "wanting to know (positive or neutral)",
+        "example": "Children are naturally curious."
+      },
+      {
+        "word": "nosy",
+        "meaning": "too interested in other people's lives (negative)",
+        "example": "Our nosy neighbour saw everything."
+      },
+      {
+        "word": "economical",
+        "meaning": "not wasting money or fuel (positive)",
+        "example": "It's an economical car."
+      },
+      {
+        "word": "stingy",
+        "meaning": "not willing to spend or give (negative)",
+        "example": "Don't be so stingy with the sugar."
+      },
+      {
+        "word": "furious",
+        "meaning": "extremely angry",
+        "example": "She was furious when she found out."
+      },
+      {
+        "word": "to claim",
+        "meaning": "to say something is true, perhaps without proof",
+        "example": "He claims to have met the president."
+      }
+    ],
+    "practice": [
+      "advanced-shades-of-meaning",
+      "advanced-a-smell-from-childhood"
+    ]
+  },
+  {
+    "slug": "advanced-writing-essay",
+    "title": "How to write a strong essay",
+    "kind": "writing",
+    "intro": "At C1, correct grammar is not enough. The reader should be able to follow your argument without effort.",
+    "sections": [
+      {
+        "title": "Take a position early",
+        "text": "Avoid empty openings such as \"Since the beginning of time\". Say what the question really is, and where you stand.",
+        "examples": [
+          {
+            "text": "Free museums are popular, but popularity does not pay for a roof. I argue that visitors should pay, with exceptions for children and the poor."
+          }
+        ]
+      },
+      {
+        "title": "One paragraph, one job",
+        "text": "The first sentence makes a claim. The rest supports it with evidence, an example or a consequence.",
+        "examples": [
+          {
+            "text": "Charging changes how people behave. When the city's gallery introduced a small fee, visits became fewer but longer."
+          }
+        ]
+      },
+      {
+        "title": "Treat the other side fairly",
+        "text": "Present the best argument against you, then answer it.",
+        "examples": [
+          {
+            "text": "Critics say that any price keeps people out. That is true of a high price, not of one below the cost of a bus ticket."
+          }
+        ]
+      },
+      {
+        "title": "Edit for weight",
+        "text": "Cut \"very\", \"really\" and \"in order to\". Replace a vague noun such as \"thing\" with an exact one. Mix short and long sentences.",
+        "examples": [
+          {
+            "text": "Before: There are a lot of things that are very bad about it. After: It has three serious flaws."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "In conclusion, I think that in my opinion it is good.",
+        "right": "On balance, the benefits are worth the price.",
+        "why": "Say once that it is your opinion."
+      }
+    ],
+    "practice": [
+      "advanced-is-it-ever-right-to-lie",
+      "advanced-tourism-help-or-harm",
+      "advanced-the-value-of-failure",
+      "advanced-technology-and-attention"
+    ]
+  }
+]

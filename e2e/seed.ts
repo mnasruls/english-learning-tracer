@@ -7,7 +7,7 @@ import { saveSpeaking } from "../src/lib/speech/save";
 import { seedWriting } from "../tests/support/seed-progress";
 
 // Each browser test has its own user, because the tests run side by side.
-const names = ["adik", "budi", "tamu", "baru", "bicara", "kata", "atur"];
+const names = ["adik", "budi", "tamu", "baru", "bicara", "kata", "atur", "pelajar"];
 const people = await Promise.all(
   names.map((username) => createUser({ username, password: "e2e password 123", timezone: "Asia/Jakarta" })),
 );

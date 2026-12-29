@@ -268,5 +268,815 @@
         }
       ]
     }
+  },
+  {
+    "slug": "intermediate-more-present-perfect",
+    "title": "More practice: present perfect",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We ___ each other since primary school.",
+          "answer": "have known",
+          "wrong": [
+            "know",
+            "knew"
+          ],
+          "why": "It started in the past and is still true."
+        },
+        {
+          "q": "___ you ever broken a bone?",
+          "answer": "Have",
+          "wrong": [
+            "Did",
+            "Are"
+          ],
+          "why": "\"Ever\" asks about experience: have + participle."
+        },
+        {
+          "q": "I ___ my homework an hour ago.",
+          "answer": "finished",
+          "wrong": [
+            "have finished",
+            "had been finished"
+          ],
+          "why": "\"An hour ago\" is a finished time."
+        },
+        {
+          "q": "She hasn't called me ___.",
+          "answer": "yet",
+          "wrong": [
+            "already",
+            "since"
+          ],
+          "why": "Use \"yet\" in negatives."
+        },
+        {
+          "q": "They have been married ___ 25 years.",
+          "answer": "for",
+          "wrong": [
+            "since",
+            "during"
+          ],
+          "why": "\"For\" gives a length of time."
+        },
+        {
+          "q": "Look! Somebody ___ the window. There is glass everywhere.",
+          "answer": "has broken",
+          "wrong": [
+            "has broke",
+            "breaks"
+          ],
+          "why": "The result is visible now."
+        },
+        {
+          "q": "When ___ to this city?",
+          "answer": "did you move",
+          "wrong": [
+            "have you moved",
+            "you moved"
+          ],
+          "why": "\"When\" asks about a finished time."
+        },
+        {
+          "q": "He has ___ to Bali. He'll be back on Sunday.",
+          "answer": "gone",
+          "wrong": [
+            "been",
+            "went"
+          ],
+          "why": "\"Gone\" means he is still there. \"Been\" means he went and came back."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-past-tenses-in-stories",
+    "title": "Past tenses in stories",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ a shower when the phone rang.",
+          "answer": "was having",
+          "wrong": [
+            "had had",
+            "have"
+          ],
+          "why": "The action was in progress when the phone rang."
+        },
+        {
+          "q": "When we got to the station, the train ___, so we took a taxi.",
+          "answer": "had already left",
+          "wrong": [
+            "already leaves",
+            "has already left"
+          ],
+          "why": "The train left before we arrived."
+        },
+        {
+          "q": "She opened the letter, read it and ___ to cry.",
+          "answer": "started",
+          "wrong": [
+            "was starting",
+            "had started"
+          ],
+          "why": "Events in a row take the past simple."
+        },
+        {
+          "q": "While they ___ the match, it began to rain.",
+          "answer": "were watching",
+          "wrong": [
+            "watch",
+            "had watched"
+          ],
+          "why": "\"While\" introduces an action in progress."
+        },
+        {
+          "q": "He was hungry because he ___ lunch.",
+          "answer": "hadn't eaten",
+          "wrong": [
+            "hasn't eaten",
+            "wasn't eating"
+          ],
+          "why": "Missing lunch came before being hungry."
+        },
+        {
+          "q": "What ___ you doing at eight last night?",
+          "answer": "were",
+          "wrong": [
+            "did",
+            "have"
+          ],
+          "why": "Past continuous: were + -ing."
+        },
+        {
+          "q": "I recognised her at once because we ___ before.",
+          "answer": "had met",
+          "wrong": [
+            "have met",
+            "meet"
+          ],
+          "why": "The meeting happened earlier in the past."
+        },
+        {
+          "q": "It was the best food I ___ ever eaten.",
+          "answer": "had",
+          "wrong": [
+            "have",
+            "was"
+          ],
+          "why": "The story is in the past, so go one step back: had eaten."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-more-conditionals",
+    "title": "More practice: if sentences",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "If you ___ too much coffee, you won't sleep.",
+          "answer": "drink",
+          "wrong": [
+            "will drink",
+            "drank"
+          ],
+          "why": "First conditional: present after \"if\"."
+        },
+        {
+          "q": "If I ___ his number, I would call him.",
+          "answer": "knew",
+          "wrong": [
+            "know",
+            "would know"
+          ],
+          "why": "I do not know it, so use the second conditional."
+        },
+        {
+          "q": "We're already late! We'll miss the start ___ we leave now.",
+          "answer": "unless",
+          "wrong": [
+            "if",
+            "because"
+          ],
+          "why": "\"Unless\" means \"if not\"."
+        },
+        {
+          "q": "If I were you, I ___ that offer.",
+          "answer": "would accept",
+          "wrong": [
+            "will accept",
+            "accepted"
+          ],
+          "why": "Advice with \"If I were you\" takes \"would\"."
+        },
+        {
+          "q": "Plants die if they ___ water.",
+          "answer": "don't get",
+          "wrong": [
+            "won't get",
+            "didn't get"
+          ],
+          "why": "This is always true: present in both parts."
+        },
+        {
+          "q": "What would you do if you ___ your job?",
+          "answer": "lost",
+          "wrong": [
+            "lose",
+            "would lose"
+          ],
+          "why": "Second conditional: past after \"if\"."
+        },
+        {
+          "q": "I'll text you when I ___.",
+          "answer": "arrive",
+          "wrong": [
+            "will arrive",
+            "arrived"
+          ],
+          "why": "After \"when\" for the future, use the present."
+        },
+        {
+          "q": "If it weren't so far, we ___ there more often.",
+          "answer": "would go",
+          "wrong": [
+            "will go",
+            "went"
+          ],
+          "why": "Second conditional: would + verb."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-more-comparing",
+    "title": "More practice: comparing",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "This exercise is ___ than the last one.",
+          "answer": "easier",
+          "wrong": [
+            "more easy",
+            "easyer"
+          ],
+          "why": "Consonant + y changes to -ier."
+        },
+        {
+          "q": "Health is ___ important than money.",
+          "answer": "more",
+          "wrong": [
+            "most",
+            "much"
+          ],
+          "why": "Compare two things with \"more ... than\"."
+        },
+        {
+          "q": "That was the ___ meal I have ever had. I was ill for days.",
+          "answer": "worst",
+          "wrong": [
+            "worse",
+            "most bad"
+          ],
+          "why": "\"Bad\" is irregular: worse, worst."
+        },
+        {
+          "q": "My new phone isn't as fast ___ my old one.",
+          "answer": "as",
+          "wrong": [
+            "than",
+            "like"
+          ],
+          "why": "The pattern is not as ... as."
+        },
+        {
+          "q": "Flying is ___ faster than going by ship.",
+          "answer": "much",
+          "wrong": [
+            "very",
+            "more"
+          ],
+          "why": "Use \"much\" before a comparative, not \"very\"."
+        },
+        {
+          "q": "She speaks English ___ than her brother.",
+          "answer": "more fluently",
+          "wrong": [
+            "more fluent",
+            "fluenter"
+          ],
+          "why": "\"Speaks\" needs an adverb: fluently."
+        },
+        {
+          "q": "The longer we waited, ___ the weather got.",
+          "answer": "the better",
+          "wrong": [
+            "better",
+            "the best"
+          ],
+          "why": "The pattern is the + comparative, the + comparative."
+        },
+        {
+          "q": "This is one of the ___ buildings in the country.",
+          "answer": "tallest",
+          "wrong": [
+            "taller",
+            "most tall"
+          ],
+          "why": "\"One of the\" is followed by a superlative."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-more-passive",
+    "title": "More practice: the passive",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "These shoes ___ in Italy.",
+          "answer": "are made",
+          "wrong": [
+            "make",
+            "are making"
+          ],
+          "why": "Somebody makes the shoes: are + participle."
+        },
+        {
+          "q": "The painting ___ in 1889.",
+          "answer": "was finished",
+          "wrong": [
+            "finished by",
+            "has finished"
+          ],
+          "why": "Past passive: was + participle."
+        },
+        {
+          "q": "My bike ___! I left it here an hour ago.",
+          "answer": "has been stolen",
+          "wrong": [
+            "has stolen",
+            "is stealing"
+          ],
+          "why": "Somebody stole it, and the result matters now."
+        },
+        {
+          "q": "The meeting will ___ next week.",
+          "answer": "be held",
+          "wrong": [
+            "hold",
+            "been held"
+          ],
+          "why": "Future passive: will be + participle."
+        },
+        {
+          "q": "The letter was written ___ a child.",
+          "answer": "by",
+          "wrong": [
+            "from",
+            "of"
+          ],
+          "why": "Use \"by\" for the person who did it."
+        },
+        {
+          "q": "The accident ___ early this morning.",
+          "answer": "happened",
+          "wrong": [
+            "was happened",
+            "has been happened"
+          ],
+          "why": "\"Happen\" has no passive."
+        },
+        {
+          "q": "The rooms are ___ every day.",
+          "answer": "cleaned",
+          "wrong": [
+            "cleaning",
+            "clean them"
+          ],
+          "why": "Present passive: are + participle."
+        },
+        {
+          "q": "The road is ___ repaired at the moment.",
+          "answer": "being",
+          "wrong": [
+            "been",
+            "be"
+          ],
+          "why": "Continuous passive: is being + participle."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-more-verb-patterns",
+    "title": "More practice: to do or doing",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We're looking forward to ___ our cousins.",
+          "answer": "visiting",
+          "wrong": [
+            "visit",
+            "visited"
+          ],
+          "why": "In \"look forward to\", \"to\" is a preposition, so use -ing."
+        },
+        {
+          "q": "He promised ___ me.",
+          "answer": "to help",
+          "wrong": [
+            "helping",
+            "help"
+          ],
+          "why": "\"Promise\" is followed by \"to\" + verb."
+        },
+        {
+          "q": "Would you mind ___ the door?",
+          "answer": "closing",
+          "wrong": [
+            "to close",
+            "close"
+          ],
+          "why": "\"Mind\" takes -ing."
+        },
+        {
+          "q": "She avoids ___ at night.",
+          "answer": "driving",
+          "wrong": [
+            "to drive",
+            "drive"
+          ],
+          "why": "\"Avoid\" takes -ing."
+        },
+        {
+          "q": "They can't afford ___ a new car.",
+          "answer": "to buy",
+          "wrong": [
+            "buying",
+            "buy"
+          ],
+          "why": "\"Afford\" is followed by \"to\" + verb."
+        },
+        {
+          "q": "Thank you for ___.",
+          "answer": "coming",
+          "wrong": [
+            "to come",
+            "come"
+          ],
+          "why": "After a preposition, use -ing."
+        },
+        {
+          "q": "My parents let me ___ up late on Fridays.",
+          "answer": "stay",
+          "wrong": [
+            "to stay",
+            "staying"
+          ],
+          "why": "\"Let\" + person + basic verb."
+        },
+        {
+          "q": "Please remember ___ the lights before you leave.",
+          "answer": "to turn off",
+          "wrong": [
+            "turning off",
+            "turn off"
+          ],
+          "why": "Remember to do = not forget something you must do."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-modals-advice-and-probability",
+    "title": "Advice and probability",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "You look ill. You ___ go home.",
+          "answer": "should",
+          "wrong": [
+            "might to",
+            "ought"
+          ],
+          "why": "\"Should\" gives advice. \"Ought\" needs \"to\"."
+        },
+        {
+          "q": "She got top marks in every test. She ___ be very clever.",
+          "answer": "must",
+          "wrong": [
+            "can't",
+            "should to"
+          ],
+          "why": "You are almost certain, so use \"must\"."
+        },
+        {
+          "q": "You ___ better hurry. The shop closes in five minutes.",
+          "answer": "had",
+          "wrong": [
+            "have",
+            "would"
+          ],
+          "why": "The phrase is \"had better\"."
+        },
+        {
+          "q": "It ___ be true. It's impossible!",
+          "answer": "can't",
+          "wrong": [
+            "mustn't",
+            "might"
+          ],
+          "why": "You are almost certain it is not true."
+        },
+        {
+          "q": "Take an umbrella. It ___ rain later.",
+          "answer": "might",
+          "wrong": [
+            "can't",
+            "must to"
+          ],
+          "why": "It is possible, but not certain."
+        },
+        {
+          "q": "When I was at school, we ___ wear a uniform.",
+          "answer": "had to",
+          "wrong": [
+            "must",
+            "have to"
+          ],
+          "why": "The past of \"must\" (a rule) is \"had to\"."
+        },
+        {
+          "q": "You ought ___ to her.",
+          "answer": "to apologise",
+          "wrong": [
+            "apologise",
+            "apologising"
+          ],
+          "why": "\"Ought\" is followed by \"to\" + verb."
+        },
+        {
+          "q": "You ___ pay. It's free.",
+          "answer": "don't have to",
+          "wrong": [
+            "mustn't",
+            "shouldn't to"
+          ],
+          "why": "It is not necessary."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-relative-clauses",
+    "title": "Who, which, that, where",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The people ___ live upstairs are very noisy.",
+          "answer": "who",
+          "wrong": [
+            "which",
+            "where"
+          ],
+          "why": "Use \"who\" for people."
+        },
+        {
+          "q": "That's the hotel ___ we stayed last year.",
+          "answer": "where",
+          "wrong": [
+            "which",
+            "who"
+          ],
+          "why": "We stayed in the hotel, so use \"where\" for the place."
+        },
+        {
+          "q": "I met a girl ___ mother is a judge.",
+          "answer": "whose",
+          "wrong": [
+            "who",
+            "which"
+          ],
+          "why": "\"Whose\" shows the owner or the relationship."
+        },
+        {
+          "q": "My laptop, ___ I bought last week, is already broken.",
+          "answer": "which",
+          "wrong": [
+            "that",
+            "who"
+          ],
+          "why": "Extra information between commas takes \"which\", not \"that\"."
+        },
+        {
+          "q": "The cake that you made ___ delicious.",
+          "answer": "was",
+          "wrong": [
+            "it was",
+            "which was"
+          ],
+          "why": "Do not repeat the subject. \"The cake ... was delicious.\""
+        },
+        {
+          "q": "The bus ___ goes to the airport leaves at six.",
+          "answer": "that",
+          "wrong": [
+            "where",
+            "it"
+          ],
+          "why": "\"That\" is the subject here, so it cannot be left out."
+        },
+        {
+          "q": "My uncle, ___ is seventy, still runs every day.",
+          "answer": "who",
+          "wrong": [
+            "that",
+            "which"
+          ],
+          "why": "Extra information about a person takes \"who\"."
+        },
+        {
+          "q": "Do you remember the day ___ we met?",
+          "answer": "when",
+          "wrong": [
+            "which",
+            "where"
+          ],
+          "why": "Use \"when\" for a time."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-reported-speech",
+    "title": "Reporting what people said",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "\"I'm busy.\" He said that he ___ busy.",
+          "answer": "was",
+          "wrong": [
+            "were",
+            "be"
+          ],
+          "why": "Present moves back to past."
+        },
+        {
+          "q": "She ___ me that she was leaving.",
+          "answer": "told",
+          "wrong": [
+            "said",
+            "spoke"
+          ],
+          "why": "\"Tell\" is followed by a person."
+        },
+        {
+          "q": "\"I will help you.\" He said he ___ help me.",
+          "answer": "would",
+          "wrong": [
+            "will to",
+            "would to"
+          ],
+          "why": "\"Will\" becomes \"would\"."
+        },
+        {
+          "q": "He asked me where ___.",
+          "answer": "I lived",
+          "wrong": [
+            "did I live",
+            "do I live"
+          ],
+          "why": "A reported question has the word order of a statement."
+        },
+        {
+          "q": "\"Do you like fish?\" She asked me ___ I liked fish.",
+          "answer": "if",
+          "wrong": [
+            "that",
+            "do"
+          ],
+          "why": "Yes or no questions are reported with \"if\" or \"whether\"."
+        },
+        {
+          "q": "The teacher told us ___ quiet.",
+          "answer": "to be",
+          "wrong": [
+            "be",
+            "that be"
+          ],
+          "why": "Orders: tell + person + to + verb."
+        },
+        {
+          "q": "\"Don't touch it.\" He told me ___ it.",
+          "answer": "not to touch",
+          "wrong": [
+            "to don't touch",
+            "don't touch"
+          ],
+          "why": "The negative is \"not to\" + verb."
+        },
+        {
+          "q": "\"I have finished.\" She said she ___ finished.",
+          "answer": "had",
+          "wrong": [
+            "has had",
+            "have"
+          ],
+          "why": "Present perfect moves back to past perfect."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-too-enough-few-little",
+    "title": "Too, enough, few, little",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "He isn't ___ to reach the shelf.",
+          "answer": "tall enough",
+          "wrong": [
+            "enough tall",
+            "so tall"
+          ],
+          "why": "\"Enough\" goes after the adjective."
+        },
+        {
+          "q": "This bag is ___ heavy for me. I can't lift it.",
+          "answer": "too",
+          "wrong": [
+            "enough",
+            "too much"
+          ],
+          "why": "\"Too\" + adjective means it is a problem."
+        },
+        {
+          "q": "There are too ___ people in this lift.",
+          "answer": "many",
+          "wrong": [
+            "much",
+            "few of"
+          ],
+          "why": "People can be counted."
+        },
+        {
+          "q": "We have ___ time before the film. Let's get a coffee.",
+          "answer": "a little",
+          "wrong": [
+            "little",
+            "a few"
+          ],
+          "why": "\"A little\" means some, so there is time for coffee."
+        },
+        {
+          "q": "Very ___ people know the truth. It's a secret.",
+          "answer": "few",
+          "wrong": [
+            "a few",
+            "little"
+          ],
+          "why": "\"Few\" means not many."
+        },
+        {
+          "q": "Do we have ___ for everyone?",
+          "answer": "enough food",
+          "wrong": [
+            "food too",
+            "too food"
+          ],
+          "why": "\"Enough\" goes before a noun."
+        },
+        {
+          "q": "He eats too ___ sugar.",
+          "answer": "much",
+          "wrong": [
+            "many",
+            "enough"
+          ],
+          "why": "Sugar cannot be counted."
+        },
+        {
+          "q": "It was ___ cold to swim, so we went home.",
+          "answer": "too",
+          "wrong": [
+            "enough",
+            "so much"
+          ],
+          "why": "The pattern is too + adjective + to + verb."
+        }
+      ]
+    }
   }
 ]

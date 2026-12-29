@@ -63,5 +63,57 @@
         "I completely agree with you."
       ]
     }
+  },
+  {
+    "slug": "intermediate-dictation-plans-and-advice",
+    "title": "Plans and advice",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "You should have asked me first.",
+        "It might be better to wait until tomorrow.",
+        "We had to cancel our reservation.",
+        "I would rather stay at home tonight."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-health",
+    "title": "Health",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "She has had a headache since yesterday.",
+        "Regular exercise improves your health.",
+        "The doctor told him to rest for a week.",
+        "He is allergic to this medicine."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-work-and-study",
+    "title": "Work and study",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "She is responsible for eight employees.",
+        "I have already sent the application.",
+        "He is studying to become an engineer.",
+        "My colleague speaks four foreign languages."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-dictation-comparing",
+    "title": "Comparing",
+    "type": "dictation",
+    "content": {
+      "items": [
+        "This is the most beautiful beach in the country.",
+        "The second exercise was harder than the first.",
+        "Her brother is not as patient as she is.",
+        "It was much worse than we expected."
+      ]
+    }
   }
 ]

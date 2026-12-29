@@ -1,10 +1,11 @@
 import { z } from "zod";
 
-export const SKILLS = ["grammar", "reading", "writing", "speaking", "listening"] as const;
+export const SKILLS = ["grammar", "vocabulary", "reading", "writing", "speaking", "listening"] as const;
 export type Skill = (typeof SKILLS)[number];
 
 export const SKILL_LABELS: Record<Skill, string> = {
   grammar: "Grammar",
+  vocabulary: "Vocabulary",
   reading: "Reading",
   writing: "Writing",
   speaking: "Speaking",
@@ -35,6 +36,11 @@ export const exerciseFileSchema = z.discriminatedUnion("type", [
   z.strictObject({
     ...base,
     type: z.literal("grammar_quiz"),
+    content: z.strictObject({ questions: z.array(questionSchema).min(3) }),
+  }),
+  z.strictObject({
+    ...base,
+    type: z.literal("vocabulary_quiz"),
     content: z.strictObject({ questions: z.array(questionSchema).min(3) }),
   }),
   z.strictObject({
@@ -79,6 +85,7 @@ export type ContentOf<T extends ExerciseType> = Extract<ExerciseFile, { type: T 
 
 export const EXERCISE_TYPES = [
   "grammar_quiz",
+  "vocabulary_quiz",
   "reading",
   "writing",
   "read_aloud",
@@ -88,6 +95,7 @@ export const EXERCISE_TYPES = [
 
 export const SKILL_OF: Record<ExerciseType, Skill> = {
   grammar_quiz: "grammar",
+  vocabulary_quiz: "vocabulary",
   reading: "reading",
   writing: "writing",
   read_aloud: "speaking",

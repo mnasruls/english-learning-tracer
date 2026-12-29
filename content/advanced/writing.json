@@ -50,5 +50,55 @@
       "minWords": 220,
       "maxWords": 300
     }
+  },
+  {
+    "slug": "advanced-is-it-ever-right-to-lie",
+    "title": "Is it ever right to lie?",
+    "type": "writing",
+    "content": {
+      "prompt": "Is honesty always the best choice? Discuss with at least one concrete example, and answer the strongest argument against your view.",
+      "minWords": 200,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-tourism-help-or-harm",
+    "title": "Tourism: help or harm?",
+    "type": "writing",
+    "content": {
+      "prompt": "Popular places earn money from tourism but often suffer from it. Should the number of visitors be limited? Argue your case.",
+      "minWords": 200,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-a-decision-i-regret",
+    "title": "A decision I regret, or nearly regret",
+    "type": "writing",
+    "content": {
+      "prompt": "Describe an important decision. What could you have done differently, and how would your life be different now?",
+      "minWords": 200,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-a-smell-from-childhood",
+    "title": "A smell from childhood",
+    "type": "writing",
+    "content": {
+      "prompt": "Describe a place from your childhood through its smells, sounds and light. Let the reader feel the mood without naming it.",
+      "minWords": 200,
+      "maxWords": 300
+    }
+  },
+  {
+    "slug": "advanced-should-voting-be-compulsory",
+    "title": "Should voting be compulsory?",
+    "type": "writing",
+    "content": {
+      "prompt": "In some countries, citizens must vote. Evaluate the arguments on both sides and reach a clear conclusion.",
+      "minWords": 200,
+      "maxWords": 300
+    }
   }
 ]

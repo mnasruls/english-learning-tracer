@@ -268,5 +268,815 @@
         }
       ]
     }
+  },
+  {
+    "slug": "beginner-more-to-be",
+    "title": "More practice: \"to be\"",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My parents ___ at work today.",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am"
+          ],
+          "why": "\"My parents\" means \"they\", so use \"are\"."
+        },
+        {
+          "q": "___ your sister a doctor?",
+          "answer": "Is",
+          "wrong": [
+            "Are",
+            "Does"
+          ],
+          "why": "\"Your sister\" means \"she\", so the question starts with \"Is\"."
+        },
+        {
+          "q": "This soup ___ very hot. Be careful!",
+          "answer": "is",
+          "wrong": [
+            "are",
+            "be"
+          ],
+          "why": "\"This soup\" is one thing, so use \"is\"."
+        },
+        {
+          "q": "I ___ with you.",
+          "answer": "agree",
+          "wrong": [
+            "am agree",
+            "agreeing"
+          ],
+          "why": "\"Agree\" is a verb. It does not need \"am\"."
+        },
+        {
+          "q": "There ___ any milk in the fridge.",
+          "answer": "isn't",
+          "wrong": [
+            "aren't",
+            "don't"
+          ],
+          "why": "Milk cannot be counted, so use \"there isn't\"."
+        },
+        {
+          "q": "Where ___ my keys?",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "do"
+          ],
+          "why": "\"Keys\" is plural."
+        },
+        {
+          "q": "\"Are you from Medan?\" \"Yes, I ___.\"",
+          "answer": "am",
+          "wrong": [
+            "are",
+            "do"
+          ],
+          "why": "Answer an \"are you\" question with \"I am\"."
+        },
+        {
+          "q": "Rudi and I ___ good friends.",
+          "answer": "are",
+          "wrong": [
+            "am",
+            "is"
+          ],
+          "why": "\"Rudi and I\" means \"we\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-more-present-simple",
+    "title": "More practice: present simple",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My mother ___ English at a school.",
+          "answer": "teaches",
+          "wrong": [
+            "teach",
+            "teachs"
+          ],
+          "why": "After \"ch\", add -es: teaches."
+        },
+        {
+          "q": "We ___ breakfast at seven every day.",
+          "answer": "have",
+          "wrong": [
+            "has",
+            "having"
+          ],
+          "why": "Use \"have\" with we. \"Has\" is for he, she and it."
+        },
+        {
+          "q": "What time ___ the film start?",
+          "answer": "does",
+          "wrong": [
+            "do",
+            "is"
+          ],
+          "why": "\"The film\" means \"it\", so use \"does\"."
+        },
+        {
+          "q": "I ___ watch TV in the morning.",
+          "answer": "don't",
+          "wrong": [
+            "doesn't",
+            "am not"
+          ],
+          "why": "Use \"don't\" with I."
+        },
+        {
+          "q": "Tono never ___ late.",
+          "answer": "arrives",
+          "wrong": [
+            "arrive",
+            "arriving"
+          ],
+          "why": "\"Tono\" means \"he\", so add -s."
+        },
+        {
+          "q": "Where ___ your cousins live?",
+          "answer": "do",
+          "wrong": [
+            "does",
+            "are"
+          ],
+          "why": "\"Your cousins\" means \"they\"."
+        },
+        {
+          "q": "She ___ her room every Saturday.",
+          "answer": "cleans",
+          "wrong": [
+            "clean",
+            "is clean"
+          ],
+          "why": "\"Every Saturday\" is a habit, so use the present simple with -s."
+        },
+        {
+          "q": "\"Do you speak French?\" \"No, I ___.\"",
+          "answer": "don't",
+          "wrong": [
+            "doesn't",
+            "am not"
+          ],
+          "why": "Answer a \"do you\" question with \"I do\" or \"I don't\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-present-continuous",
+    "title": "Present continuous",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Be quiet, please. The baby ___.",
+          "answer": "is sleeping",
+          "wrong": [
+            "sleeps",
+            "sleeping"
+          ],
+          "why": "The action is happening now: is + -ing."
+        },
+        {
+          "q": "What ___ you doing?",
+          "answer": "are",
+          "wrong": [
+            "do",
+            "is"
+          ],
+          "why": "Use \"are\" with you."
+        },
+        {
+          "q": "I ___ a letter at the moment.",
+          "answer": "am writing",
+          "wrong": [
+            "write",
+            "am writeing"
+          ],
+          "why": "\"At the moment\" needs am + -ing. \"Write\" loses its -e."
+        },
+        {
+          "q": "She usually ___ tea, but today she is drinking coffee.",
+          "answer": "drinks",
+          "wrong": [
+            "is drinking",
+            "drink"
+          ],
+          "why": "\"Usually\" shows a habit, so use the present simple."
+        },
+        {
+          "q": "They ___ not listening to me.",
+          "answer": "are",
+          "wrong": [
+            "do",
+            "is"
+          ],
+          "why": "The negative is \"are not\" + -ing."
+        },
+        {
+          "q": "I ___ some water, please.",
+          "answer": "want",
+          "wrong": [
+            "am wanting",
+            "wanting"
+          ],
+          "why": "\"Want\" is not normally used with -ing."
+        },
+        {
+          "q": "Look! The dog ___ in the river.",
+          "answer": "is swimming",
+          "wrong": [
+            "is swiming",
+            "swims"
+          ],
+          "why": "\"Swim\" doubles the \"m\": swimming."
+        },
+        {
+          "q": "___ it raining now?",
+          "answer": "Is",
+          "wrong": [
+            "Does",
+            "Are"
+          ],
+          "why": "For a question, put \"is\" first."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-more-past-simple",
+    "title": "More practice: past simple",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ a new phone last month.",
+          "answer": "bought",
+          "wrong": [
+            "buyed",
+            "buy"
+          ],
+          "why": "\"Buy\" is irregular: buy, bought."
+        },
+        {
+          "q": "They ___ in Surabaya for ten years, but now they live here.",
+          "answer": "lived",
+          "wrong": [
+            "live",
+            "living"
+          ],
+          "why": "The action is finished, so use the past."
+        },
+        {
+          "q": "___ you at school yesterday?",
+          "answer": "Were",
+          "wrong": [
+            "Did",
+            "Was"
+          ],
+          "why": "\"At school\" is a place, so the question uses \"to be\": were you."
+        },
+        {
+          "q": "He didn't ___ his lunch.",
+          "answer": "eat",
+          "wrong": [
+            "ate",
+            "eaten"
+          ],
+          "why": "After \"didn't\", use the basic verb."
+        },
+        {
+          "q": "What ___ you do last weekend?",
+          "answer": "did",
+          "wrong": [
+            "do",
+            "were"
+          ],
+          "why": "Past questions use \"did\"."
+        },
+        {
+          "q": "She ___ me a beautiful present.",
+          "answer": "gave",
+          "wrong": [
+            "gived",
+            "given"
+          ],
+          "why": "\"Give\" is irregular: give, gave."
+        },
+        {
+          "q": "We ___ very hard for the test last week.",
+          "answer": "studied",
+          "wrong": [
+            "studyed",
+            "study"
+          ],
+          "why": "Consonant + y changes to -ied."
+        },
+        {
+          "q": "I met her two years ___.",
+          "answer": "ago",
+          "wrong": [
+            "before",
+            "last"
+          ],
+          "why": "\"Ago\" counts back from now."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-future-plans",
+    "title": "Going to and will",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We ___ going to paint the kitchen on Saturday.",
+          "answer": "are",
+          "wrong": [
+            "will",
+            "do"
+          ],
+          "why": "\"Going to\" needs am, is or are."
+        },
+        {
+          "q": "\"It's hot in here.\" \"I ___ the window.\"",
+          "answer": "'ll open",
+          "wrong": [
+            "opening",
+            "am open"
+          ],
+          "why": "You decide now, so use \"will\": I'll open."
+        },
+        {
+          "q": "Look at the sky! It ___ rain.",
+          "answer": "is going to",
+          "wrong": [
+            "goes to",
+            "will to"
+          ],
+          "why": "You can see the signs now, so use \"going to\"."
+        },
+        {
+          "q": "She will ___ you tomorrow.",
+          "answer": "call",
+          "wrong": [
+            "to call",
+            "calls"
+          ],
+          "why": "After \"will\", use the verb without \"to\"."
+        },
+        {
+          "q": "I promise I ___ be late again.",
+          "answer": "won't",
+          "wrong": [
+            "don't",
+            "am not"
+          ],
+          "why": "\"Won't\" is the negative of \"will\"."
+        },
+        {
+          "q": "___ you going to study tonight?",
+          "answer": "Are",
+          "wrong": [
+            "Do",
+            "Will"
+          ],
+          "why": "With \"going to\", the question starts with \"are\"."
+        },
+        {
+          "q": "They are going to ___ married next year.",
+          "answer": "get",
+          "wrong": [
+            "getting",
+            "got"
+          ],
+          "why": "After \"going to\", use the basic verb."
+        },
+        {
+          "q": "That bag looks heavy. ___ help you.",
+          "answer": "I'll",
+          "wrong": [
+            "I'm",
+            "I"
+          ],
+          "why": "This is an offer, so use \"I'll\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-more-articles",
+    "title": "More practice: a, an, the or nothing",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "It takes ___ hour to get there.",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "two"
+          ],
+          "why": "The \"h\" in \"hour\" is silent, so it starts with a vowel sound."
+        },
+        {
+          "q": "I love ___.",
+          "answer": "music",
+          "wrong": [
+            "the musics",
+            "a music"
+          ],
+          "why": "Use no article for things in general, and \"music\" has no plural."
+        },
+        {
+          "q": "This room has one window. Can you close ___ window, please?",
+          "answer": "the",
+          "wrong": [
+            "a",
+            "an"
+          ],
+          "why": "There is only one, so we both know which window."
+        },
+        {
+          "q": "She has ___ old car.",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "two"
+          ],
+          "why": "\"Old\" starts with a vowel sound."
+        },
+        {
+          "q": "There is a park near my house. ___ park is very big.",
+          "answer": "The",
+          "wrong": [
+            "A",
+            "An"
+          ],
+          "why": "The second time, we know which park."
+        },
+        {
+          "q": "He is ___ honest man.",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "any"
+          ],
+          "why": "The \"h\" in \"honest\" is silent."
+        },
+        {
+          "q": "We visited ___ last year.",
+          "answer": "Bali",
+          "wrong": [
+            "the Bali",
+            "a Bali"
+          ],
+          "why": "Most place names have no article."
+        },
+        {
+          "q": "___ moon is beautiful tonight.",
+          "answer": "The",
+          "wrong": [
+            "A",
+            "An"
+          ],
+          "why": "We see only one moon, so we say \"the moon\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-plurals-and-quantity",
+    "title": "Plurals, some, any, much, many",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "There are five ___ in the room.",
+          "answer": "women",
+          "wrong": [
+            "woman",
+            "womans"
+          ],
+          "why": "\"Woman\" is irregular: one woman, five women."
+        },
+        {
+          "q": "How ___ sugar do you want?",
+          "answer": "much",
+          "wrong": [
+            "many",
+            "any"
+          ],
+          "why": "Sugar cannot be counted here, so use \"much\"."
+        },
+        {
+          "q": "I don't have ___ money.",
+          "answer": "any",
+          "wrong": [
+            "some",
+            "many"
+          ],
+          "why": "Use \"any\" in negative sentences."
+        },
+        {
+          "q": "She bought two ___.",
+          "answer": "dresses",
+          "wrong": [
+            "dress",
+            "dresss"
+          ],
+          "why": "After \"ss\", add -es."
+        },
+        {
+          "q": "Can you give me some ___?",
+          "answer": "advice",
+          "wrong": [
+            "advices",
+            "an advice"
+          ],
+          "why": "\"Advice\" cannot be counted."
+        },
+        {
+          "q": "How ___ brothers do you have?",
+          "answer": "many",
+          "wrong": [
+            "much",
+            "any"
+          ],
+          "why": "Brothers can be counted."
+        },
+        {
+          "q": "All the ___ are playing outside.",
+          "answer": "children",
+          "wrong": [
+            "childs",
+            "childrens"
+          ],
+          "why": "\"Child\" is irregular: one child, two children."
+        },
+        {
+          "q": "There are three big ___ near here.",
+          "answer": "cities",
+          "wrong": [
+            "citys",
+            "city"
+          ],
+          "why": "Consonant + y changes to -ies."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-more-prepositions",
+    "title": "More practice: in, on, at",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My sister was born ___ 2008.",
+          "answer": "in",
+          "wrong": [
+            "on",
+            "at"
+          ],
+          "why": "Use \"in\" with years."
+        },
+        {
+          "q": "I usually study ___ night.",
+          "answer": "at",
+          "wrong": [
+            "in",
+            "on"
+          ],
+          "why": "We say \"at night\"."
+        },
+        {
+          "q": "The party is ___ Friday.",
+          "answer": "on",
+          "wrong": [
+            "in",
+            "at"
+          ],
+          "why": "Use \"on\" with days."
+        },
+        {
+          "q": "There is a picture ___ the wall.",
+          "answer": "on",
+          "wrong": [
+            "in",
+            "at"
+          ],
+          "why": "A wall is a surface, so use \"on\"."
+        },
+        {
+          "q": "I'm waiting ___ the bus stop.",
+          "answer": "at",
+          "wrong": [
+            "in",
+            "to"
+          ],
+          "why": "A bus stop is a point, so use \"at\"."
+        },
+        {
+          "q": "We went to Bogor ___ weekend.",
+          "answer": "last",
+          "wrong": [
+            "on last",
+            "in last"
+          ],
+          "why": "Use no preposition before \"last\"."
+        },
+        {
+          "q": "The cat is sleeping ___ the box. It's warm inside.",
+          "answer": "in",
+          "wrong": [
+            "on",
+            "at"
+          ],
+          "why": "\"Inside\" tells us the cat is in the box."
+        },
+        {
+          "q": "She drinks coffee ___ the morning.",
+          "answer": "in",
+          "wrong": [
+            "on",
+            "at"
+          ],
+          "why": "Use \"in\" with the morning, afternoon and evening."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-pronouns-and-owners",
+    "title": "I, me, my, mine",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "My brother is a cook. ___ works in a hotel.",
+          "answer": "He",
+          "wrong": [
+            "She",
+            "His"
+          ],
+          "why": "Use \"he\" for a man."
+        },
+        {
+          "q": "I know those boys. I see ___ every day.",
+          "answer": "them",
+          "wrong": [
+            "they",
+            "their"
+          ],
+          "why": "After the verb, use \"them\"."
+        },
+        {
+          "q": "This is not my umbrella. It's ___.",
+          "answer": "yours",
+          "wrong": [
+            "your",
+            "you"
+          ],
+          "why": "There is no noun after it, so use \"yours\"."
+        },
+        {
+          "q": "Maria is looking for ___ keys.",
+          "answer": "her",
+          "wrong": [
+            "she",
+            "hers"
+          ],
+          "why": "Before a noun, use \"her\"."
+        },
+        {
+          "q": "Can you help ___? We are lost.",
+          "answer": "us",
+          "wrong": [
+            "we",
+            "our"
+          ],
+          "why": "After the verb, use \"us\"."
+        },
+        {
+          "q": "That is ___ bicycle.",
+          "answer": "Anton's",
+          "wrong": [
+            "Anton",
+            "of Anton"
+          ],
+          "why": "Add 's to show the owner."
+        },
+        {
+          "q": "We love ___ new house.",
+          "answer": "our",
+          "wrong": [
+            "us",
+            "ours"
+          ],
+          "why": "Before a noun, use \"our\"."
+        },
+        {
+          "q": "The dog is eating ___ food.",
+          "answer": "its",
+          "wrong": [
+            "it's",
+            "it"
+          ],
+          "why": "\"Its\" shows the owner. \"It's\" means \"it is\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-can-must-and-have-to",
+    "title": "Can, must and have to",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "She ___ speak three languages.",
+          "answer": "can",
+          "wrong": [
+            "cans",
+            "can to"
+          ],
+          "why": "\"Can\" never changes and has no \"to\" after it."
+        },
+        {
+          "q": "Tomorrow is a holiday. You ___ get up early.",
+          "answer": "don't have to",
+          "wrong": [
+            "mustn't",
+            "must"
+          ],
+          "why": "It is not necessary, so use \"don't have to\"."
+        },
+        {
+          "q": "You ___ smoke in a hospital.",
+          "answer": "mustn't",
+          "wrong": [
+            "don't have to",
+            "not must"
+          ],
+          "why": "It is not allowed, so use \"mustn't\"."
+        },
+        {
+          "q": "He ___ wear a uniform at work.",
+          "answer": "has to",
+          "wrong": [
+            "have to",
+            "must to"
+          ],
+          "why": "With he, she and it, use \"has to\"."
+        },
+        {
+          "q": "___ I use your phone, please?",
+          "answer": "Can",
+          "wrong": [
+            "Do",
+            "Am"
+          ],
+          "why": "Use \"can\" to ask for permission."
+        },
+        {
+          "q": "You must ___ your seat belt.",
+          "answer": "wear",
+          "wrong": [
+            "to wear",
+            "wearing"
+          ],
+          "why": "After \"must\", use the basic verb."
+        },
+        {
+          "q": "I'm sorry, I ___ come to your party. I'm working.",
+          "answer": "can't",
+          "wrong": [
+            "don't can",
+            "not can"
+          ],
+          "why": "The negative of \"can\" is \"can't\"."
+        },
+        {
+          "q": "___ you have to work on Sundays?",
+          "answer": "Do",
+          "wrong": [
+            "Are",
+            "Must"
+          ],
+          "why": "\"Have to\" makes questions with \"do\"."
+        }
+      ]
+    }
   }
 ]

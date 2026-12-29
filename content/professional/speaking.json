@@ -71,6 +71,48 @@
     }
   },
   {
+    "slug": "professional-read-negotiating",
+    "title": "Negotiating",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "If you ordered more, we could offer a better price.",
+        "I'm afraid that's slightly above our budget.",
+        "What if we extended the contract by a year?",
+        "We'd be prepared to share the transport costs.",
+        "So we have a deal: four hundred units by July."
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-numbers-in-a-report",
+    "title": "Numbers in a report",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Revenue rose by twelve per cent in the third quarter.",
+        "Costs fell from ninety thousand to seventy-five thousand.",
+        "Around two thirds of our customers renewed their contracts.",
+        "We received six hundred and forty replies.",
+        "Profit is expected to reach one point five million."
+      ]
+    }
+  },
+  {
+    "slug": "professional-read-dealing-with-a-problem",
+    "title": "Dealing with a problem",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Thank you for letting us know about this issue.",
+        "I understand how frustrating this must be.",
+        "Let me check what happened and call you back.",
+        "We'll send a replacement first thing tomorrow.",
+        "Is there anything else I can help you with?"
+      ]
+    }
+  },
+  {
     "slug": "professional-sounds-chairs-and-shares",
     "title": "Sounds: chairs and shares",
     "type": "similar_sounds",
@@ -127,6 +169,26 @@
         "caught",
         "The law on loans was long.",
         "We bought a small boat at low cost."
+      ]
+    }
+  },
+  {
+    "slug": "professional-sounds-three-and-tree",
+    "title": "Sounds: three and tree",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "θ",
+        "t"
+      ],
+      "tip": "For \"three\", put your tongue between your teeth and let the air flow. For \"tree\", stop the air behind your teeth and release it.",
+      "items": [
+        "three",
+        "tree",
+        "thank",
+        "tank",
+        "The third team thought about the threat.",
+        "Thirty thousand thanks to both of you."
       ]
     }
   }

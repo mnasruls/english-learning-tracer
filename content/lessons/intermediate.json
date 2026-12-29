@@ -1,0 +1,952 @@
+[
+  {
+    "slug": "intermediate-present-perfect",
+    "title": "Present perfect or past simple?",
+    "kind": "grammar",
+    "intro": "Both can describe the past. The difference is whether the time is finished or still connected to now.",
+    "sections": [
+      {
+        "title": "Past simple: a finished time",
+        "text": "Use it when you say or mean when something happened: yesterday, in 2019, when I was a child.",
+        "examples": [
+          {
+            "text": "I visited Japan in 2019."
+          },
+          {
+            "text": "She called me an hour ago."
+          }
+        ]
+      },
+      {
+        "title": "Present perfect: connected to now",
+        "text": "Use have or has + past participle for experience, news, and situations that are not finished.",
+        "examples": [
+          {
+            "text": "I've visited Japan twice.",
+            "note": "Experience; the date does not matter"
+          },
+          {
+            "text": "She has lost her keys.",
+            "note": "The result matters now"
+          },
+          {
+            "text": "We've lived here for ten years.",
+            "note": "We still live here"
+          }
+        ]
+      },
+      {
+        "title": "For and since",
+        "text": "\"For\" gives a length of time. \"Since\" gives the starting point.",
+        "examples": [
+          {
+            "text": "I've known him for six months."
+          },
+          {
+            "text": "I've known him since January."
+          }
+        ]
+      },
+      {
+        "title": "Just, already, yet, ever, never",
+        "text": "These words often go with the present perfect.",
+        "examples": [
+          {
+            "text": "Have you ever eaten durian?"
+          },
+          {
+            "text": "I haven't finished yet."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I have seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "why": "\"Yesterday\" is a finished time, so use the past simple."
+      },
+      {
+        "wrong": "I live here since 2020.",
+        "right": "I have lived here since 2020.",
+        "why": "It started in the past and continues now."
+      }
+    ],
+    "practice": [
+      "intermediate-present-perfect-or-past-simple",
+      "intermediate-more-present-perfect"
+    ]
+  },
+  {
+    "slug": "intermediate-past-tenses",
+    "title": "Telling a story: three past tenses",
+    "kind": "grammar",
+    "intro": "Good stories mix the past simple, the past continuous and the past perfect.",
+    "sections": [
+      {
+        "title": "Past simple: the main events",
+        "text": "Use it for things that happened one after another.",
+        "examples": [
+          {
+            "text": "He opened the door, looked inside and screamed."
+          }
+        ]
+      },
+      {
+        "title": "Past continuous: the background",
+        "text": "Use was or were + -ing for an action that was already in progress.",
+        "examples": [
+          {
+            "text": "I was cooking when the lights went out."
+          },
+          {
+            "text": "While we were waiting, it started to snow."
+          }
+        ]
+      },
+      {
+        "title": "Past perfect: what happened earlier",
+        "text": "Use had + past participle when you go back to something before the main events.",
+        "examples": [
+          {
+            "text": "When we arrived, the train had left.",
+            "note": "The train left first"
+          },
+          {
+            "text": "She was nervous because she had never flown before."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "While I walked home, I was seeing an accident.",
+        "right": "While I was walking home, I saw an accident.",
+        "why": "The long action takes the continuous; the short event takes the past simple."
+      },
+      {
+        "wrong": "When I got to the cinema, the film started already.",
+        "right": "When I got to the cinema, the film had already started.",
+        "why": "The film started first, so use the past perfect."
+      }
+    ],
+    "practice": [
+      "intermediate-past-tenses-in-stories",
+      "intermediate-a-journey-that-went-wrong"
+    ]
+  },
+  {
+    "slug": "intermediate-conditionals",
+    "title": "If sentences: zero, first and second",
+    "kind": "grammar",
+    "intro": "The verb forms show how real the situation is.",
+    "sections": [
+      {
+        "title": "Zero: always true",
+        "text": "If + present, present.",
+        "examples": [
+          {
+            "text": "If you heat ice, it melts."
+          }
+        ]
+      },
+      {
+        "title": "First: a real possibility",
+        "text": "If + present, will + verb. Do not put \"will\" after \"if\".",
+        "examples": [
+          {
+            "text": "If it rains, we'll stay at home."
+          },
+          {
+            "text": "If you don't hurry, you'll miss the bus."
+          }
+        ]
+      },
+      {
+        "title": "Second: not real, or not likely",
+        "text": "If + past, would + verb. The time is now or the future, even though the verb is past.",
+        "examples": [
+          {
+            "text": "If I had more time, I would learn the piano."
+          },
+          {
+            "text": "If I were you, I'd talk to her.",
+            "note": "Advice"
+          }
+        ]
+      },
+      {
+        "title": "Unless",
+        "text": "\"Unless\" means \"if not\".",
+        "examples": [
+          {
+            "text": "We'll be late unless we leave now."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If I will see her, I will tell her.",
+        "right": "If I see her, I will tell her.",
+        "why": "Use the present after \"if\", even for the future."
+      },
+      {
+        "wrong": "If I would be rich, I would travel.",
+        "right": "If I were rich, I would travel.",
+        "why": "\"Would\" goes in the other part of the sentence."
+      }
+    ],
+    "practice": [
+      "intermediate-conditionals",
+      "intermediate-more-conditionals"
+    ]
+  },
+  {
+    "slug": "intermediate-comparing",
+    "title": "Comparing things",
+    "kind": "grammar",
+    "intro": "Compare two things with the comparative, and one thing with the whole group with the superlative.",
+    "sections": [
+      {
+        "title": "Short and long words",
+        "text": "Short adjectives take -er and -est. Longer ones take \"more\" and \"most\". Good, bad and far are irregular.",
+        "examples": [
+          {
+            "text": "This road is shorter than the other one."
+          },
+          {
+            "text": "It was the most interesting lesson of the year."
+          },
+          {
+            "text": "good, better, best; bad, worse, worst; far, further, furthest"
+          }
+        ]
+      },
+      {
+        "title": "The same or not the same",
+        "text": "Use as ... as to say two things are equal, and not as ... as for a difference.",
+        "examples": [
+          {
+            "text": "My room is as big as yours."
+          },
+          {
+            "text": "The film wasn't as good as the book."
+          }
+        ]
+      },
+      {
+        "title": "Make the difference bigger or smaller",
+        "text": "Use much, a lot, a bit or slightly before a comparative.",
+        "examples": [
+          {
+            "text": "Trains are much faster than buses."
+          },
+          {
+            "text": "Today is slightly warmer than yesterday."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She is more taller than me.",
+        "right": "She is taller than me.",
+        "why": "Use -er or \"more\", never both."
+      },
+      {
+        "wrong": "He is the same tall as his father.",
+        "right": "He is as tall as his father.",
+        "why": "Use as + adjective + as."
+      }
+    ],
+    "practice": [
+      "intermediate-comparing-things",
+      "intermediate-more-comparing"
+    ]
+  },
+  {
+    "slug": "intermediate-passive",
+    "title": "The passive",
+    "kind": "grammar",
+    "intro": "Use the passive when the action matters more than the person who did it, or when nobody knows who did it.",
+    "sections": [
+      {
+        "title": "How to make it",
+        "text": "Use \"to be\" in the right tense + past participle.",
+        "examples": [
+          {
+            "text": "Rice is grown in many countries.",
+            "note": "Present"
+          },
+          {
+            "text": "The bridge was built in 1932.",
+            "note": "Past"
+          },
+          {
+            "text": "My phone has been stolen.",
+            "note": "Present perfect"
+          },
+          {
+            "text": "The results will be announced on Friday.",
+            "note": "Future"
+          }
+        ]
+      },
+      {
+        "title": "By",
+        "text": "Add \"by\" only when the person is important.",
+        "examples": [
+          {
+            "text": "This song was written by a teenager."
+          }
+        ]
+      },
+      {
+        "title": "When to choose it",
+        "text": "It is common in news, science, instructions and formal writing. In normal conversation the active is often better.",
+        "examples": [
+          {
+            "text": "The road is being repaired, so please use another route."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The house was build in 1990.",
+        "right": "The house was built in 1990.",
+        "why": "Use the past participle: built."
+      },
+      {
+        "wrong": "The accident was happened at night.",
+        "right": "The accident happened at night.",
+        "why": "\"Happen\" has no passive because nobody \"happens\" something."
+      }
+    ],
+    "practice": [
+      "intermediate-passive-voice",
+      "intermediate-more-passive",
+      "intermediate-how-chocolate-is-made"
+    ]
+  },
+  {
+    "slug": "intermediate-verb-patterns",
+    "title": "To do or doing?",
+    "kind": "grammar",
+    "intro": "After some verbs you need \"to\" + verb. After others you need -ing. Learn the verb and its pattern together.",
+    "sections": [
+      {
+        "title": "Verb + to",
+        "text": "want, decide, hope, plan, agree, refuse, promise, learn, need",
+        "examples": [
+          {
+            "text": "We decided to leave early."
+          },
+          {
+            "text": "He refused to answer."
+          }
+        ]
+      },
+      {
+        "title": "Verb + -ing",
+        "text": "enjoy, finish, avoid, mind, suggest, keep, practise, give up",
+        "examples": [
+          {
+            "text": "I enjoy cooking for friends."
+          },
+          {
+            "text": "Would you mind waiting?"
+          }
+        ]
+      },
+      {
+        "title": "After a preposition, always -ing",
+        "text": "This includes \"to\" when it is a preposition, as in \"look forward to\".",
+        "examples": [
+          {
+            "text": "She is good at solving problems."
+          },
+          {
+            "text": "I look forward to hearing from you."
+          }
+        ]
+      },
+      {
+        "title": "Two meanings",
+        "text": "Stop, remember and forget change their meaning.",
+        "examples": [
+          {
+            "text": "He stopped smoking.",
+            "note": "He does not smoke now"
+          },
+          {
+            "text": "He stopped to smoke.",
+            "note": "He paused in order to have a cigarette"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I enjoy to read.",
+        "right": "I enjoy reading.",
+        "why": "\"Enjoy\" takes -ing."
+      },
+      {
+        "wrong": "She suggested to go by train.",
+        "right": "She suggested going by train.",
+        "why": "\"Suggest\" is never followed by \"to\" + verb."
+      }
+    ],
+    "practice": [
+      "intermediate-verb-patterns",
+      "intermediate-more-verb-patterns"
+    ]
+  },
+  {
+    "slug": "intermediate-modals-advice",
+    "title": "Should, might, must: advice and probability",
+    "kind": "grammar",
+    "intro": "Modal verbs add your opinion: how necessary, how likely or how wise something is.",
+    "sections": [
+      {
+        "title": "Advice",
+        "text": "Use should, ought to, or had better for a stronger warning.",
+        "examples": [
+          {
+            "text": "You should see a doctor."
+          },
+          {
+            "text": "You'd better leave now, or you'll miss your flight."
+          }
+        ]
+      },
+      {
+        "title": "How sure are you?",
+        "text": "Must means you are almost certain. Might, may and could mean it is possible. Can't means you are almost certain it is not true.",
+        "examples": [
+          {
+            "text": "She's not answering. She must be asleep."
+          },
+          {
+            "text": "Take a coat. It might get cold."
+          },
+          {
+            "text": "That can't be Tom. He's in Singapore."
+          }
+        ]
+      },
+      {
+        "title": "Rules",
+        "text": "Must and have to are for things that are necessary. The past is \"had to\".",
+        "examples": [
+          {
+            "text": "We had to wait for two hours."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You should to rest.",
+        "right": "You should rest.",
+        "why": "No \"to\" after a modal verb, except in \"ought to\" and \"have to\"."
+      },
+      {
+        "wrong": "He must to be tired.",
+        "right": "He must be tired.",
+        "why": "\"Must\" is followed by the basic verb."
+      }
+    ],
+    "practice": [
+      "intermediate-modals-advice-and-probability",
+      "intermediate-advice-for-a-new-student"
+    ]
+  },
+  {
+    "slug": "intermediate-relative-clauses",
+    "title": "Who, which, that, where",
+    "kind": "grammar",
+    "intro": "Relative clauses let you join two short sentences and give extra information about a person, thing or place.",
+    "sections": [
+      {
+        "title": "Which word?",
+        "text": "\"Who\" for people, \"which\" for things, \"that\" for both, \"where\" for places, \"whose\" for owners.",
+        "examples": [
+          {
+            "text": "The woman who lives next door is a pilot."
+          },
+          {
+            "text": "This is the restaurant where we met."
+          },
+          {
+            "text": "I have a friend whose father is an actor."
+          }
+        ]
+      },
+      {
+        "title": "When you can leave it out",
+        "text": "You can drop who, which or that when it is the object of the clause.",
+        "examples": [
+          {
+            "text": "The book (that) you gave me was great."
+          },
+          {
+            "text": "The man who called you is here.",
+            "note": "Here \"who\" is the subject, so it must stay"
+          }
+        ]
+      },
+      {
+        "title": "Extra information",
+        "text": "Put commas around information that is not necessary. Do not use \"that\" here.",
+        "examples": [
+          {
+            "text": "My brother, who lives in Canada, is visiting us."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The man which I met was kind.",
+        "right": "The man who I met was kind.",
+        "why": "Use \"who\" for people."
+      },
+      {
+        "wrong": "The film that I saw it was long.",
+        "right": "The film that I saw was long.",
+        "why": "Do not repeat the object with \"it\"."
+      }
+    ],
+    "practice": [
+      "intermediate-relative-clauses"
+    ]
+  },
+  {
+    "slug": "intermediate-reported-speech",
+    "title": "Reporting what people said",
+    "kind": "grammar",
+    "intro": "When we report words later, the tense usually moves one step back.",
+    "sections": [
+      {
+        "title": "Statements",
+        "text": "Present becomes past, \"will\" becomes \"would\", \"can\" becomes \"could\". Pronouns and time words change too.",
+        "examples": [
+          {
+            "text": "\"I'm tired.\" She said (that) she was tired."
+          },
+          {
+            "text": "\"I'll call you tomorrow.\" He said he would call me the next day."
+          }
+        ]
+      },
+      {
+        "title": "Say or tell?",
+        "text": "\"Tell\" needs a person after it. \"Say\" does not.",
+        "examples": [
+          {
+            "text": "She told me that she was leaving."
+          },
+          {
+            "text": "She said that she was leaving."
+          }
+        ]
+      },
+      {
+        "title": "Questions",
+        "text": "Use normal word order, and \"if\" when there is no question word.",
+        "examples": [
+          {
+            "text": "\"Where do you live?\" He asked me where I lived."
+          },
+          {
+            "text": "\"Are you hungry?\" She asked if I was hungry."
+          }
+        ]
+      },
+      {
+        "title": "Requests and orders",
+        "text": "Use ask or tell + person + to + verb.",
+        "examples": [
+          {
+            "text": "The doctor told him to rest."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He said me that he was busy.",
+        "right": "He told me that he was busy.",
+        "why": "\"Say\" is not followed directly by a person."
+      },
+      {
+        "wrong": "She asked where was the station.",
+        "right": "She asked where the station was.",
+        "why": "A reported question has the word order of a statement."
+      }
+    ],
+    "practice": [
+      "intermediate-reported-speech"
+    ]
+  },
+  {
+    "slug": "intermediate-quantifiers",
+    "title": "Too, enough, few and little",
+    "kind": "grammar",
+    "intro": "These small words change how much you mean, and whether it is a problem.",
+    "sections": [
+      {
+        "title": "Too and enough",
+        "text": "\"Too\" goes before an adjective and means more than is good. \"Enough\" goes after an adjective but before a noun.",
+        "examples": [
+          {
+            "text": "This coffee is too hot to drink."
+          },
+          {
+            "text": "She isn't old enough to drive."
+          },
+          {
+            "text": "We don't have enough chairs."
+          }
+        ]
+      },
+      {
+        "title": "Few and little",
+        "text": "A few and a little mean \"some\". Without \"a\", few and little mean \"not many\" and \"not much\", which sounds negative.",
+        "examples": [
+          {
+            "text": "I have a few friends here, so I'm happy."
+          },
+          {
+            "text": "Few people came, so we cancelled the show."
+          },
+          {
+            "text": "There is little hope of rain."
+          }
+        ]
+      },
+      {
+        "title": "Too much, too many",
+        "text": "\"Too much\" goes with things you cannot count, \"too many\" with things you can.",
+        "examples": [
+          {
+            "text": "There is too much noise and there are too many cars."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The box is enough big.",
+        "right": "The box is big enough.",
+        "why": "\"Enough\" goes after an adjective."
+      },
+      {
+        "wrong": "It's too beautiful! (you are happy)",
+        "right": "It's so beautiful!",
+        "why": "\"Too\" means there is a problem."
+      }
+    ],
+    "practice": [
+      "intermediate-too-enough-few-little"
+    ]
+  },
+  {
+    "slug": "intermediate-vocab-phrasal-verbs",
+    "title": "Useful phrasal verbs",
+    "kind": "vocabulary",
+    "intro": "A phrasal verb is a verb plus a small word. The meaning is often different from the verb alone. They are very common in speech.",
+    "words": [
+      {
+        "word": "find out",
+        "meaning": "to get information",
+        "example": "I need to find out when the train leaves."
+      },
+      {
+        "word": "give up",
+        "meaning": "to stop trying or doing something",
+        "example": "Don't give up. You're nearly there."
+      },
+      {
+        "word": "look after",
+        "meaning": "to take care of someone or something",
+        "example": "She looks after her grandmother."
+      },
+      {
+        "word": "put off",
+        "meaning": "to do something later than planned",
+        "example": "We put off the meeting until Monday."
+      },
+      {
+        "word": "run out of",
+        "meaning": "to have no more of something",
+        "example": "We've run out of milk."
+      },
+      {
+        "word": "turn down",
+        "meaning": "to refuse an offer",
+        "example": "He turned down the job."
+      },
+      {
+        "word": "get along with",
+        "meaning": "to have a good relationship with someone",
+        "example": "I get along with my colleagues."
+      },
+      {
+        "word": "set up",
+        "meaning": "to start or arrange something",
+        "example": "They set up a small business."
+      },
+      {
+        "word": "carry on",
+        "meaning": "to continue",
+        "example": "Carry on until you reach the bank."
+      },
+      {
+        "word": "break down",
+        "meaning": "to stop working (a machine or car)",
+        "example": "Our car broke down on the way."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I look my little brother after.",
+        "right": "I look after my little brother.",
+        "why": "With \"look after\", the two words stay together."
+      }
+    ],
+    "practice": [
+      "intermediate-phrasal-verbs"
+    ]
+  },
+  {
+    "slug": "intermediate-vocab-opinions",
+    "title": "Giving opinions",
+    "kind": "vocabulary",
+    "intro": "These phrases help you agree, disagree and explain, both when you talk and when you write.",
+    "sections": [
+      {
+        "title": "Polite disagreement",
+        "text": "Start by showing that you understand, then give your own view.",
+        "examples": [
+          {
+            "text": "I see what you mean, but I'm not sure I agree."
+          },
+          {
+            "text": "That's true, but we should also think about the cost."
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "word": "in my view",
+        "meaning": "a slightly formal way to say \"I think\"",
+        "example": "In my view, the price is too high."
+      },
+      {
+        "word": "on the other hand",
+        "meaning": "used to give the opposite side",
+        "example": "It's cheap. On the other hand, it's far away."
+      },
+      {
+        "word": "a drawback",
+        "meaning": "a disadvantage",
+        "example": "The main drawback is the cost."
+      },
+      {
+        "word": "a benefit",
+        "meaning": "something good that you get from something",
+        "example": "One benefit of cycling is better health."
+      },
+      {
+        "word": "to support",
+        "meaning": "to agree with an idea and want it to succeed",
+        "example": "Most residents support the plan."
+      },
+      {
+        "word": "to convince",
+        "meaning": "to make someone believe or do something",
+        "example": "She convinced me to apply."
+      },
+      {
+        "word": "to be against",
+        "meaning": "to not agree with something",
+        "example": "I'm against building a road here."
+      },
+      {
+        "word": "reasonable",
+        "meaning": "fair and sensible",
+        "example": "That sounds like a reasonable price."
+      },
+      {
+        "word": "to have a point",
+        "meaning": "to say something that is true or worth thinking about",
+        "example": "You have a point, but it's risky."
+      },
+      {
+        "word": "overall",
+        "meaning": "when you think about everything",
+        "example": "Overall, it was a good decision."
+      }
+    ],
+    "practice": [
+      "intermediate-words-for-opinions",
+      "intermediate-should-homework-be-banned",
+      "intermediate-four-days-a-week"
+    ]
+  },
+  {
+    "slug": "intermediate-vocab-travel",
+    "title": "Travel and problems on a journey",
+    "kind": "vocabulary",
+    "intro": "These words are useful before, during and after a trip.",
+    "sections": [
+      {
+        "title": "Asking politely",
+        "text": "\"Could you tell me\" is more polite than a direct question. Notice the word order.",
+        "examples": [
+          {
+            "text": "Could you tell me where the station is?"
+          },
+          {
+            "text": "Do you know if this seat is free?"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "word": "a delay",
+        "meaning": "when something happens later than planned",
+        "example": "There was a delay of two hours."
+      },
+      {
+        "word": "to board",
+        "meaning": "to get on a plane, ship or train",
+        "example": "We board at gate 12."
+      },
+      {
+        "word": "luggage",
+        "meaning": "the bags you take on a trip",
+        "example": "My luggage didn't arrive."
+      },
+      {
+        "word": "a return ticket",
+        "meaning": "a ticket to a place and back again",
+        "example": "A return ticket is cheaper."
+      },
+      {
+        "word": "to book",
+        "meaning": "to arrange a room, seat or ticket before you go",
+        "example": "I booked the hotel online."
+      },
+      {
+        "word": "fully booked",
+        "meaning": "with no free rooms or seats",
+        "example": "The hostel is fully booked."
+      },
+      {
+        "word": "to set off",
+        "meaning": "to start a journey",
+        "example": "We set off at dawn."
+      },
+      {
+        "word": "a destination",
+        "meaning": "the place you are going to",
+        "example": "What is your final destination?"
+      },
+      {
+        "word": "to get lost",
+        "meaning": "to not know where you are",
+        "example": "We got lost in the old town."
+      },
+      {
+        "word": "accommodation",
+        "meaning": "a place to stay",
+        "example": "Is accommodation included?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I lost many luggages.",
+        "right": "I lost a lot of luggage.",
+        "why": "\"Luggage\" cannot be counted."
+      }
+    ],
+    "practice": [
+      "intermediate-words-for-travel",
+      "intermediate-a-complaint-to-a-hotel",
+      "intermediate-a-night-at-the-airport"
+    ]
+  },
+  {
+    "slug": "intermediate-writing-opinion",
+    "title": "How to write an opinion text",
+    "kind": "writing",
+    "intro": "A clear plan is worth more than difficult words. Four short paragraphs are enough.",
+    "sections": [
+      {
+        "title": "1. Say what you think",
+        "text": "Name the topic and give your opinion in one or two sentences.",
+        "examples": [
+          {
+            "text": "Many people now work from home. I believe this is a good change for most workers."
+          }
+        ]
+      },
+      {
+        "title": "2. Give reasons, each with an example",
+        "text": "One idea in each paragraph. Start with the idea, then explain it.",
+        "examples": [
+          {
+            "text": "First of all, people save time. My sister, for example, used to spend two hours a day on the bus."
+          }
+        ]
+      },
+      {
+        "title": "3. Show the other side",
+        "text": "It makes your opinion stronger.",
+        "examples": [
+          {
+            "text": "On the other hand, some people feel lonely at home. A weekly meeting can help with this."
+          }
+        ]
+      },
+      {
+        "title": "4. Finish",
+        "text": "Repeat your opinion in new words. Do not add a new idea.",
+        "examples": [
+          {
+            "text": "Overall, I think the benefits are greater than the drawbacks, as long as people stay in contact."
+          }
+        ]
+      },
+      {
+        "title": "Linking words",
+        "text": "Use a few and vary them.",
+        "examples": [
+          {
+            "text": "Adding: in addition, also. Contrast: however, although. Result: therefore, as a result."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Although it is expensive, but I like it.",
+        "right": "Although it is expensive, I like it.",
+        "why": "Use \"although\" or \"but\", not both."
+      }
+    ],
+    "practice": [
+      "intermediate-should-homework-be-banned",
+      "intermediate-a-film-review",
+      "intermediate-online-or-classroom",
+      "intermediate-city-or-village"
+    ]
+  }
+]

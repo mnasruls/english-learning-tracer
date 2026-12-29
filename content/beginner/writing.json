@@ -50,5 +50,55 @@
       "minWords": 40,
       "maxWords": 80
     }
+  },
+  {
+    "slug": "beginner-my-favourite-place",
+    "title": "My favourite place",
+    "type": "writing",
+    "content": {
+      "prompt": "Write about a place you like. Where is it? What can you see and do there? Why do you like it?",
+      "minWords": 50,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-my-best-friend",
+    "title": "My best friend",
+    "type": "writing",
+    "content": {
+      "prompt": "Describe your best friend. What does he or she look like? What do you do together? Why are you good friends?",
+      "minWords": 50,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-my-street-now",
+    "title": "My street right now",
+    "type": "writing",
+    "content": {
+      "prompt": "Look out of the window. What can you see? What are the people doing now?",
+      "minWords": 50,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-a-funny-day",
+    "title": "A funny or bad day",
+    "type": "writing",
+    "content": {
+      "prompt": "Write about a day when something funny or bad happened. What happened first? What happened then? How did you feel?",
+      "minWords": 50,
+      "maxWords": 80
+    }
+  },
+  {
+    "slug": "beginner-a-message-about-plans",
+    "title": "A message about plans",
+    "type": "writing",
+    "content": {
+      "prompt": "Write a message to a friend. Say what you are going to do on Saturday and invite your friend. Give the time and the place.",
+      "minWords": 40,
+      "maxWords": 70
+    }
   }
 ]

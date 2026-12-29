@@ -136,5 +136,189 @@
         }
       ]
     }
+  },
+  {
+    "slug": "intermediate-a-night-at-the-airport",
+    "title": "A night at the airport",
+    "type": "reading",
+    "content": {
+      "text": "When the storm hit the city, more than two hundred flights were cancelled. Thousands of passengers were stuck at the airport, and every hotel nearby was fully booked. Sofia, a student on her way home, found a place on the floor beside a coffee shop.\n\nAt first nobody talked. People looked at their phones or argued with the airline staff. Then a man took out a guitar and began to play softly. A few children came closer. Soon a small group was singing, and an elderly woman was sharing biscuits with people she had never met.\n\nBy morning the storm had passed. Sofia had slept for only two hours, but she did not feel angry. \"I've been through this airport ten times,\" she said later, \"and I can't remember any of the other nine.\"",
+      "questions": [
+        {
+          "q": "Why couldn't Sofia stay at a hotel?",
+          "answer": "There were no free rooms",
+          "wrong": [
+            "She had no money",
+            "The staff didn't allow it"
+          ],
+          "why": "\"Every hotel nearby was fully booked.\""
+        },
+        {
+          "q": "What changed the mood?",
+          "answer": "A man played the guitar",
+          "wrong": [
+            "The storm ended",
+            "The airline gave out food"
+          ],
+          "why": "After he began to play, people came together."
+        },
+        {
+          "q": "What does Sofia mean by her last sentence?",
+          "answer": "Only this visit was memorable",
+          "wrong": [
+            "She has a bad memory",
+            "She will never fly again"
+          ],
+          "why": "She forgot nine ordinary visits, but this one was special."
+        },
+        {
+          "q": "What had happened by morning?",
+          "answer": "The storm had passed",
+          "wrong": [
+            "Sofia had missed her flight",
+            "The hotels had reopened"
+          ],
+          "why": "\"By morning the storm had passed.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-four-days-a-week",
+    "title": "Four days a week",
+    "type": "reading",
+    "content": {
+      "text": "A furniture company in the north of the country has finished an unusual experiment. For six months, its eighty workers were paid for five days but worked only four. The owner, Peter Lang, had expected production to fall by about ten per cent. In fact, it hardly changed.\n\nHow was this possible? Meetings became shorter, and workers planned their tasks more carefully. The number of sick days also fell by a third. However, not everything went well. Some customers complained that nobody answered the phone on Fridays, and a few workers said the four days felt more stressful.\n\nThe company has decided to continue, but with one change. Half of the staff will now be free on Mondays and the other half on Fridays, so that somebody is always there to help customers.",
+      "questions": [
+        {
+          "q": "What had the owner expected?",
+          "answer": "Production would fall",
+          "wrong": [
+            "Production would rise",
+            "Workers would leave"
+          ],
+          "why": "He \"had expected production to fall by about ten per cent\"."
+        },
+        {
+          "q": "What happened to sick days?",
+          "answer": "There were fewer",
+          "wrong": [
+            "There were more",
+            "They stayed the same"
+          ],
+          "why": "They \"fell by a third\"."
+        },
+        {
+          "q": "Why did some customers complain?",
+          "answer": "They got no answer on Fridays",
+          "wrong": [
+            "Prices went up",
+            "Products were worse"
+          ],
+          "why": "\"Nobody answered the phone on Fridays.\""
+        },
+        {
+          "q": "How will the new system solve this problem?",
+          "answer": "Workers will have different free days",
+          "wrong": [
+            "The company will hire new staff",
+            "Everyone will work on Fridays"
+          ],
+          "why": "Half are free on Mondays and half on Fridays."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-how-chocolate-is-made",
+    "title": "How chocolate is made",
+    "type": "reading",
+    "content": {
+      "text": "Chocolate begins as the seed of a fruit. Cocoa trees grow in hot, wet countries near the equator. When the fruit is ripe, it is cut from the tree by hand and opened. The seeds, called beans, are covered with leaves and left for several days. During this time their flavour starts to develop.\n\nNext, the beans are dried in the sun and sent to factories, often on the other side of the world. There they are roasted, and the shells are removed. The inside is ground until it becomes a thick liquid.\n\nFinally, sugar and often milk are added. The mixture is stirred for hours, sometimes for days. The longer it is stirred, the smoother it becomes. It takes the beans of a whole fruit, sometimes more, to make one large bar.",
+      "questions": [
+        {
+          "q": "Where do cocoa trees grow?",
+          "answer": "In hot, wet countries",
+          "wrong": [
+            "In dry mountains",
+            "Near factories"
+          ],
+          "why": "\"Cocoa trees grow in hot, wet countries near the equator.\""
+        },
+        {
+          "q": "Why are the beans covered with leaves?",
+          "answer": "To help the flavour develop",
+          "wrong": [
+            "To keep them dry",
+            "To remove the shells"
+          ],
+          "why": "\"During this time their flavour starts to develop.\""
+        },
+        {
+          "q": "What happens after the beans are roasted?",
+          "answer": "The shells are removed",
+          "wrong": [
+            "They are dried in the sun",
+            "Milk is added at once"
+          ],
+          "why": "\"There they are roasted, and the shells are removed.\""
+        },
+        {
+          "q": "What makes chocolate smoother?",
+          "answer": "Stirring it for longer",
+          "wrong": [
+            "Adding more sugar",
+            "Using riper fruit"
+          ],
+          "why": "\"The longer it is stirred, the smoother it becomes.\""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-an-email-from-a-landlord",
+    "title": "An email from a landlord",
+    "type": "reading",
+    "content": {
+      "text": "Dear Mr Santos,\n\nThank you for your email about the heating. I'm sorry that you have been without it since Tuesday. I called an engineer this morning, and he can come on Thursday between 9 and 12. Someone needs to be at home to let him in. If that isn't possible, please leave a key with your neighbour, Mrs Hall, and let me know.\n\nUntil then, I can lend you two electric heaters. My son will bring them this evening after seven. I will also take fifty pounds off next month's rent, because I know this has been difficult.\n\nPlease remember that the rent for this month was due on the first. I haven't received it yet.\n\nKind regards,\n\nDiane Foster",
+      "questions": [
+        {
+          "q": "Why did Mr Santos write to Diane?",
+          "answer": "His heating doesn't work",
+          "wrong": [
+            "He wants to move out",
+            "He lost his key"
+          ],
+          "why": "She thanks him for his email \"about the heating\"."
+        },
+        {
+          "q": "What should he do if he can't be home on Thursday?",
+          "answer": "Leave a key with Mrs Hall",
+          "wrong": [
+            "Call the engineer",
+            "Ask Diane's son to come"
+          ],
+          "why": "\"Please leave a key with your neighbour, Mrs Hall.\""
+        },
+        {
+          "q": "What will happen this evening?",
+          "answer": "Heaters will be brought",
+          "wrong": [
+            "The engineer will come",
+            "The rent will go down"
+          ],
+          "why": "Her son will bring two electric heaters."
+        },
+        {
+          "q": "What does Diane ask for at the end?",
+          "answer": "This month's rent",
+          "wrong": [
+            "Fifty pounds extra",
+            "The heaters back"
+          ],
+          "why": "The rent was due on the first and she hasn't received it."
+        }
+      ]
+    }
   }
 ]

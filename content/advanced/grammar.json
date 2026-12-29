@@ -268,5 +268,815 @@
         }
       ]
     }
+  },
+  {
+    "slug": "advanced-more-inversion",
+    "title": "More practice: inversion",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Only after the meeting ___ how serious it was.",
+          "answer": "did I realise",
+          "wrong": [
+            "I realised",
+            "I did realise"
+          ],
+          "why": "\"Only after\" at the start causes inversion in the main clause."
+        },
+        {
+          "q": "No sooner had she sat down ___ the doorbell rang.",
+          "answer": "than",
+          "wrong": [
+            "when",
+            "that"
+          ],
+          "why": "\"No sooner\" goes with \"than\"."
+        },
+        {
+          "q": "Rarely ___ such a dishonest answer.",
+          "answer": "does one hear",
+          "wrong": [
+            "one hears",
+            "one does hear"
+          ],
+          "why": "\"Rarely\" at the start causes inversion."
+        },
+        {
+          "q": "___ you change your mind, please let us know.",
+          "answer": "Should",
+          "wrong": [
+            "Would",
+            "Had"
+          ],
+          "why": "\"Should you\" is a formal form of \"if you\"."
+        },
+        {
+          "q": "So loud ___ that nobody could sleep.",
+          "answer": "was the music",
+          "wrong": [
+            "the music was",
+            "the music"
+          ],
+          "why": "\"So\" + adjective at the start causes inversion."
+        },
+        {
+          "q": "Little ___ that he was being watched.",
+          "answer": "did he know",
+          "wrong": [
+            "he knew",
+            "he did know"
+          ],
+          "why": "\"Little\" at the start has a negative meaning."
+        },
+        {
+          "q": "___ it not for the internet, we would never have met.",
+          "answer": "Were",
+          "wrong": [
+            "Was",
+            "If"
+          ],
+          "why": "\"Were it not for\" means \"if it were not for\"."
+        },
+        {
+          "q": "At no time ___ in danger.",
+          "answer": "were the passengers",
+          "wrong": [
+            "the passengers were",
+            "the passengers"
+          ],
+          "why": "\"At no time\" is negative, so invert."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-more-past-conditionals",
+    "title": "More practice: past conditionals",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "If the driver ___ faster, he would have hit the child.",
+          "answer": "had been going",
+          "wrong": [
+            "went",
+            "would have gone"
+          ],
+          "why": "A past condition takes the past perfect."
+        },
+        {
+          "q": "If I ___ taller, I would have joined the team last year.",
+          "answer": "were",
+          "wrong": [
+            "had",
+            "would be"
+          ],
+          "why": "A permanent condition takes the past simple."
+        },
+        {
+          "q": "She would be here now if she ___ the earlier train.",
+          "answer": "had caught",
+          "wrong": [
+            "caught up",
+            "would have caught"
+          ],
+          "why": "Past condition, present result."
+        },
+        {
+          "q": "You may go, ___ you are back by ten.",
+          "answer": "provided that",
+          "wrong": [
+            "unless",
+            "otherwise"
+          ],
+          "why": "\"Provided that\" means \"only if\"."
+        },
+        {
+          "q": "We took a map. ___, we would have got lost.",
+          "answer": "Otherwise",
+          "wrong": [
+            "Unless",
+            "Provided"
+          ],
+          "why": "\"Otherwise\" means \"if we had not\"."
+        },
+        {
+          "q": "___ you lost your passport abroad, what would you do?",
+          "answer": "Supposing",
+          "wrong": [
+            "Provided",
+            "Otherwise"
+          ],
+          "why": "\"Supposing\" introduces an imagined situation."
+        },
+        {
+          "q": "If only I ___ what you were planning! I could have helped.",
+          "answer": "had known",
+          "wrong": [
+            "have known",
+            "would know"
+          ],
+          "why": "A regret about the past takes the past perfect."
+        },
+        {
+          "q": "It's time we ___. It's nearly midnight.",
+          "answer": "left",
+          "wrong": [
+            "will leave",
+            "have left"
+          ],
+          "why": "\"It's time\" + subject takes the past form."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-more-linking",
+    "title": "More practice: linking ideas",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ having no experience, she got the job.",
+          "answer": "Despite",
+          "wrong": [
+            "Although",
+            "Even though"
+          ],
+          "why": "\"Despite\" is followed by -ing. \"Although\" needs a subject and verb."
+        },
+        {
+          "q": "The match was cancelled ___ heavy snow.",
+          "answer": "owing to",
+          "wrong": [
+            "because",
+            "since"
+          ],
+          "why": "\"Owing to\" is followed by a noun. \"Because\" needs a clause or \"of\"."
+        },
+        {
+          "q": "Sales fell in Europe. In Asia, ___, they doubled.",
+          "answer": "by contrast",
+          "wrong": [
+            "whereas",
+            "although"
+          ],
+          "why": "\"By contrast\" can stand between commas inside a sentence."
+        },
+        {
+          "q": "___ you're here, you might as well help.",
+          "answer": "Now that",
+          "wrong": [
+            "Due to",
+            "Despite"
+          ],
+          "why": "\"Now that\" means \"because it is now true that\"."
+        },
+        {
+          "q": "He was fined for speeding. ___, he lost his licence.",
+          "answer": "Moreover",
+          "wrong": [
+            "Whereas",
+            "Despite"
+          ],
+          "why": "\"Moreover\" adds a further point in a new sentence."
+        },
+        {
+          "q": "Anyone can join, ___ age.",
+          "answer": "regardless of",
+          "wrong": [
+            "regardless",
+            "despite of"
+          ],
+          "why": "\"Regardless\" needs \"of\" before a noun."
+        },
+        {
+          "q": "The data were incomplete; ___, the report was delayed.",
+          "answer": "consequently",
+          "wrong": [
+            "because",
+            "so that"
+          ],
+          "why": "After a semicolon, \"consequently\" introduces the result."
+        },
+        {
+          "q": "She spoke slowly ___ everyone could follow.",
+          "answer": "so that",
+          "wrong": [
+            "in order to",
+            "so as to"
+          ],
+          "why": "\"So that\" is followed by a subject and verb."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-more-clauses",
+    "title": "More practice: relative and participle clauses",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "He made two suggestions, neither of ___ was useful.",
+          "answer": "which",
+          "wrong": [
+            "them",
+            "that"
+          ],
+          "why": "After \"neither of\" in a relative clause, use \"which\"."
+        },
+        {
+          "q": "The people with ___ she works are supportive.",
+          "answer": "whom",
+          "wrong": [
+            "who",
+            "that"
+          ],
+          "why": "Directly after a preposition, use \"whom\" for people."
+        },
+        {
+          "q": "___ by the noise, the birds flew away.",
+          "answer": "Frightened",
+          "wrong": [
+            "Frightening",
+            "Having frightened"
+          ],
+          "why": "The birds were frightened, so the meaning is passive."
+        },
+        {
+          "q": "___ all his money, he had to walk home.",
+          "answer": "Having spent",
+          "wrong": [
+            "Spent",
+            "Being spent"
+          ],
+          "why": "He spent it first: having + participle."
+        },
+        {
+          "q": "He missed the last bus, ___ meant a long walk.",
+          "answer": "which",
+          "wrong": [
+            "that",
+            "what"
+          ],
+          "why": "\"Which\" can refer to the whole idea before it."
+        },
+        {
+          "q": "Not ___ what to say, I stayed silent.",
+          "answer": "knowing",
+          "wrong": [
+            "known",
+            "to know"
+          ],
+          "why": "Negative participle clause: not + -ing."
+        },
+        {
+          "q": "The town ___ I grew up has changed completely.",
+          "answer": "in which",
+          "wrong": [
+            "which",
+            "in that"
+          ],
+          "why": "I grew up in the town, so the preposition is needed: \"in which\" or \"where\"."
+        },
+        {
+          "q": "___ from the air, the city looks like a star.",
+          "answer": "Seen",
+          "wrong": [
+            "Seeing",
+            "Having seen"
+          ],
+          "why": "The city is seen, so use the past participle."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-more-past-modals",
+    "title": "More practice: past modals",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The lights are off and the car is gone. They ___ out.",
+          "answer": "must have gone",
+          "wrong": [
+            "should have gone",
+            "must go"
+          ],
+          "why": "You are almost certain about the past."
+        },
+        {
+          "q": "You ___ me you were vegetarian! I made beef.",
+          "answer": "should have told",
+          "wrong": [
+            "must have told",
+            "should tell"
+          ],
+          "why": "Criticism of something not done."
+        },
+        {
+          "q": "She ___ the letter. She was abroad when it was sent here.",
+          "answer": "can't have opened",
+          "wrong": [
+            "must have opened",
+            "can't open"
+          ],
+          "why": "\"Can't have\" means it is almost impossible."
+        },
+        {
+          "q": "We ___ a taxi. The hotel was only 100 metres away!",
+          "answer": "needn't have taken",
+          "wrong": [
+            "needn't take",
+            "mustn't take"
+          ],
+          "why": "You did it, but it was not necessary."
+        },
+        {
+          "q": "I'm not sure where he is. He ___ the wrong bus.",
+          "answer": "might have caught",
+          "wrong": [
+            "can have caught",
+            "must catch"
+          ],
+          "why": "It is possible, but not certain."
+        },
+        {
+          "q": "It was a stupid risk. You ___ killed!",
+          "answer": "could have been",
+          "wrong": [
+            "could be",
+            "must have been"
+          ],
+          "why": "It was possible, but it did not happen."
+        },
+        {
+          "q": "I ___ have said that. I'm really sorry.",
+          "answer": "shouldn't",
+          "wrong": [
+            "mustn't",
+            "couldn't to"
+          ],
+          "why": "Regret about something you did."
+        },
+        {
+          "q": "They ought ___ earlier.",
+          "answer": "to have left",
+          "wrong": [
+            "have left",
+            "to left"
+          ],
+          "why": "\"Ought\" is followed by \"to have\" + participle."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-shifting-the-focus",
+    "title": "It was, what, and do",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ I love about this city is the food.",
+          "answer": "What",
+          "wrong": [
+            "That",
+            "Which"
+          ],
+          "why": "\"What\" means \"the thing that\"."
+        },
+        {
+          "q": "It was my grandfather ___ taught me to fish.",
+          "answer": "who",
+          "wrong": [
+            "which",
+            "what"
+          ],
+          "why": "A person in an \"it was\" sentence takes \"who\" or \"that\"."
+        },
+        {
+          "q": "It wasn't until I got home ___ I noticed the hole.",
+          "answer": "that",
+          "wrong": [
+            "when",
+            "what"
+          ],
+          "why": "The pattern is \"it wasn't until ... that\"."
+        },
+        {
+          "q": "All I want ___ some peace.",
+          "answer": "is",
+          "wrong": [
+            "are",
+            "it is"
+          ],
+          "why": "\"All I want\" means \"the only thing I want\", so it is singular."
+        },
+        {
+          "q": "You're wrong. I ___ lock the door. I remember it clearly.",
+          "answer": "did",
+          "wrong": [
+            "have",
+            "was"
+          ],
+          "why": "\"Did\" + verb adds force."
+        },
+        {
+          "q": "The reason I'm late is ___ the train broke down.",
+          "answer": "that",
+          "wrong": [
+            "because of",
+            "why"
+          ],
+          "why": "The standard form is \"the reason is that\"."
+        },
+        {
+          "q": "What he did ___ to call the police.",
+          "answer": "was",
+          "wrong": [
+            "it was",
+            "had"
+          ],
+          "why": "The \"what\" clause is the subject. Do not add another one."
+        },
+        {
+          "q": "___ in Paris that they first met.",
+          "answer": "It was",
+          "wrong": [
+            "There was",
+            "That was it"
+          ],
+          "why": "Use \"it was ... that\" to point to the place."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-articles-with-ideas",
+    "title": "Articles with abstract ideas",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ is more important than wealth.",
+          "answer": "Happiness",
+          "wrong": [
+            "The happiness",
+            "A happiness"
+          ],
+          "why": "A general idea takes no article."
+        },
+        {
+          "q": "___ of the poem is hard to explain.",
+          "answer": "The beauty",
+          "wrong": [
+            "Beauty",
+            "A beauty"
+          ],
+          "why": "\"Of the poem\" makes it specific."
+        },
+        {
+          "q": "The unemployed ___ more support.",
+          "answer": "need",
+          "wrong": [
+            "needs",
+            "is needing"
+          ],
+          "why": "\"The unemployed\" is a plural group."
+        },
+        {
+          "q": "She has ___ good understanding of the law.",
+          "answer": "a",
+          "wrong": [
+            "an",
+            "many"
+          ],
+          "why": "\"A good understanding\" is a type of understanding."
+        },
+        {
+          "q": "We must protect ___.",
+          "answer": "nature",
+          "wrong": [
+            "the nature",
+            "natures"
+          ],
+          "why": "\"Nature\" as a whole takes no article."
+        },
+        {
+          "q": "He made ___ progress this year.",
+          "answer": "great",
+          "wrong": [
+            "a great",
+            "many great"
+          ],
+          "why": "\"Progress\" cannot be counted."
+        },
+        {
+          "q": "___ we received was wrong.",
+          "answer": "The information",
+          "wrong": [
+            "An information",
+            "Informations"
+          ],
+          "why": "The clause \"we received\" makes it specific, and it cannot be counted."
+        },
+        {
+          "q": "Most ___ enjoy games.",
+          "answer": "children",
+          "wrong": [
+            "of children",
+            "the children"
+          ],
+          "why": "\"Most\" + noun for a group in general, with no \"of\" and no \"the\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-formal-demands",
+    "title": "Formal demands and suggestions",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The judge ordered that the documents ___ returned.",
+          "answer": "be",
+          "wrong": [
+            "are being",
+            "to be"
+          ],
+          "why": "After \"ordered that\", formal style uses the basic verb."
+        },
+        {
+          "q": "I suggest that he ___ a lawyer.",
+          "answer": "consult",
+          "wrong": [
+            "to consult",
+            "consulting"
+          ],
+          "why": "Suggest that + subject + basic verb."
+        },
+        {
+          "q": "She insisted that I ___ for dinner.",
+          "answer": "stay",
+          "wrong": [
+            "to stay",
+            "staying"
+          ],
+          "why": "Insist that + subject + basic verb."
+        },
+        {
+          "q": "It is essential that nobody ___ told.",
+          "answer": "be",
+          "wrong": [
+            "to be",
+            "being"
+          ],
+          "why": "\"It is essential that\" + basic verb."
+        },
+        {
+          "q": "He recommended ___ the museum early.",
+          "answer": "visiting",
+          "wrong": [
+            "to visit",
+            "us to visit"
+          ],
+          "why": "\"Recommend\" can take -ing, but not \"to\" + verb directly."
+        },
+        {
+          "q": "They requested that the matter ___ discussed in public.",
+          "answer": "not be",
+          "wrong": [
+            "don't be",
+            "not to be"
+          ],
+          "why": "The negative is \"not\" + basic verb."
+        },
+        {
+          "q": "If need ___, we can work at the weekend.",
+          "answer": "be",
+          "wrong": [
+            "is to",
+            "being"
+          ],
+          "why": "\"If need be\" is a fixed phrase."
+        },
+        {
+          "q": "My doctor advised me ___ less salt.",
+          "answer": "to eat",
+          "wrong": [
+            "eat",
+            "that eat"
+          ],
+          "why": "\"Advise\" does take a person + \"to\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-careful-claims",
+    "title": "Making careful claims",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "The figures ___ that the policy is working, although more data are needed.",
+          "answer": "suggest",
+          "wrong": [
+            "prove",
+            "insist"
+          ],
+          "why": "\"Suggest\" leaves room for doubt."
+        },
+        {
+          "q": "He is believed ___ the country last week.",
+          "answer": "to have left",
+          "wrong": [
+            "that he left",
+            "leaving"
+          ],
+          "why": "Use \"is believed\" + \"to have\" + participle for an earlier action."
+        },
+        {
+          "q": "People ___ to overestimate their own skills.",
+          "answer": "tend",
+          "wrong": [
+            "use",
+            "seem that"
+          ],
+          "why": "\"Tend to\" describes what is usual, not certain."
+        },
+        {
+          "q": "There ___ to be a misunderstanding.",
+          "answer": "appears",
+          "wrong": [
+            "looks",
+            "suggests"
+          ],
+          "why": "\"There appears to be\" is a careful way to say \"there is\"."
+        },
+        {
+          "q": "It is widely ___ that the ancient city lies under the sea.",
+          "answer": "believed",
+          "wrong": [
+            "believing",
+            "belief"
+          ],
+          "why": "The pattern is \"it is believed that\"."
+        },
+        {
+          "q": "This is ___ the finest film of the decade.",
+          "answer": "arguably",
+          "wrong": [
+            "argued",
+            "arguing"
+          ],
+          "why": "\"Arguably\" means a good case can be made for it."
+        },
+        {
+          "q": "The delay was ___ due to bad weather, though other factors played a part.",
+          "answer": "largely",
+          "wrong": [
+            "wholly",
+            "entirely"
+          ],
+          "why": "\"Largely\" fits because there were other causes."
+        },
+        {
+          "q": "___ students find the test hard, but not all.",
+          "answer": "Many",
+          "wrong": [
+            "All",
+            "Every"
+          ],
+          "why": "\"But not all\" shows that the claim is limited."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-punctuation",
+    "title": "Punctuation",
+    "type": "grammar_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "Which sentence is correct?",
+          "answer": "He was tired; he went to bed.",
+          "wrong": [
+            "He was tired, he went to bed.",
+            "He was tired he went to bed."
+          ],
+          "why": "A semicolon can join two sentences. A comma alone cannot."
+        },
+        {
+          "q": "We need three things___ time, money and luck.",
+          "answer": ":",
+          "wrong": [
+            ";",
+            ","
+          ],
+          "why": "A colon introduces a list after a complete sentence."
+        },
+        {
+          "q": "The dog wagged ___ tail.",
+          "answer": "its",
+          "wrong": [
+            "it's",
+            "its'"
+          ],
+          "why": "\"Its\" shows possession."
+        },
+        {
+          "q": "My father___ who is a pilot, is rarely at home.",
+          "answer": ",",
+          "wrong": [
+            ";",
+            ":"
+          ],
+          "why": "Extra information needs a comma on both sides."
+        },
+        {
+          "q": "The plan was bold___ however, it was never tested.",
+          "answer": ";",
+          "wrong": [
+            ",",
+            ":"
+          ],
+          "why": "Use a semicolon or a full stop before \"however\" between two sentences."
+        },
+        {
+          "q": "The ___ toys were everywhere.",
+          "answer": "children's",
+          "wrong": [
+            "childrens'",
+            "childrens"
+          ],
+          "why": "\"Children\" is already plural, so add 's."
+        },
+        {
+          "q": "She had only one fear___ failure.",
+          "answer": ":",
+          "wrong": [
+            ";",
+            "no mark at all"
+          ],
+          "why": "A colon introduces the explanation."
+        },
+        {
+          "q": "Which phrase means the room of several students?",
+          "answer": "the students' room",
+          "wrong": [
+            "the student's room",
+            "the students room"
+          ],
+          "why": "After a plural -s, add only the apostrophe."
+        }
+      ]
+    }
   }
 ]

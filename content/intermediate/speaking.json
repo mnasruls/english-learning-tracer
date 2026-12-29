@@ -71,6 +71,48 @@
     }
   },
   {
+    "slug": "intermediate-read-at-the-airport",
+    "title": "At the airport",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Could you tell me where the check-in desk is?",
+        "I'd like a window seat if possible.",
+        "Your flight has been delayed by forty minutes.",
+        "Passengers should go to gate twenty-three.",
+        "Please keep your passport and ticket ready."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-comparing-two-places",
+    "title": "Comparing two places",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "My home town is much quieter than the capital.",
+        "The food there is cheaper and just as good.",
+        "On the other hand, there are fewer jobs.",
+        "Public transport isn't as reliable as it should be.",
+        "Overall, I'd rather live somewhere in the middle."
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-read-polite-questions",
+    "title": "Polite questions",
+    "type": "read_aloud",
+    "content": {
+      "items": [
+        "Would you mind opening the window?",
+        "Do you know if this seat is taken?",
+        "Could I possibly borrow your charger?",
+        "I was wondering whether you were free tonight.",
+        "Would it be all right if I left early?"
+      ]
+    }
+  },
+  {
     "slug": "intermediate-sounds-think-and-sink",
     "title": "Sounds: think and sink",
     "type": "similar_sounds",
@@ -127,6 +169,26 @@
         "sue",
         "She sees six ships.",
         "Should I sell these shoes?"
+      ]
+    }
+  },
+  {
+    "slug": "intermediate-sounds-pen-and-pain",
+    "title": "Sounds: pen and pain",
+    "type": "similar_sounds",
+    "content": {
+      "sounds": [
+        "ɛ",
+        "eɪ"
+      ],
+      "tip": "For \"pen\", keep your mouth still and the sound short. For \"pain\", move from one sound to another and finish with a small smile.",
+      "items": [
+        "pen",
+        "pain",
+        "wet",
+        "wait",
+        "Let me tell you a tale.",
+        "They waited eight days in the rain."
       ]
     }
   }

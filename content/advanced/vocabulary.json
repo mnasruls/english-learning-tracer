@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "advanced-idioms",
+    "title": "Idioms",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We have no plan. We'll just play it by ___.",
+          "answer": "ear",
+          "wrong": [
+            "eye",
+            "hand"
+          ],
+          "why": "\"Play it by ear\" means decide as things happen."
+        },
+        {
+          "q": "I'm still on the ___. I can't decide.",
+          "answer": "fence",
+          "wrong": [
+            "wall",
+            "road"
+          ],
+          "why": "\"On the fence\" means unable to decide."
+        },
+        {
+          "q": "The company cut ___ to save money, and the product was unsafe.",
+          "answer": "corners",
+          "wrong": [
+            "edges",
+            "lines"
+          ],
+          "why": "\"Cut corners\" means do something badly to save time or money."
+        },
+        {
+          "q": "Being late again was the last ___. She fired him.",
+          "answer": "straw",
+          "wrong": [
+            "drop",
+            "stone"
+          ],
+          "why": "\"The last straw\" is the final problem that ends your patience."
+        },
+        {
+          "q": "My brother visits once in a blue ___.",
+          "answer": "moon",
+          "wrong": [
+            "sky",
+            "sun"
+          ],
+          "why": "It means very rarely."
+        },
+        {
+          "q": "The boss turned a blind ___ to the problem.",
+          "answer": "eye",
+          "wrong": [
+            "ear",
+            "side"
+          ],
+          "why": "It means pretend not to notice."
+        },
+        {
+          "q": "None of us has been paid. We're all in the same ___.",
+          "answer": "boat",
+          "wrong": [
+            "ship",
+            "car"
+          ],
+          "why": "It means in the same difficult situation."
+        },
+        {
+          "q": "Missing the flight was a blessing in ___: I met my wife that day.",
+          "answer": "disguise",
+          "wrong": [
+            "surprise",
+            "secret"
+          ],
+          "why": "It seemed bad, but it turned out well."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-collocations",
+    "title": "Words that belong together",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We were late because of ___ traffic.",
+          "answer": "heavy",
+          "wrong": [
+            "strong",
+            "big"
+          ],
+          "why": "We say \"heavy traffic\" and \"heavy rain\"."
+        },
+        {
+          "q": "You need to ___ a decision today.",
+          "answer": "make",
+          "wrong": [
+            "do",
+            "give"
+          ],
+          "why": "You \"make\" a decision."
+        },
+        {
+          "q": "The committee ___ the conclusion that nobody was to blame.",
+          "answer": "reached",
+          "wrong": [
+            "arrived",
+            "made up"
+          ],
+          "why": "You \"reach\" a conclusion, or \"arrive at\" one."
+        },
+        {
+          "q": "The campaign aims to ___ awareness of road safety.",
+          "answer": "raise",
+          "wrong": [
+            "rise",
+            "lift"
+          ],
+          "why": "\"Raise\" takes an object. \"Rise\" does not."
+        },
+        {
+          "q": "These chemicals ___ a serious threat to rivers.",
+          "answer": "pose",
+          "wrong": [
+            "put",
+            "do"
+          ],
+          "why": "You \"pose\" a threat, a risk or a question."
+        },
+        {
+          "q": "The ___ majority of students passed.",
+          "answer": "vast",
+          "wrong": [
+            "heavy",
+            "deep"
+          ],
+          "why": "\"The vast majority\" means almost all."
+        },
+        {
+          "q": "She was ___ disappointed by the result.",
+          "answer": "bitterly",
+          "wrong": [
+            "heavily",
+            "strongly"
+          ],
+          "why": "The natural partner is \"bitterly disappointed\"."
+        },
+        {
+          "q": "They are ___ research into sleep.",
+          "answer": "doing",
+          "wrong": [
+            "making",
+            "giving"
+          ],
+          "why": "You \"do\" or \"carry out\" research."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "advanced-shades-of-meaning",
+    "title": "Shades of meaning",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "He admires her: \"She never gives up. She's so ___.\"",
+          "answer": "determined",
+          "wrong": [
+            "stubborn",
+            "nosy"
+          ],
+          "why": "\"Determined\" is positive. \"Stubborn\" is a criticism."
+        },
+        {
+          "q": "She always asks about my salary. She's so ___!",
+          "answer": "nosy",
+          "wrong": [
+            "shy",
+            "determined"
+          ],
+          "why": "\"Nosy\" criticises interest in other people's private lives."
+        },
+        {
+          "q": "He never buys anyone a drink. He's ___.",
+          "answer": "stingy",
+          "wrong": [
+            "economical",
+            "generous"
+          ],
+          "why": "\"Stingy\" is a criticism of someone who won't spend."
+        },
+        {
+          "q": "I wasn't just annoyed. I was ___.",
+          "answer": "furious",
+          "wrong": [
+            "irritated",
+            "bothered"
+          ],
+          "why": "\"Furious\" is much stronger than \"annoyed\"."
+        },
+        {
+          "q": "The advert says the coat gives you a ___ shape.",
+          "answer": "slim",
+          "wrong": [
+            "skinny",
+            "bony"
+          ],
+          "why": "An advert wants a positive word."
+        },
+        {
+          "q": "He ___ to be a doctor, but nobody has seen his certificate.",
+          "answer": "claims",
+          "wrong": [
+            "proves",
+            "admits"
+          ],
+          "why": "\"Claim\" suggests that there may be no proof."
+        },
+        {
+          "q": "They call it confidence. His enemies call it ___.",
+          "answer": "arrogance",
+          "wrong": [
+            "courage",
+            "charm"
+          ],
+          "why": "Enemies would choose the negative word."
+        },
+        {
+          "q": "It wasn't cold, only slightly ___.",
+          "answer": "chilly",
+          "wrong": [
+            "freezing",
+            "icy"
+          ],
+          "why": "\"Chilly\" is mild. \"Freezing\" is extreme."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "professional-projects-and-deadlines",
+    "title": "Projects and deadlines",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "We worked all weekend to ___ the deadline.",
+          "answer": "meet",
+          "wrong": [
+            "arrive",
+            "touch"
+          ],
+          "why": "You \"meet\" a deadline."
+        },
+        {
+          "q": "Everything is going as planned. We're on ___.",
+          "answer": "track",
+          "wrong": [
+            "road",
+            "plan"
+          ],
+          "why": "\"On track\" means going as planned."
+        },
+        {
+          "q": "The project is two weeks ___ schedule, so the client is worried.",
+          "answer": "behind",
+          "wrong": [
+            "after",
+            "late"
+          ],
+          "why": "\"Behind schedule\" means later than planned."
+        },
+        {
+          "q": "Everyone waits for one approval. It's a real ___.",
+          "answer": "bottleneck",
+          "wrong": [
+            "milestone",
+            "shortcut"
+          ],
+          "why": "A bottleneck slows everything down."
+        },
+        {
+          "q": "We can't do everything at once, so we must ___.",
+          "answer": "prioritise",
+          "wrong": [
+            "prioritised",
+            "priority"
+          ],
+          "why": "To prioritise is to decide what is most important."
+        },
+        {
+          "q": "That feature is outside the ___ of this project.",
+          "answer": "scope",
+          "wrong": [
+            "size",
+            "view"
+          ],
+          "why": "The scope is what the project includes."
+        },
+        {
+          "q": "I'll ___ up with the client if we hear nothing by Monday.",
+          "answer": "follow",
+          "wrong": [
+            "call",
+            "look"
+          ],
+          "why": "\"Follow up\" means contact again."
+        },
+        {
+          "q": "Finishing the design was an important ___.",
+          "answer": "milestone",
+          "wrong": [
+            "deadline",
+            "stakeholder"
+          ],
+          "why": "A milestone is an important stage."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-money-and-business",
+    "title": "Money and business",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "___ is what remains after you pay all the costs.",
+          "answer": "Profit",
+          "wrong": [
+            "Revenue",
+            "Budget"
+          ],
+          "why": "Profit is revenue minus costs."
+        },
+        {
+          "q": "Please pay the ___ within 30 days.",
+          "answer": "invoice",
+          "wrong": [
+            "quote",
+            "refund"
+          ],
+          "why": "An invoice asks for payment."
+        },
+        {
+          "q": "The phone was broken, so the shop gave me a ___.",
+          "answer": "refund",
+          "wrong": [
+            "budget",
+            "loss"
+          ],
+          "why": "A refund is money given back."
+        },
+        {
+          "q": "Before we decide, could you send us a ___ for the work?",
+          "answer": "quote",
+          "wrong": [
+            "profit",
+            "receipt"
+          ],
+          "why": "A quote is a price offered before the work."
+        },
+        {
+          "q": "Your payment is two weeks ___.",
+          "answer": "overdue",
+          "wrong": [
+            "overtime",
+            "overpaid"
+          ],
+          "why": "\"Overdue\" means not paid by the right date."
+        },
+        {
+          "q": "Costs were higher than revenue, so the company made a ___.",
+          "answer": "loss",
+          "wrong": [
+            "lost",
+            "lose"
+          ],
+          "why": "\"Loss\" is the noun."
+        },
+        {
+          "q": "We planned 5,000 but spent 6,000. We went over ___.",
+          "answer": "budget",
+          "wrong": [
+            "profit",
+            "invoice"
+          ],
+          "why": "The budget is the amount planned."
+        },
+        {
+          "q": "They ___ a million dollars in the new factory.",
+          "answer": "invested",
+          "wrong": [
+            "afforded",
+            "refunded"
+          ],
+          "why": "You \"invest in\" something."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "professional-people-and-jobs",
+    "title": "People, jobs and hiring",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "She found a better job, so she ___.",
+          "answer": "resigned",
+          "wrong": [
+            "was laid off",
+            "hired"
+          ],
+          "why": "To resign is to leave by your own choice."
+        },
+        {
+          "q": "There was not enough work, and thirty people were laid ___.",
+          "answer": "off",
+          "wrong": [
+            "out",
+            "down"
+          ],
+          "why": "\"Be laid off\" means lose your job because there is no work."
+        },
+        {
+          "q": "He was a team member. Now he is the team leader. He got a ___.",
+          "answer": "promotion",
+          "wrong": [
+            "resignation",
+            "candidate"
+          ],
+          "why": "A promotion is a move to a higher position."
+        },
+        {
+          "q": "We interviewed five ___ for the job.",
+          "answer": "candidates",
+          "wrong": [
+            "colleagues",
+            "customers"
+          ],
+          "why": "Candidates apply for a job."
+        },
+        {
+          "q": "You must give one month's ___ before you leave.",
+          "answer": "notice",
+          "wrong": [
+            "notes",
+            "workload"
+          ],
+          "why": "Notice is the time between saying you will leave and leaving."
+        },
+        {
+          "q": "She ___ a team of twelve people.",
+          "answer": "supervises",
+          "wrong": [
+            "resigns",
+            "applies"
+          ],
+          "why": "To supervise is to be in charge of people."
+        },
+        {
+          "q": "Two people left, so my ___ has doubled.",
+          "answer": "workload",
+          "wrong": [
+            "work place",
+            "skill"
+          ],
+          "why": "The workload is the amount of work."
+        },
+        {
+          "q": "I have lunch with my ___ from the office.",
+          "answer": "colleagues",
+          "wrong": [
+            "candidates",
+            "stakeholders"
+          ],
+          "why": "Colleagues are the people you work with."
+        }
+      ]
+    }
+  }
+]

@@ -6,11 +6,12 @@ import { eq } from "drizzle-orm";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { closeDb, getDb } from "@/db";
 import { exercises } from "@/db/schema";
-import { syncContent } from "@/lib/exercises/content";
+import { readContent, syncContent } from "@/lib/exercises/content";
 import { suggestLevel } from "@/lib/exercises/placement";
 import { placementBands } from "@/lib/exercises/placement-data";
 import { getAttempt, getExercise, listAttempts, listExercises, saveAttempt } from "@/lib/exercises/queries";
 import { gradeQuiz, toPublicQuestion } from "@/lib/exercises/quiz";
+import { getLesson, lessonsFor, lessonsOf } from "@/lib/lessons";
 import { LEVELS } from "@/lib/levels";
 import { countWords } from "@/lib/count-words";
 import { makeUser, resetDb } from "./helpers";
@@ -60,8 +61,9 @@ describe("content sync", () => {
     for (const level of LEVELS) {
       const list = await listExercises(user.id, level);
       const per = (type: string) => list.filter((e) => e.type === type).length;
-      expect([per("grammar_quiz"), per("reading"), per("writing")]).toEqual([5, 3, 5]);
-      expect([per("read_aloud"), per("similar_sounds"), per("dictation")]).toEqual([5, 3, 5]);
+      expect([per("grammar_quiz"), per("vocabulary_quiz"), per("reading")]).toEqual([15, 3, 7]);
+      expect([per("read_aloud"), per("similar_sounds"), per("dictation")]).toEqual([8, 4, 9]);
+      expect(per("writing")).toBeGreaterThanOrEqual(10);
       expect(list.filter((e) => e.isCheckpoint && e.type === "writing")).toHaveLength(2);
     }
   });
@@ -82,6 +84,27 @@ describe("content sync", () => {
     await getDb().update(exercises).set({ title: "before" }).where(eq(exercises.slug, data[1].slug));
     await expect(syncContent(root)).rejects.toThrow("grammar.json");
     expect((await getExercise(data[1].slug))?.title).toBe("before");
+  });
+});
+
+describe("lessons", () => {
+  it("lead only to exercises of the same level, and cover every quiz on grammar and words", async () => {
+    const rows = await readContent();
+    for (const level of LEVELS) {
+      const own = rows.filter((r) => r.level === level);
+      const linked = new Set(lessonsOf(level).flatMap((l) => l.practice));
+      expect([...linked].filter((slug) => !own.some((r) => r.slug === slug))).toEqual([]);
+      const quizzes = own.filter((r) => r.skill === "grammar" || r.skill === "vocabulary");
+      expect(quizzes.filter((r) => !linked.has(r.slug)).map((r) => r.slug)).toEqual([]);
+    }
+    const slugs = LEVELS.flatMap((level) => lessonsOf(level).map((l) => l.slug));
+    expect(new Set(slugs).size).toBe(slugs.length);
+  });
+
+  it("are found by their own slug and by exercise", () => {
+    expect(getLesson("beginner-to-be")?.level).toBe("beginner");
+    expect(getLesson("nothing")).toBeUndefined();
+    expect(lessonsFor("beginner-more-to-be").map((l) => l.slug)).toEqual(["beginner-to-be"]);
   });
 });
 

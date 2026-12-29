@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "beginner-words-for-daily-life",
+    "title": "Words for daily life",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I ___ up at six when my alarm rings.",
+          "answer": "wake",
+          "wrong": [
+            "get dressed",
+            "sleep"
+          ],
+          "why": "To \"wake up\" is to stop sleeping."
+        },
+        {
+          "q": "We ___ breakfast at half past seven.",
+          "answer": "have",
+          "wrong": [
+            "do",
+            "make up"
+          ],
+          "why": "We \"have\" meals."
+        },
+        {
+          "q": "My shirts are dirty. I need to do the ___.",
+          "answer": "laundry",
+          "wrong": [
+            "dishes",
+            "shower"
+          ],
+          "why": "You wash clothes when you do the laundry."
+        },
+        {
+          "q": "You look tired. Take a ___.",
+          "answer": "break",
+          "wrong": [
+            "bed",
+            "work"
+          ],
+          "why": "To \"take a break\" is to stop working for a short time."
+        },
+        {
+          "q": "After dinner I ___ the dishes.",
+          "answer": "wash",
+          "wrong": [
+            "make",
+            "dress"
+          ],
+          "why": "We \"wash the dishes\" or \"do the dishes\"."
+        },
+        {
+          "q": "What time do you ___ home from work?",
+          "answer": "get",
+          "wrong": [
+            "take",
+            "have"
+          ],
+          "why": "\"Get home\" means arrive at your house."
+        },
+        {
+          "q": "It's ten o'clock. The children should go to ___.",
+          "answer": "bed",
+          "wrong": [
+            "the sleep",
+            "wake"
+          ],
+          "why": "We \"go to bed\" at night."
+        },
+        {
+          "q": "She takes a ___ before she gets dressed.",
+          "answer": "shower",
+          "wrong": [
+            "laundry",
+            "breakfast"
+          ],
+          "why": "We \"take a shower\"."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-words-for-food-and-shopping",
+    "title": "Food and shopping",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "I can't buy that watch. It's too ___.",
+          "answer": "expensive",
+          "wrong": [
+            "cheap",
+            "delicious"
+          ],
+          "why": "\"Expensive\" means it costs a lot."
+        },
+        {
+          "q": "The shirt costs 45, and I paid 50. The shop gave me 5 in ___.",
+          "answer": "change",
+          "wrong": [
+            "receipt",
+            "discount"
+          ],
+          "why": "\"Change\" is the money you get back."
+        },
+        {
+          "q": "Can I ___ on these shoes?",
+          "answer": "try",
+          "wrong": [
+            "take",
+            "wear"
+          ],
+          "why": "\"Try on\" means put on clothes to see if they fit."
+        },
+        {
+          "q": "We finished our meal and asked the waiter for the ___.",
+          "answer": "bill",
+          "wrong": [
+            "customer",
+            "size"
+          ],
+          "why": "The bill says how much you must pay."
+        },
+        {
+          "q": "This curry burns my mouth! It's very ___.",
+          "answer": "spicy",
+          "wrong": [
+            "cheap",
+            "sweet"
+          ],
+          "why": "\"Spicy\" food has a strong, hot taste."
+        },
+        {
+          "q": "The bag was 100, but I paid 80. I got a ___.",
+          "answer": "discount",
+          "wrong": [
+            "bill",
+            "customer"
+          ],
+          "why": "A discount is a lower price than usual."
+        },
+        {
+          "q": "Keep the ___. You need it if you want to return the shoes.",
+          "answer": "receipt",
+          "wrong": [
+            "change",
+            "market"
+          ],
+          "why": "The receipt shows what you bought and paid."
+        },
+        {
+          "q": "How ___ is this book?",
+          "answer": "much",
+          "wrong": [
+            "many",
+            "price"
+          ],
+          "why": "Ask \"How much is it?\" for a price."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beginner-words-for-people-and-feelings",
+    "title": "People and feelings",
+    "type": "vocabulary_quiz",
+    "content": {
+      "questions": [
+        {
+          "q": "He never talks to new people. He is very ___.",
+          "answer": "shy",
+          "wrong": [
+            "friendly",
+            "excited"
+          ],
+          "why": "A shy person is nervous when talking to people."
+        },
+        {
+          "q": "This film is so slow. I'm ___.",
+          "answer": "bored",
+          "wrong": [
+            "boring",
+            "excited"
+          ],
+          "why": "\"Bored\" is how you feel. The film is boring."
+        },
+        {
+          "q": "She studies every night. She is very ___.",
+          "answer": "hard-working",
+          "wrong": [
+            "lazy",
+            "angry"
+          ],
+          "why": "A hard-working person puts in a lot of effort."
+        },
+        {
+          "q": "My holiday starts tomorrow! I'm so ___.",
+          "answer": "excited",
+          "wrong": [
+            "worried",
+            "bored"
+          ],
+          "why": "You feel excited about something good that will happen."
+        },
+        {
+          "q": "My son won the race. I'm very ___ of him.",
+          "answer": "proud",
+          "wrong": [
+            "shy",
+            "kind"
+          ],
+          "why": "We are \"proud of\" someone who did something well."
+        },
+        {
+          "q": "It's midnight and he isn't home. I'm ___.",
+          "answer": "worried",
+          "wrong": [
+            "excited",
+            "lazy"
+          ],
+          "why": "You are worried when you think something bad may happen."
+        },
+        {
+          "q": "She always helps old people. She is very ___.",
+          "answer": "kind",
+          "wrong": [
+            "angry",
+            "lazy"
+          ],
+          "why": "A kind person wants to help others."
+        },
+        {
+          "q": "He stays in bed all day and never helps. He is ___.",
+          "answer": "lazy",
+          "wrong": [
+            "friendly",
+            "hard-working"
+          ],
+          "why": "A lazy person does not want to work."
+        }
+      ]
+    }
+  }
+]

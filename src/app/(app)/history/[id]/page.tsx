@@ -5,6 +5,7 @@ import { AssessmentView } from "@/components/assessment-view";
 import { CheckStatus } from "@/components/check-status";
 import { ClearDraft } from "@/components/clear-draft";
 import { DictationResult } from "@/components/dictation-result";
+import { LessonLinks } from "@/components/lesson-links";
 import { QuizResult } from "@/components/quiz-result";
 import { SpeakingResult } from "@/components/speaking-result";
 import { AI_ERROR_TEXT } from "@/lib/ai/errors";
@@ -14,6 +15,7 @@ import { checkStatus } from "@/lib/ai/check-status";
 import { requireUser } from "@/lib/auth/current-user";
 import { formatDate } from "@/lib/dates";
 import { getAttempt } from "@/lib/exercises/queries";
+import { lessonsFor } from "@/lib/lessons";
 import { LEVEL_INFO } from "@/lib/levels";
 import { getPronunciation } from "@/lib/speech/tips";
 
@@ -39,6 +41,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
           {LEVEL_INFO[exercise.level].label}, {formatDate(attempt.submittedAt, user.timezone)}
         </p>
         <h1>{exercise.title}</h1>
+        <LessonLinks lessons={lessonsFor(exercise.slug)} />
       </div>
       {answer.kind === "quiz" && (
         <>
