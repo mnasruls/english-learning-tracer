@@ -32,6 +32,17 @@ await startAiStub(async (body) => {
     return { json: { rule: "Use have with I, you, we and they.", questions } };
   }
   if ("tips" in properties) return { json: { tips: [{ sound: "/θ/ in think", advice: "Tongue between your teeth." }] } };
+  if ("also_right" in properties) {
+    const indonesian = JSON.stringify(body.messages).includes("Indonesian");
+    return {
+      json: {
+        also_right: false,
+        explanation: indonesian ? "Pakai “am not” setelah “I”." : "After “I”, the verb is “am”.",
+        tip: "I am, you are, she is.",
+        examples: ["I am not tired.", "I am not late."],
+      },
+    };
+  }
   return { json: sampleAssessment };
 }, 3198);
 console.log("AI stub is ready");

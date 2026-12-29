@@ -50,6 +50,13 @@
       "when": 1798398558406,
       "tag": "0006_extras",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798558794428,
+      "tag": "0007_study_better",
+      "breakpoints": true
     }
   ]
 }

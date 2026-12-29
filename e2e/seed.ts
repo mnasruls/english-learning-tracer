@@ -1,5 +1,7 @@
 import { randomUUID } from "node:crypto";
-import { closeDb } from "../src/db";
+import { eq } from "drizzle-orm";
+import { closeDb, getDb } from "../src/db";
+import { users } from "../src/db/schema";
 import { createUser } from "../src/lib/auth/users";
 import { getExercise } from "../src/lib/exercises/queries";
 import type { SpokenItem } from "../src/lib/speech/pronunciation";
@@ -7,10 +9,13 @@ import { saveSpeaking } from "../src/lib/speech/save";
 import { seedWriting } from "../tests/support/seed-progress";
 
 // Each browser test has its own user, because the tests run side by side.
-const names = ["adik", "budi", "tamu", "baru", "bicara", "kata", "atur", "pelajar"];
+const names = ["adik", "budi", "tamu", "baru", "bicara", "kata", "atur", "pelajar", "tulis", "rencana"];
 const people = await Promise.all(
   names.map((username) => createUser({ username, password: "e2e password 123", timezone: "Asia/Jakarta" })),
 );
+
+// "rencana" already has a level, so the home page shows a plan.
+await getDb().update(users).set({ placedAt: new Date() }).where(eq(users.username, "rencana"));
 
 // Three months of slowly improving work for "adik".
 const user = people[0]!;

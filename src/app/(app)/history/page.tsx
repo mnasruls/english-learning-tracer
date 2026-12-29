@@ -53,7 +53,9 @@ export default async function HistoryPage({ searchParams }: { searchParams: Sear
             <li key={row.id}>
               <Link href={`/history/${row.id}`} className="flex min-h-14 items-center gap-3 py-2 hover:text-accent">
                 <span className="flex-1">
-                  <span className="block font-bold">{row.title}</span>
+                  <span className="block font-bold">
+                    {row.title} {row.revises && <span className="tag">Rewrite</span>}
+                  </span>
                   <span className="block text-sm text-muted">
                     {LEVEL_INFO[row.level].label}, {SKILL_LABELS[row.skill].toLowerCase()},{" "}
                     {formatDate(row.submittedAt, user.timezone)}

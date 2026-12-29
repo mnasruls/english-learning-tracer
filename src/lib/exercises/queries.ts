@@ -42,6 +42,7 @@ export type NewAttempt = {
   userId: number;
   exerciseId: number;
   submissionId: string;
+  revises?: number;
   answer: AttemptAnswer;
   score?: number;
   wordCount?: number;
@@ -74,6 +75,7 @@ export async function listAttempts(
       wordCount: attempts.wordCount,
       status: attempts.status,
       submittedAt: attempts.submittedAt,
+      revises: attempts.revises,
       title: exercises.title,
       level: exercises.level,
       skill: exercises.skill,
@@ -101,6 +103,15 @@ export async function getAttempt(userId: number, id: number) {
     .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
     .where(and(eq(attempts.id, id), eq(attempts.userId, userId)));
   return row;
+}
+
+/** Later versions of a text, oldest first. */
+export async function listRewrites(userId: number, attemptId: number) {
+  return getDb()
+    .select({ id: attempts.id, submittedAt: attempts.submittedAt })
+    .from(attempts)
+    .where(and(eq(attempts.userId, userId), eq(attempts.revises, attemptId)))
+    .orderBy(asc(attempts.id));
 }
 
 /** Titles of exercises that still exist. */

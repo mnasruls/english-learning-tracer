@@ -13,6 +13,7 @@ A private web app where two people (me and my brother) practise English, get AI 
 | [5. Pronunciation](phase-5-pronunciation.md) | We read aloud and see which sounds to fix; dictation trains spelling |
 | [6. Conversation](phase-6-conversation.md) | We talk or type with an AI partner and get an honest report |
 | [7. Extras](phase-7-extras.md) | Vocabulary review, streaks and more (all optional) |
+| [8. Study better](phase-8-study-better.md) | A plan for each day, rewriting a text, and answers explained |
 
 Do them in order. Each phase ends with a "Done when" list and leaves a usable app.
 
@@ -76,6 +77,8 @@ CEFR is the standard international scale from A1 to C2. Professional is a topic 
 | `progress_reports` | Weekly AI summary | Phase 4 |
 | `pronunciation_results` | Scores per recording, word and sound | Phase 5 |
 | `conversations`, `messages` | Chats with the AI partner | Phase 6 |
+| `words`, `word_reviews`, `mistake_quizzes` | Vocabulary review and personal quizzes | Phase 7 |
+| `explanations` | Saved answers to "why is this wrong?", shared by all users | Phase 8 |
 
 ## Decisions and assumptions
 

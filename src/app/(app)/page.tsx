@@ -1,19 +1,20 @@
 import Link from "next/link";
 import { LevelList } from "@/components/level-list";
+import { TodayPlan } from "@/components/today-plan";
 import { requireUser } from "@/lib/auth/current-user";
 import { LEVEL_INFO } from "@/lib/levels";
 import { loadProgress, nextCheckpoint } from "@/lib/progress/queries";
 import { checkpointDue, isDue, suggestNextLevel } from "@/lib/progress/stats";
 import { loadStreak } from "@/lib/streak/queries";
-import { countDue } from "@/lib/words/review";
+import { loadPlan } from "@/lib/plan/plan";
 import { dayKey } from "@/lib/progress/time";
 
 export default async function HomePage() {
   const user = await requireUser();
-  const [{ writings }, streak, dueWords] = await Promise.all([
+  const [{ writings }, streak, plan] = await Promise.all([
     loadProgress(user.id),
     loadStreak(user),
-    countDue(user.id),
+    user.placedAt ? loadPlan(user) : [],
   ]);
   const due = user.placedAt !== null && checkpointDue(writings, dayKey(new Date(), user.timezone), user.timezone);
   const checkpoint = due ? await nextCheckpoint(user.id, user.currentLevel) : undefined;
@@ -37,11 +38,6 @@ export default async function HomePage() {
           <span className="text-muted">{streak.doneToday >= streak.goal ? "today’s goal reached" : "done today"}</span>
         </p>
         <p className="flex flex-wrap gap-x-5 gap-y-2 sm:ml-auto">
-          {dueWords > 0 && (
-            <Link href="/words/review" className="link">
-              Review {dueWords} {dueWords === 1 ? "word" : "words"}
-            </Link>
-          )}
           <Link href="/history" className="link">
             History
           </Link>
@@ -59,6 +55,7 @@ export default async function HomePage() {
           </Link>
         </section>
       )}
+      <TodayPlan items={plan} />
       {nextLevel && (
         <section className="card grid justify-items-start gap-3">
           <h2>You may be ready for {LEVEL_INFO[nextLevel].label}</h2>

@@ -22,6 +22,7 @@ import { CORRECTION_MODES } from "../lib/conversation/scenarios";
 import type { QuizResultItem } from "../lib/exercises/quiz";
 import { EXERCISE_TYPES, SKILLS, type ExerciseContent, type Question } from "../lib/exercises/types";
 import { LEVELS } from "../lib/levels";
+import type { Explanation } from "../lib/explain/explain-schema";
 import type { DictationItem } from "../lib/speech/dictation";
 import type { SpokenItem } from "../lib/speech/pronunciation";
 import type { Tips } from "../lib/speech/tips-schema";
@@ -123,6 +124,8 @@ export const attempts = pgTable(
       .references(() => exercises.id),
     /** Made by the browser once per form, so sending a form twice saves it once. */
     submissionId: uuid("submission_id").notNull(),
+    /** The earlier version, when this is a rewrite. Rewrites had help, so they never count in progress. */
+    revises: integer().references((): AnyPgColumn => attempts.id, { onDelete: "set null" }),
     answer: jsonb().$type<AttemptAnswer>().notNull(),
     /** 0-100 for work that code can check. */
     score: integer(),
@@ -136,6 +139,7 @@ export const attempts = pgTable(
   (t) => [
     uniqueIndex("attempts_submission_uq").on(t.userId, t.submissionId),
     index("attempts_user_idx").on(t.userId, t.submittedAt),
+    index("attempts_revises_idx").on(t.revises),
   ],
 );
 
@@ -352,3 +356,11 @@ export const mistakeQuizzes = pgTable(
   },
   (t) => [index("mistake_quizzes_user_idx").on(t.userId, t.createdAt)],
 );
+
+/** Answers to "why is this wrong?". The key is made from the question, so nobody pays twice for the same one. */
+export const explanations = pgTable("explanations", {
+  key: text().primaryKey(),
+  explanation: jsonb().$type<Explanation>().notNull(),
+  model: text().notNull(),
+  createdAt: createdAt(),
+});

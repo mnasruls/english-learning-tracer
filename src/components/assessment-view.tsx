@@ -1,7 +1,8 @@
 import { SKILL_BAND_LABELS, SKILL_BANDS } from "@/lib/ai/assessment-schema";
-import { locateMistakes, splitByMistakes } from "@/lib/ai/mistakes";
+import { locateMistakes } from "@/lib/ai/mistakes";
 import type { getAssessment } from "@/lib/ai/queries";
 import { BandMeter } from "./band-meter";
+import { MarkedText } from "./marked-text";
 import { MistakeList } from "./mistake-list";
 
 type SavedAssessment = NonNullable<Awaited<ReturnType<typeof getAssessment>>>;
@@ -37,16 +38,7 @@ export function AssessmentView({
       <section className="grid gap-2">
         <h2>{conversation ? "What you said" : "Your text"}</h2>
         <p className="card max-w-prose text-lg leading-relaxed whitespace-pre-line">
-          {splitByMistakes(text, located).map((part, i) =>
-            part.mistake === undefined ? (
-              part.text
-            ) : (
-              <mark key={i} className="rounded bg-bad-soft px-0.5 text-bad underline decoration-wavy underline-offset-4">
-                {part.text}
-                <sup className="ml-0.5 text-xs">{part.mistake + 1}</sup>
-              </mark>
-            ),
-          )}
+          <MarkedText text={text} mistakes={located} />
         </p>
       </section>
       <section className="grid gap-2">

@@ -1,4 +1,4 @@
-import { and, asc, eq, isNotNull, max, sql } from "drizzle-orm";
+import { and, asc, eq, isNull, max, sql } from "drizzle-orm";
 import { cache } from "react";
 import { getDb } from "../../db";
 import { assessments, attempts, conversations, exercises, messages, mistakes } from "../../db/schema";
@@ -31,7 +31,7 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
       .from(assessments)
       .innerJoin(attempts, eq(attempts.id, assessments.attemptId))
       .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
-      .where(eq(assessments.userId, userId))
+      .where(and(eq(assessments.userId, userId), isNull(attempts.revises)))
       .orderBy(asc(attempts.submittedAt), asc(attempts.id)),
     db
       .select({
@@ -41,6 +41,7 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
         title: exercises.title,
         isCheckpoint: exercises.isCheckpoint,
         wordCount: attempts.wordCount,
+        revises: attempts.revises,
       })
       .from(attempts)
       .innerJoin(exercises, eq(exercises.id, attempts.exerciseId))
@@ -81,7 +82,8 @@ export const loadProgress = cache(async (userId: number): Promise<ProgressData> 
       return [{ ...t, grammar, vocabulary, clarity, task, model, rubricVersion }];
     }),
     activity: [
-      ...all.map(({ date, wordCount }) => ({ date, words: wordCount ?? 0 })),
+      // A rewrite is work, but its words were already counted once.
+      ...all.map(({ date, wordCount, revises }) => ({ date, words: revises ? 0 : (wordCount ?? 0) })),
       ...started.map(({ date, said }) => ({ date, words: countWords(said ?? "") })),
     ],
   };
@@ -93,7 +95,10 @@ export async function nextCheckpoint(userId: number, level: Level, type: "writin
   const [row] = await getDb()
     .select({ slug: exercises.slug, title: exercises.title, last })
     .from(exercises)
-    .leftJoin(attempts, and(eq(attempts.exerciseId, exercises.id), eq(attempts.userId, userId)))
+    .leftJoin(
+      attempts,
+      and(eq(attempts.exerciseId, exercises.id), eq(attempts.userId, userId), isNull(attempts.revises)),
+    )
     .where(
       and(
         eq(exercises.level, level),
@@ -118,10 +123,11 @@ export async function recentMistakes(userId: number, from: Date) {
     })
     .from(mistakes)
     .innerJoin(assessments, eq(assessments.id, mistakes.assessmentId))
+    .innerJoin(attempts, eq(attempts.id, assessments.attemptId))
     .where(
       and(
         eq(mistakes.userId, userId),
-        isNotNull(assessments.attemptId),
+        isNull(attempts.revises),
         sql`${assessments.createdAt} >= ${from.toISOString()}`,
       ),
     )

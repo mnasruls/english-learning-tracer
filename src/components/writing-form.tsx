@@ -11,15 +11,17 @@ export function WritingForm({
   minWords,
   maxWords,
   isCheckpoint,
+  initialText = "",
 }: {
   action: (previous: State, form: FormData) => Promise<State>;
   draftKey: string;
   minWords: number;
   maxWords: number;
   isCheckpoint: boolean;
+  initialText?: string;
 }) {
   const submissionId = useRef<string>(undefined);
-  const [text, setText] = useState("");
+  const [text, setText] = useState(initialText);
   const [state, formAction, pending] = useActionState<State, FormData>(async (previous, form) => {
     submissionId.current ??= crypto.randomUUID();
     form.set("submissionId", submissionId.current);

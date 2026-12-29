@@ -5,7 +5,7 @@ import { after } from "next/server";
 import { z } from "zod";
 import { assessAttempt, claimAttempt } from "@/lib/ai/assess";
 import { requireUser } from "@/lib/auth/current-user";
-import { getExercise, saveAttempt } from "@/lib/exercises/queries";
+import { getAttempt, getExercise, saveAttempt } from "@/lib/exercises/queries";
 import { gradeQuiz } from "@/lib/exercises/quiz";
 import { gradeDictation } from "@/lib/speech/dictation";
 import { spokenItemSchema, type SpokenItem } from "@/lib/speech/pronunciation";
@@ -41,16 +41,47 @@ export async function submitWriting(slug: string, _previous: SubmitState, form: 
   if (!submissionId.success || exercise?.type !== "writing") {
     return { error: "This form is out of date. Copy your text and reload the page." };
   }
-  const text = String(form.get("text") ?? "").replace(/\r\n/g, "\n").trim();
-  const wordCount = countWords(text);
-  if (wordCount < 10) return { error: "Write at least 10 words." };
-  if (wordCount > MAX_WORDS || text.length > MAX_WORDS * 12) {
-    return { error: `Your text is too long. The limit is ${MAX_WORDS} words.` };
-  }
+  const { text, wordCount, error } = readText(form);
+  if (error) return { error };
   const { attempt } = await saveAttempt({
     userId: user.id,
     exerciseId: exercise.id,
     submissionId: submissionId.data,
+    answer: { kind: "writing", text },
+    wordCount,
+    status: "pending",
+  });
+  await startCheck(user.id, attempt.id);
+  redirect(`/history/${attempt.id}`);
+}
+
+function readText(form: FormData) {
+  const text = String(form.get("text") ?? "").replace(/\r\n/g, "\n").trim();
+  const wordCount = countWords(text);
+  let error: string | undefined;
+  if (wordCount < 10) error = "Write at least 10 words.";
+  else if (wordCount > MAX_WORDS || text.length > MAX_WORDS * 12) {
+    error = `Your text is too long. The limit is ${MAX_WORDS} words.`;
+  }
+  return { text, wordCount, error };
+}
+
+/** Saves a better version of an earlier text. */
+export async function submitRewrite(attemptId: number, _previous: SubmitState, form: FormData): Promise<SubmitState> {
+  const user = await requireUser();
+  const row = await getAttempt(user.id, attemptId);
+  const submissionId = z.uuid().safeParse(form.get("submissionId"));
+  if (!submissionId.success || row?.attempt.answer.kind !== "writing") {
+    return { error: "This form is out of date. Copy your text and reload the page." };
+  }
+  const { text, wordCount, error } = readText(form);
+  if (error) return { error };
+  if (text === row.attempt.answer.text) return { error: "This is still the same text. Change something first." };
+  const { attempt } = await saveAttempt({
+    userId: user.id,
+    exerciseId: row.exercise.id,
+    submissionId: submissionId.data,
+    revises: row.attempt.id,
     answer: { kind: "writing", text },
     wordCount,
     status: "pending",

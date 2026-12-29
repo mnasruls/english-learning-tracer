@@ -1,7 +1,7 @@
-import { and, count, desc, eq, gt } from "drizzle-orm";
+import { and, count, desc, eq, gt, isNull } from "drizzle-orm";
 import { z } from "zod";
 import { getDb } from "../../db";
-import { assessments, mistakeQuizzes, mistakes } from "../../db/schema";
+import { assessments, attempts, mistakeQuizzes, mistakes } from "../../db/schema";
 import { CATEGORY_LABELS } from "../ai/assessment-schema";
 import { askStructured } from "../ai/client";
 import { AiError } from "../ai/errors";
@@ -45,7 +45,9 @@ export async function topCategory(userId: number) {
     .select({ category: mistakes.category, total })
     .from(mistakes)
     .innerJoin(assessments, eq(assessments.id, mistakes.assessmentId))
-    .where(and(eq(mistakes.userId, userId), gt(assessments.createdAt, since())))
+    // Conversations have no attempt. A mistake that is still in a rewrite must not count twice.
+    .leftJoin(attempts, eq(attempts.id, assessments.attemptId))
+    .where(and(eq(mistakes.userId, userId), gt(assessments.createdAt, since()), isNull(attempts.revises)))
     .groupBy(mistakes.category)
     .orderBy(desc(total), mistakes.category)
     .limit(1);

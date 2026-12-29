@@ -23,6 +23,11 @@ test("a quiz is graded, and its answers are not in the page", async ({ page }) =
   await page.getByRole("button", { name: "Check my answers" }).click();
   await expect(page.getByText("4 of 5 correct")).toBeVisible();
   await expect(page.getByText("✗ Your answer: is")).toBeVisible();
+  await page.getByRole("button", { name: /Explain my mistake/ }).click();
+  await expect(page.getByText("I am not tired.")).toBeVisible();
+  await page.getByRole("button", { name: /Jelaskan dalam bahasa Indonesia/ }).click();
+  await expect(page.getByText("Pakai “am not”")).toBeVisible();
+  await page.screenshot({ path: "test-results/explain.png", fullPage: true });
   await page.goto("/levels/beginner");
   await expect(page.getByText("Best 80%")).toBeVisible();
 });

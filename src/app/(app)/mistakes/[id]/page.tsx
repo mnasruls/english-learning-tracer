@@ -7,7 +7,10 @@ import { CATEGORY_LABELS } from "@/lib/ai/assessment-schema";
 import { requireUser } from "@/lib/auth/current-user";
 import { toPublicQuestion } from "@/lib/exercises/quiz";
 import { getQuiz } from "@/lib/mistake-quiz/quiz";
-import { reportAction, submitQuizAction } from "../actions";
+import { explainAction, reportAction, submitQuizAction } from "../actions";
+
+// The AI can explain an answer from this page.
+export const maxDuration = 300;
 
 export const metadata: Metadata = { title: "Practise my mistakes" };
 
@@ -29,7 +32,12 @@ export default async function MistakeQuizPage({ params }: { params: Promise<{ id
           <p className="text-3xl font-bold">
             {counted.filter((r) => r.chosen === r.answer).length} of {counted.length} correct
           </p>
-          <QuizResult items={result} reported={reported} onReport={reportAction.bind(null, quiz.id)} />
+          <QuizResult
+            items={result}
+            reported={reported}
+            onReport={reportAction.bind(null, quiz.id)}
+            onExplain={explainAction.bind(null, quiz.id)}
+          />
           <p className="text-muted">
             The AI wrote these questions, so one can be wrong. Report it and it will not count.
           </p>

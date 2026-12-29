@@ -7,6 +7,7 @@ import { ClearDraft } from "@/components/clear-draft";
 import { DictationResult } from "@/components/dictation-result";
 import { LessonLinks } from "@/components/lesson-links";
 import { QuizResult } from "@/components/quiz-result";
+import { RewriteCompare } from "@/components/rewrite-compare";
 import { SpeakingResult } from "@/components/speaking-result";
 import { AI_ERROR_TEXT } from "@/lib/ai/errors";
 import { getAssessment } from "@/lib/ai/queries";
@@ -14,10 +15,12 @@ import { retryCheck } from "@/app/(app)/exercises/[slug]/actions";
 import { checkStatus } from "@/lib/ai/check-status";
 import { requireUser } from "@/lib/auth/current-user";
 import { formatDate } from "@/lib/dates";
-import { getAttempt } from "@/lib/exercises/queries";
+import { getAttempt, listRewrites } from "@/lib/exercises/queries";
 import { lessonsFor } from "@/lib/lessons";
+import { rewriteDraftKey } from "@/lib/exercises/draft";
 import { LEVEL_INFO } from "@/lib/levels";
 import { getPronunciation } from "@/lib/speech/tips";
+import { explainAction } from "./actions";
 
 // The AI check can be started again from this page.
 export const maxDuration = 300;
@@ -33,6 +36,10 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   const assessment = answer.kind === "writing" ? await getAssessment({ attemptId: attempt.id }) : undefined;
   const spoken = answer.kind === "speaking" ? await getPronunciation(user.id, attempt.id) : undefined;
   const status = checkStatus(attempt);
+  const rewrites = answer.kind === "writing" ? await listRewrites(user.id, attempt.id) : [];
+  const earlier = attempt.revises ? await getAttempt(user.id, attempt.revises) : undefined;
+  const earlierText = earlier?.attempt.answer.kind === "writing" ? earlier.attempt.answer.text : undefined;
+  const earlierAssessment = earlier && assessment ? await getAssessment({ attemptId: earlier.attempt.id }) : undefined;
 
   return (
     <>
@@ -42,13 +49,27 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
         </p>
         <h1>{exercise.title}</h1>
         <LessonLinks lessons={lessonsFor(exercise.slug)} />
+        {(earlier || rewrites.length > 0) && (
+          <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+            {earlier && (
+              <Link href={`/history/${earlier.attempt.id}`} className="link">
+                Earlier version
+              </Link>
+            )}
+            {rewrites.map((r, i) => (
+              <Link key={r.id} href={`/history/${r.id}`} className="link">
+                {rewrites.length > 1 ? `Rewrite ${i + 1}` : "Your rewrite"}
+              </Link>
+            ))}
+          </p>
+        )}
       </div>
       {answer.kind === "quiz" && (
         <>
           <p className="text-3xl font-bold">
             {answer.result.filter((r) => r.chosen === r.answer).length} of {answer.result.length} correct
           </p>
-          <QuizResult items={answer.result} />
+          <QuizResult items={answer.result} onExplain={explainAction.bind(null, attempt.id)} />
         </>
       )}
       {answer.kind === "dictation" && (
@@ -60,9 +81,21 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
       {spoken && <SpeakingResult result={spoken} />}
       {answer.kind === "writing" && (
         <>
-          <ClearDraft draftKey={`draft:${user.id}:${exercise.slug}`} text={answer.text} />
+          <ClearDraft
+            draftKey={attempt.revises ? rewriteDraftKey(user.id, attempt.revises) : `draft:${user.id}:${exercise.slug}`}
+            text={answer.text}
+          />
+          {assessment && earlierAssessment && earlierText !== undefined && (
+            <RewriteCompare
+              before={{ text: earlierText, assessment: earlierAssessment }}
+              after={{ text: answer.text, assessment }}
+            />
+          )}
           {assessment ? (
-            <AssessmentView text={answer.text} assessment={assessment} />
+            <>
+              {earlierAssessment && <h2 className="text-xl!">Feedback on the new version</h2>}
+              <AssessmentView text={answer.text} assessment={assessment} />
+            </>
           ) : (
             <>
               <CheckStatus
@@ -80,7 +113,12 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
         </>
       )}
       <div className="flex flex-wrap gap-3">
-        <Link href={`/levels/${exercise.level}`} className="btn">
+        {assessment && (
+          <Link href={`/history/${attempt.id}/rewrite`} className="btn">
+            Fix my text
+          </Link>
+        )}
+        <Link href={`/levels/${exercise.level}`} className={assessment ? "btn-quiet" : "btn"}>
           More exercises
         </Link>
         {exercise.isActive && (
